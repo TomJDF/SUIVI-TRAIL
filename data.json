@@ -267,6 +267,46 @@
      "seance": "Lever 5h15, petit-déj 5h30, départ 6h15, dossard + contrôle du matériel à 7h30, ½ Naak à 8h30, échauffement à 8h35, départ 9h. Tout le plan est dans Saison → San Parteu."
     }
    ]
+  },
+  "2026-11-30": {
+   "prevu": "récupération : ~10-15 km",
+   "jours": [
+    {
+     "jour": "Lun",
+     "titre": "Repos",
+     "seance": "Lendemain de course : repos complet. Marche si envie."
+    },
+    {
+     "jour": "Mar",
+     "titre": "GUMP raccourci (5 km)",
+     "seance": "Seulement si les jambes vont bien : 5 km avec le GUMP à ~7'/km, sous 140. Sinon repos."
+    },
+    {
+     "jour": "Mer",
+     "titre": "Repos ou Récup 15 min",
+     "seance": "Séance Récup (sans la planche latérale si la fesse tire) ou repos."
+    },
+    {
+     "jour": "Jeu",
+     "titre": "Footing facile 30-40 min",
+     "seance": "Si plus de courbatures : 30-40 min sous 141, sur le plat."
+    },
+    {
+     "jour": "Ven",
+     "titre": "Repos",
+     "seance": "Repos."
+    },
+    {
+     "jour": "Sam",
+     "titre": "Sortie facile 1h",
+     "seance": "1h facile, un peu de dénivelé si les cuisses sont revenues, sous 145. Pas de descente rapide."
+    },
+    {
+     "jour": "Dim",
+     "titre": "Repos ou rando",
+     "seance": "Repos ou rando tranquille. La Base hiver démarre la semaine suivante."
+    }
+   ]
   }
  },
  "sommeil": {
@@ -821,6 +861,11 @@
    "etat": "ok",
    "score": 0,
    "note": "aucune douleur"
+  },
+  "2026-11-29": {
+   "etat": "gene",
+   "score": 3,
+   "note": "rien pendant la course, 3/10 le soir après avoir rangé le van (pas envie de se baisser)"
   }
  },
  "seances": {
