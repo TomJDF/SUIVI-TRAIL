@@ -61,18 +61,21 @@ const RACEPLAN = {
     officiel:'23,5 km · 1 950 m D+',
     bilan:{
       res:"3h32'21 · 11e homme · 12e au scratch · 2e senior",
-      sous:"Top 10 à 2'18 (Quentin Santelli, 10e en 3h30'03). Pronostic : 12e-15e en 3h30-3h40.",
+      sous:"Top 10 à 2'18 (Quentin Santelli, 10e en 3h30'03). Pronostic : 12e-15e en 3h30-3h40. Nuit dans le van à 20 min du départ, couru en t-shirt.",
       rows:[
-        ['Sommet San Parteu','10h30','10h34','mur à 953 m/h, FC 163 (cible 160-167)'],
-        ['Ravito 1 (km 10,3)','11h10','11h07','descente en 36 min à 155 (cible 38-42)'],
-        ['Col (km 14,6)','11h45','11h43','remontée à 156 (cible 165-170), 640 m/h'],
-        ['Ravito 2 (km 15,8)','11h50','11h51',''],
-        ['Arrivée','12h30-12h45','12h33','descente finale en 50 min à 155']
+        ['Sommet San Parteu','10h30','10h34','mur à 953 m/h, FC 163, mollets qui chauffent ; 15e-20e place'],
+        ['Ravito 1','11h10','10h57','partie raide du sommet en 15 min (4e temps Strava, Lambert 13\'50) ; ~1\'30 d\'arrêt, 4 places perdues'],
+        ['Col (km 14,6)','11h45','11h43','remontée à 156 : gros souffle mais le cardio ne monte pas au-dessus de 160'],
+        ['Ravito 2','11h50','~11h46',''],
+        ['Arrivée','12h30-12h45','12h33','descente finale en 50 min, quadriceps cuits, ventre serré ; plat encore couru à 5\'00-5\'20']
       ],
       notes:[
-        'Départ et mur exécutés pile au plan : 22 min pour les 2 premiers km (+350 m), mur à 163 de moyenne, max 169, jamais au-dessus du plafond.',
-        'Les 2\'18 du top 10 sont dans la 2e moitié : remontée à 156 au lieu de 165-170, descente finale à 155. Il restait de la marge cardio.',
-        'Nutrition 100 % liquide et caféine au ravito 1 : à débriefer.'
+        'Départ et mur exécutés pile au plan. 2e moitié : places reprises dans la remontée (avec la 1re féminine).',
+        'LA leçon : la descente du sommet, très rapide, s\'est payée dans la descente finale. Les 2\'18 du top 10 sont là. À Corte, la 1re descente doit vraiment rester à 80 %.',
+        'Cardio bloqué à 155-160 en 2e partie malgré l\'effort : ce sont les jambes (fatigue musculaire) qui limitaient, pas le cœur. Chantier de l\'hiver : renfo excentrique et volume en descente.',
+        'Nutrition : ~200 g en 3h32 (~57 g/h), 320 + 160 + 320 CAF, rien de solide. Ça passe, mais trop concentré et pas assez d\'eau : ventre serré en fin de course. Pour le long : 1 flasque d\'eau + 1 produit, à tester cet hiver.',
+        'Ravito 1 à revoir : poudre sur les doigts et les bâtons, ~1\'30 et 4 places. Pré-doser et s\'entraîner à recharger.',
+        'Ceinture chargée qui descend en fin de course : pour le long, un sac (le 12 L Salomon à Corte de toute façon).'
       ]
     },
  // règlement v3 (le site annonce 23,05 km / 1 958 m) ; le profil vient du GPX lissé (22,2 km / 1 830 m)
