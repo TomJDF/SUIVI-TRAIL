@@ -42,8 +42,8 @@
    "note": "Semaine allégée, prévue 30 km, faite 26,5 km · contracture au flanc droit lundi (4/10, bâtons de la Zucca), partie en 2 jours · GUMP mardi à 132, le plus bas de l'automne · CAB mercredi prévu léger mais fait au seuil (raide) · mal de ventre jeudi soir → samedi (crudités) · samedi Zucca aller-retour : montée record en 54'35 à 156, Maurten 320 CAF validée, descente rapide payée en courbatures dimanche · dimanche repos"
   },
   "2026-11-23": {
-   "km": 16.9,
-   "dplus": 25
+   "km": 39.2,
+   "dplus": 1977
   }
  },
  "resultats": {
@@ -57,6 +57,10 @@
   "calvi": {
    "temps": "1h01",
    "place": "29e/323"
+  },
+  "parteu": {
+   "temps": "3h32'21",
+   "place": "11e H · 12e scratch · 2e SEM"
   }
  },
  "plan": {
@@ -1112,6 +1116,17 @@
     "duree": "47 min",
     "fc": 144,
     "note": "échauffement, tours vers 5'10/km à 150-160, quelques accélérations (max 168)"
+   }
+  ],
+  "2026-11-29": [
+   {
+    "nom": "San Parteu (course)",
+    "type": "TrailRun",
+    "km": 22.3,
+    "dp": 1952,
+    "duree": "3h32",
+    "fc": 157,
+    "note": "3h32'21 officiel, 11e homme, 12e scratch, 2e senior. Sommet 1h33 à 163 de FC, ravito 1 en 2h06, ravito 2 en 2h50. Top 10 à 2'18"
    }
   ]
  },

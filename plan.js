@@ -58,7 +58,24 @@ const RACES = {
 const RACEPLAN = {
   parteu: {
     titre:'San Parteu', date:'Dim. 29/11 · départ 9h · place de Felicetu', obj:'Arrivée vers 12h30-12h45', km:22.2, dp:1830, step:0.2,
-    officiel:'23,5 km · 1 950 m D+', // règlement v3 (le site annonce 23,05 km / 1 958 m) ; le profil vient du GPX lissé (22,2 km / 1 830 m)
+    officiel:'23,5 km · 1 950 m D+',
+    bilan:{
+      res:"3h32'21 · 11e homme · 12e au scratch · 2e senior",
+      sous:"Top 10 à 2'18 (Quentin Santelli, 10e en 3h30'03). Pronostic : 12e-15e en 3h30-3h40.",
+      rows:[
+        ['Sommet San Parteu','10h30','10h34','mur à 953 m/h, FC 163 (cible 160-167)'],
+        ['Ravito 1 (km 10,3)','11h10','11h07','descente en 36 min à 155 (cible 38-42)'],
+        ['Col (km 14,6)','11h45','11h43','remontée à 156 (cible 165-170), 640 m/h'],
+        ['Ravito 2 (km 15,8)','11h50','11h51',''],
+        ['Arrivée','12h30-12h45','12h33','descente finale en 50 min à 155']
+      ],
+      notes:[
+        'Départ et mur exécutés pile au plan : 22 min pour les 2 premiers km (+350 m), mur à 163 de moyenne, max 169, jamais au-dessus du plafond.',
+        'Les 2\'18 du top 10 sont dans la 2e moitié : remontée à 156 au lieu de 165-170, descente finale à 155. Il restait de la marge cardio.',
+        'Nutrition 100 % liquide et caféine au ravito 1 : à débriefer.'
+      ]
+    },
+ // règlement v3 (le site annonce 23,05 km / 1 958 m) ; le profil vient du GPX lissé (22,2 km / 1 830 m)
     prof:[357,376,410,447,466,521,553,601,618,658,704,712,693,670,667,675,682,689,732,793,866,934,1004,1100,1217,1292,1361,1446,1515,1592,1625,1533,1421,1330,1251,1205,1188,1121,1109,1074,1071,1058,1055,1050,1038,1014,989,959,938,912,900,861,821,805,779,754,761,767,764,754,764,762,789,805,832,858,886,918,938,968,1011,1059,1082,1092,1055,1027,1022,998,972,959,941,911,879,884,900,900,872,843,832,822,783,736,694,638,579,526,483,450,432,390,375,357,318,307,296,281,284,285,291,312,341,353],
     marks:[
       { km:6.0, n:'San Parteu', alt:1688, t:'10h30', bar:'barrière 12h30', top:true },
