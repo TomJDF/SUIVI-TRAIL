@@ -71,7 +71,7 @@ const RACEPLAN = {
       ],
       notes:[
         'Départ et mur exécutés pile au plan. 2e moitié : places reprises dans la remontée (avec la 1re féminine).',
-        'LA leçon : 1 950 m de D- au total, c\'est ça qui a cuit les cuisses. La descente du sommet n\'était pas folle en allure (9\'50/km, très technique) mais elle perdait ~1 750 m/h de vertical, comme la Zucca du 21/11 qui t\'avait laissé des courbatures. Résultat : descente finale à 880 m/h et les 2\'18 du top 10 sont là. Le remède, c\'est le renfo excentrique cet hiver.',
+        'LA leçon : les 2\'18 du top 10 se sont perdus dans la 2e montée (km 11-14,5) et la remontée finale, marchées à 75-85 % alors que tu courais ces pentes en 1re partie, avec une FC à 155 (le cœur avait de la marge). Courues au même rythme : -2\'40. Les descentes, elles, ont rapporté : 1 530 m/h du sommet au ravito, 1 235 m/h dans la descente finale. Règle pour l\'hiver : sous 10-12 %, on court, même à petits pas.',
         'Cardio bloqué à 155-160 en 2e partie malgré l\'effort : ce sont les jambes (fatigue musculaire) qui limitaient, pas le cœur. Chantier de l\'hiver : renfo excentrique et volume en descente.',
         'Nutrition : ~200 g en 3h32 (~57 g/h), 320 + 160 + 320 CAF, rien de solide. Ça passe, mais trop concentré et pas assez d\'eau : ventre serré en fin de course. Pour le long : 1 flasque d\'eau + 1 produit, à tester cet hiver.',
         'Ravito 1 à revoir : poudre sur les doigts et les bâtons, ~1\'30 et 4 places. Pré-doser et s\'entraîner à recharger.',
