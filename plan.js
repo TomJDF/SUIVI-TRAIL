@@ -67,12 +67,12 @@ const RACEPLAN = {
         ['Ravito 1','11h10','10h57','partie raide du sommet en 15 min (4e temps Strava, Lambert 13\'50) ; ~1\'30 d\'arrêt, 4 places perdues'],
         ['Col (km 14,6)','11h45','11h43','remontée à 156 : gros souffle mais le cardio ne monte pas au-dessus de 160'],
         ['Ravito 2','11h50','~11h46',''],
-        ['Arrivée','12h30-12h45','12h33','descente finale en 50 min, quadriceps cuits, ventre serré ; plat encore couru à 5\'00-5\'20']
+        ['Arrivée','12h30-12h45','12h33','descente finale en 40 min (1 235 m/h), quadriceps cuits, ventre serré ; plat encore couru à 5\'00-5\'20']
       ],
       notes:[
         'Départ et mur exécutés pile au plan. 2e moitié : places reprises dans la remontée (avec la 1re féminine).',
         'LA leçon : les 2\'18 du top 10 se sont perdus dans la 2e montée (km 11-14,5) et la remontée finale, marchées à 75-85 % alors que tu courais ces pentes en 1re partie, avec une FC à 155 (le cœur avait de la marge). Courues au même rythme : -2\'40. Les descentes, elles, ont rapporté : 1 530 m/h du sommet au ravito, 1 235 m/h dans la descente finale. Règle pour l\'hiver : sous 10-12 %, on court, même à petits pas.',
-        'Cardio bloqué à 155-160 en 2e partie malgré l\'effort : ce sont les jambes (fatigue musculaire) qui limitaient, pas le cœur. Chantier de l\'hiver : renfo excentrique et volume en descente.',
+        'Cardio bloqué à 155-160 en 2e partie malgré l\'effort : ce sont les jambes (fatigue musculaire) qui limitaient, pas le cœur. Chantier de l\'hiver : courir les montées douces sur jambes fatiguées, et le renfo excentrique pour les cuisses.',
         'Nutrition : ~200 g en 3h32 (~57 g/h), 320 + 160 + 320 CAF, rien de solide. Ça passe, mais trop concentré et pas assez d\'eau : ventre serré en fin de course. Pour le long : 1 flasque d\'eau + 1 produit, à tester cet hiver.',
         'Ravito 1 à revoir : poudre sur les doigts et les bâtons, ~1\'30 et 4 places. Pré-doser et s\'entraîner à recharger.',
         'Ceinture chargée qui descend en fin de course : pour le long, un sac (le 12 L Salomon à Corte de toute façon).'
