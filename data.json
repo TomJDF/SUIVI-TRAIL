@@ -719,7 +719,8 @@
    "duree": "7h42",
    "coucher": "23:25",
    "lever": "07:18",
-   "score": 81
+   "score": 81,
+   "note": "très bonne nuit, impression d'avoir dormi longtemps"
   }
  },
  "pas": {
@@ -1268,6 +1269,13 @@
     "zone": "cuisses",
     "etat": "gene",
     "note": "courbatures du lendemain de course (1 950 m de D-), arrivées en début d'après-midi"
+   }
+  ],
+  "2026-12-01": [
+   {
+    "zone": "cuisses",
+    "etat": "gene",
+    "note": "courbatures au pic (J+2), très raide au réveil"
    }
   ]
  }
