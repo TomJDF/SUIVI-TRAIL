@@ -282,8 +282,8 @@
     },
     {
      "jour": "Mar",
-     "titre": "GUMP raccourci (5 km)",
-     "seance": "Seulement si les jambes vont bien : 5 km avec le GUMP à ~7'/km, sous 140. Sinon repos."
+     "titre": "Home trainer 30 min (fait)",
+     "seance": "30 min de vélo d'appartement à la place du GUMP : bonne idée pour faire tourner les jambes sans les chocs."
     },
     {
      "jour": "Mer",
@@ -1222,6 +1222,15 @@
     "dp": 0,
     "duree": "59 min",
     "fc": 140
+   }
+  ],
+  "2026-12-01": [
+   {
+    "nom": "Home trainer 30 min (récup)",
+    "type": "Ride",
+    "km": 0,
+    "dp": 0,
+    "duree": "30 min"
    }
   ]
  },
