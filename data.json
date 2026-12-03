@@ -287,13 +287,13 @@
     },
     {
      "jour": "Mer",
-     "titre": "Repos ou Récup 15 min",
-     "seance": "Séance Récup (sans la planche latérale si la fesse tire) ou repos."
+     "titre": "CAB allégé (fait)",
+     "seance": "Frac 600/400 très allégé avec le CAB, jambes encore douloureuses."
     },
     {
      "jour": "Jeu",
-     "titre": "Footing facile 30-40 min",
-     "seance": "Si plus de courbatures : 30-40 min sous 141, sur le plat."
+     "titre": "GUMP en ville 10 km / 300 D+, très doux",
+     "seance": "Avec les derniers du groupe, sous 140. Descentes au pas : les cuisses ne sont pas encore remises."
     },
     {
      "jour": "Ven",
@@ -1216,7 +1216,7 @@
   ],
   "2026-12-02": [
    {
-    "nom": "Course à pied en soirée",
+    "nom": "CAB : frac 600/400 très allégé",
     "type": "Run",
     "km": 9.9,
     "dp": 0,
@@ -1301,6 +1301,13 @@
     "zone": "cuisses",
     "etat": "gene",
     "note": "courbatures au pic (J+2), très raide au réveil"
+   }
+  ],
+  "2026-12-03": [
+   {
+    "zone": "cuisses",
+    "etat": "gene",
+    "note": "encore des courbatures à J+4 (CAB allégé la veille)"
    }
   ]
  }
