@@ -730,10 +730,11 @@
    "vfc": 88,
    "fc_min": 49,
    "fc_moy": 55,
-   "duree": "7h39",
-   "coucher": "23:43",
+   "duree": "~6h45",
+   "coucher": "00:40",
    "lever": "07:27",
-   "score": 81
+   "score": 81,
+   "note": "couché vers 00h40 selon Tom (la montre a compté dès 23h43)"
   }
  },
  "pas": {
