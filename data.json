@@ -292,18 +292,18 @@
     },
     {
      "jour": "Jeu",
-     "titre": "GUMP en ville 10 km / 300 D+, très doux",
+     "titre": "GUMP en ville 9,5 km / 310 D+ (fait)",
      "seance": "Avec les derniers du groupe, sous 140. Descentes au pas : les cuisses ne sont pas encore remises."
     },
     {
      "jour": "Ven",
-     "titre": "Repos",
-     "seance": "Repos."
+     "titre": "Renfo / mobilité léger",
+     "seance": "Séance Mobilité ou Récup légère. Pas de travail lourd des cuisses."
     },
     {
      "jour": "Sam",
-     "titre": "Sortie facile 1h",
-     "seance": "1h facile, un peu de dénivelé si les cuisses sont revenues, sous 145. Pas de descente rapide."
+     "titre": "Footing facile 45 min-1h",
+     "seance": "Sous 141, plutôt sur le plat. Si les cuisses tirent encore : home trainer 45 min à la place."
     },
     {
      "jour": "Dim",
@@ -735,6 +735,12 @@
    "lever": "07:27",
    "score": 81,
    "note": "couché vers 00h40 selon Tom (la montre a compté dès 23h43)"
+  },
+  "2026-12-04": {
+   "coucher": "22:50",
+   "lever": "07:10",
+   "duree": "8h20",
+   "note": "sans montre"
   }
  },
  "pas": {
@@ -1237,12 +1243,11 @@
   ],
   "2026-12-03": [
    {
-    "nom": "Course à pied en soirée",
+    "nom": "GUMP en ville, très doux avec les derniers",
     "type": "Run",
     "km": 9.5,
     "dp": 310,
-    "duree": "1h18",
-    "fc": 124
+    "duree": "1h19"
    }
   ]
  },
