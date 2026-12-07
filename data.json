@@ -313,7 +313,7 @@
    ]
   },
   "2026-12-07": {
-   "prevu": "transition : ~28-30 km · ~800 m D+",
+   "prevu": "transition : ~25 km + Urban Trail de Borgo (9 km · 300 D+)",
    "jours": [
     {
      "jour": "Lun",
@@ -328,27 +328,27 @@
     {
      "jour": "Mer",
      "titre": "CAB : reprise contrôlée",
-     "seance": "Seulement si le flanc va mieux (ou feu vert du médecin). Fractions à 85-90 % de l'effort, pas à fond."
+     "seance": "Seulement si le flanc va mieux (ou feu vert du médecin). Fractions à 85-90 % de l'effort, pas à fond : la séance dure de la semaine, c'est samedi."
     },
     {
      "jour": "Jeu",
      "titre": "GUMP footing facile ou Renfo P1",
-     "seance": "GUMP sous 141, passages raides marchés. Sinon Renfo P1 Hanches."
+     "seance": "GUMP sous 141, passages raides marchés. Sinon Renfo P1 Hanches, léger."
     },
     {
      "jour": "Ven",
-     "titre": "Repos ou 40 min facile",
-     "seance": "Repos, ou 40 min sous 141 si les jambes en redemandent. Coucher avant 23h30."
+     "titre": "Repos",
+     "seance": "Repos, veille de course. Coucher avant 23h30."
     },
     {
      "jour": "Sam",
-     "titre": "Trail « tout couru » 1h15-1h30, pentes douces",
-     "seance": "Tout courir à petits pas, mais sur un parcours aux pentes douces (5-12 %), ~400-500 m D+ : c'est là que tu peux rester vers 145-150. Au-dessus de ~15 %, la marche rapide est normale. Si tu refais le parcours d'Olmeta (montée à ~18 %), compte-la comme ta séance moyenne de la semaine : 155-160 y est inévitable."
+     "titre": "URBAN TRAIL DE BORGO (soir)",
+     "seance": "9 km / 300 D+. Si le flanc est réglé : tu peux la courir pour de vrai, c'est la séance de qualité de la semaine. Départ contrôlé le premier km, puis tu tiens 165-170 dans les montées et tu relances en courant derrière chaque bosse. Échauffement 15 min."
     },
     {
      "jour": "Dim",
-     "titre": "Repos ou rando",
-     "seance": "Rando tranquille ou repos. La Base hiver démarre le 14/12 (Lisula di Notte le 19/12 en mode cohésion)."
+     "titre": "Footing ou rando très facile",
+     "seance": "45 min très facile ou rando tranquille. La Base hiver démarre lundi 14/12."
     }
    ]
   }
