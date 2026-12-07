@@ -311,6 +311,46 @@
      "seance": "Repos ou rando tranquille. La Base hiver démarre la semaine suivante."
     }
    ]
+  },
+  "2026-12-07": {
+   "prevu": "transition : ~28-30 km · ~800 m D+",
+   "jours": [
+    {
+     "jour": "Lun",
+     "titre": "Repos + hydratation",
+     "seance": "Reins / bas des flancs : repos, 2 à 2,5 L d'eau dans la journée, urines claires. Pas d'ibuprofène. Mobilité douce le soir si envie."
+    },
+    {
+     "jour": "Mar",
+     "titre": "GUMP footing facile",
+     "seance": "Seulement si les flancs vont mieux et les urines sont claires : ~8 km sous 141, au fond du groupe."
+    },
+    {
+     "jour": "Mer",
+     "titre": "CAB : reprise contrôlée",
+     "seance": "Séance du groupe, fractions à 85-90 % de l'effort, pas à fond. Retour au vrai travail de VMA la semaine prochaine."
+    },
+    {
+     "jour": "Jeu",
+     "titre": "Renfo P3 Mollets",
+     "seance": "Programme 3 avec la nouvelle descente de talon lente. C'est le chantier n°1 du bilan San Parteu (mollets cuits dès le km 2)."
+    },
+    {
+     "jour": "Ven",
+     "titre": "Repos ou 40 min facile",
+     "seance": "Repos, ou 40 min sous 141 si les jambes en redemandent. Coucher avant 23h30."
+    },
+    {
+     "jour": "Sam",
+     "titre": "Trail « tout couru » 1h15-1h30",
+     "seance": "Comme samedi dernier : tout courir, petits pas en montée, ~500-600 m D+. Plafond 150 dans les montées : si ça dépasse, tu raccourcis la foulée avant de marcher."
+    },
+    {
+     "jour": "Dim",
+     "titre": "Repos ou rando",
+     "seance": "Rando tranquille ou repos. La Base hiver démarre le 14/12 (Lisula di Notte le 19/12 en mode cohésion)."
+    }
+   ]
   }
  },
  "sommeil": {
@@ -931,6 +971,11 @@
    "etat": "ok",
    "score": 1,
    "note": "en baisse de jour en jour depuis la course, quasi plus rien"
+  },
+  "2026-12-07": {
+   "etat": "ok",
+   "score": 0,
+   "note": "dos et jambes ok"
   }
  },
  "seances": {
@@ -1268,11 +1313,21 @@
   ],
   "2026-12-06": [
    {
-    "nom": "Randonnée le midi",
+    "nom": "Rando Castiglione (après une soirée jusqu'à 3h)",
     "type": "Hike",
     "km": 13.1,
     "dp": 1228,
     "duree": "4h02"
+   }
+  ],
+  "2026-12-05": [
+   {
+    "nom": "Trail tout couru, cardio le plus bas possible",
+    "type": "TrailRun",
+    "km": 7.2,
+    "dp": 399,
+    "duree": "1h08",
+    "fc": 147
    }
   ]
  },
@@ -1366,6 +1421,13 @@
     "zone": "cuisses",
     "etat": "ok",
     "note": "presque remises : un peu senties dans les descentes du GUMP la veille, rien ce matin"
+   }
+  ],
+  "2026-12-07": [
+   {
+    "zone": "bas des flancs / reins, surtout à gauche",
+    "etat": "gene",
+    "note": "après soirée arrosée jusqu'à 3h + rando 13 km / 1 230 D+ : déshydratation probable. À surveiller : fièvre, urines foncées ou brûlures, douleur qui ne bouge pas avec les mouvements"
    }
   ]
  }
