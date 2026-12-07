@@ -327,8 +327,8 @@
     },
     {
      "jour": "Mer",
-     "titre": "CAB : reprise contrôlée",
-     "seance": "Seulement si le flanc va mieux (ou feu vert du médecin). Fractions à 85-90 % de l'effort, pas à fond : la séance dure de la semaine, c'est samedi."
+     "titre": "CAB à fond : la séance de qualité",
+     "seance": "Si le flanc est réglé (ou feu vert du médecin) : séance complète du groupe, à fond mais propre, 15 min d'échauffement. Si le flanc travaille encore : repos, et on garde la qualité pour plus tard."
     },
     {
      "jour": "Jeu",
@@ -338,12 +338,12 @@
     {
      "jour": "Ven",
      "titre": "Renfo P1 Hanches, version activation",
-     "seance": "Veille de course : 1 à 2 tours, sans charge, jamais jusqu'à l'échec. Planche latérale, hip thrust 1 jambe et farmer walk : c'est ce qui tient le dos. Pas de fente bulgare lourde. Coucher avant 23h30."
+     "seance": "1 à 2 tours, sans charge, jamais jusqu'à l'échec. Planche latérale, hip thrust 1 jambe et farmer walk : c'est ce qui tient le dos. Coucher avant 23h30."
     },
     {
      "jour": "Sam",
-     "titre": "URBAN TRAIL DE BORGO (soir)",
-     "seance": "9 km / 300 D+. Si le flanc est réglé : tu peux la courir pour de vrai, c'est la séance de qualité de la semaine. Départ contrôlé le premier km, puis tu tiens 165-170 dans les montées et tu relances en courant derrière chaque bosse. Échauffement 15 min."
+     "titre": "Urban Trail de Borgo en groupe (balade)",
+     "seance": "9 km / 300 D+ en groupe, pour le plaisir : sous 150, tu cours les bosses à petits pas et tu relances derrière, sans chercher de chrono."
     },
     {
      "jour": "Dim",
