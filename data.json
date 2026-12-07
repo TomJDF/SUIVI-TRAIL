@@ -323,7 +323,7 @@
     {
      "jour": "Mar",
      "titre": "GUMP footing facile",
-     "seance": "Seulement si les flancs vont mieux et les urines sont claires : ~8 km sous 141, au fond du groupe."
+     "seance": "Seulement après avis médical ou si la douleur au flanc a disparu : ~8 km sous 141, au fond du groupe. Sinon repos."
     },
     {
      "jour": "Mer",
@@ -1427,7 +1427,7 @@
    {
     "zone": "bas des flancs / reins, surtout à gauche",
     "etat": "gene",
-    "note": "après soirée arrosée jusqu'à 3h + rando 13 km / 1 230 D+ : déshydratation probable. À surveiller : fièvre, urines foncées ou brûlures, douleur qui ne bouge pas avec les mouvements"
+    "note": "après soirée arrosée jusqu'à 3h + rando 13 km / 1 230 D+ : déshydratation probable. À surveiller : fièvre, urines foncées ou brûlures, douleur qui ne bouge pas avec les mouvements · Tom : douleur profonde qui travaille sans bouger, pas musculaire → avis médical conseillé"
    }
   ]
  }
