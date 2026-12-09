@@ -322,13 +322,13 @@
     },
     {
      "jour": "Mar",
-     "titre": "Renfo P1 Hanches",
+     "titre": "Renfo P1 Hanches (fait)",
      "seance": "Programme 1 complet, 2 tours. Fente bulgare sans charge cette semaine pour garder les cuisses fraîches pour le CAB. Si le flanc gauche se réveille pendant le gainage, tu arrêtes cet exercice."
     },
     {
      "jour": "Mer",
-     "titre": "CAB : à fond OU léger (décision le matin)",
-     "seance": "Feu vert pour le CAB à fond si les 4 cases sont cochées : flanc réglé, VFC ≥ 75, FC de nuit ≤ 52, jambes et sensations bonnes. Sinon CAB léger (85 %) ou repos, et la séance appuyée passe à Borgo samedi. Une seule séance appuyée dans la semaine."
+     "titre": "CAB léger (85 %)",
+     "seance": "VFC 70 et FC de nuit 54 après une journée stressante : CAB en version légère, fractions à 85 %, pas de sprint. La séance appuyée passe à Borgo samedi si la VFC est revenue au-dessus de 75."
     },
     {
      "jour": "Jeu",
@@ -337,13 +337,13 @@
     },
     {
      "jour": "Ven",
-     "titre": "Renfo P3 Mollets, version légère",
-     "seance": "Veille de Borgo : 1 à 2 tours, sans le squat sauté. Descente de talon : 2 × 8, sans charge (exercice nouveau, il donne des courbatures les premières fois). Si Borgo se court à fond (CAB léger mercredi) : remplace par la séance Récup. Coucher avant 23h30."
+     "titre": "Séance Récup (veille de course)",
+     "seance": "Borgo devient la séance appuyée : séance Récup 15 min (gainage, bassin, fessiers), pas de mollets la veille. Coucher avant 23h30."
     },
     {
      "jour": "Sam",
-     "titre": "Urban Trail de Borgo (balade OU course)",
-     "seance": "Si le CAB a été à fond : en groupe, sous 150, relances après les bosses. Sinon, et si tout va bien : tu la cours (départ contrôlé, 165-170 dans les montées, relances). 15 min d'échauffement dans les deux cas."
+     "titre": "Urban Trail de Borgo : la séance appuyée (si feu vert)",
+     "seance": "Si VFC ≥ 75, FC de nuit ≤ 52 et bonnes sensations : tu la cours. Départ contrôlé le premier km, 165-170 dans les montées, relance en courant derrière chaque bosse. 15 min d'échauffement. Sinon : en groupe, sous 150."
     },
     {
      "jour": "Dim",
@@ -811,7 +811,7 @@
    "score": 80,
    "rem": 31,
    "profond": 25,
-   "note": "pas d'alcool, couché tôt, beaucoup rêvé (2h37 de paradoxal, contre ~1h35 d'habitude)"
+   "note": "pas d'alcool, couché tôt, beaucoup rêvé (2h37 de paradoxal, contre ~1h35 d'habitude) · journée de la veille stressante (perso) : explique la VFC basse"
   }
  },
  "pas": {
@@ -1351,6 +1351,15 @@
     "duree": "1h08",
     "fc": 147
    }
+  ],
+  "2026-12-08": [
+   {
+    "nom": "Renfo P1 Hanches",
+    "type": "Renfo",
+    "km": 0,
+    "dp": 0,
+    "duree": "~30 min"
+   }
   ]
  },
  "douleurs": {
@@ -1450,6 +1459,13 @@
     "zone": "bas des flancs / reins, surtout à gauche",
     "etat": "gene",
     "note": "après soirée arrosée jusqu'à 3h + rando 13 km / 1 230 D+ : déshydratation probable. À surveiller : fièvre, urines foncées ou brûlures, douleur qui ne bouge pas avec les mouvements · Tom : douleur profonde qui travaille sans bouger, pas musculaire → avis médical conseillé"
+   }
+  ],
+  "2026-12-09": [
+   {
+    "zone": "flanc gauche",
+    "etat": "ok",
+    "note": "plus rien"
    }
   ]
  }
