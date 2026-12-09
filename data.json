@@ -800,6 +800,18 @@
    "coucher": "23:15",
    "lever": "07:20",
    "score": 80
+  },
+  "2026-12-09": {
+   "vfc": 70,
+   "fc_min": 54,
+   "fc_moy": 60,
+   "duree": "8h22",
+   "coucher": "22:56",
+   "lever": "07:18",
+   "score": 80,
+   "rem": 31,
+   "profond": 25,
+   "note": "pas d'alcool, couché tôt, beaucoup rêvé (2h37 de paradoxal, contre ~1h35 d'habitude)"
   }
  },
  "pas": {
