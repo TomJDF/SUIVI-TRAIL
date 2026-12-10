@@ -317,7 +317,7 @@
    ]
   },
   "2026-12-07": {
-   "prevu": "transition : ~25 km + Urban Trail de Borgo (9 km · 300 D+)",
+   "prevu": "malade à partir du 09/12 : repos",
    "jours": [
     {
      "jour": "Lun",
@@ -331,28 +331,28 @@
     },
     {
      "jour": "Mer",
-     "titre": "CAB léger (85 %)",
-     "seance": "VFC 70 et FC de nuit 54 après une journée stressante : CAB en version légère, fractions à 85 %, pas de sprint. La séance appuyée passe à Borgo samedi si la VFC est revenue au-dessus de 75."
+     "titre": "Téléthon Corte (fait, déjà malade)",
+     "seance": "9,3 km / 420 D+ au Téléthon de Corte, déjà mal au ventre avant, explosé après le premier tour, rentré avec de la fièvre."
     },
     {
      "jour": "Jeu",
-     "titre": "GUMP footing facile",
-     "seance": "GUMP sous 141, passages raides marchés."
+     "titre": "Malade : repos complet",
+     "seance": "Fièvre et ventre en vrac : repos, boire souvent (eau + sels ou bouillon), manger léger (riz, pâtes, compote, banane). Paracétamol si besoin, pas d'ibuprofène."
     },
     {
      "jour": "Ven",
-     "titre": "Séance Récup (veille de course)",
-     "seance": "Borgo devient la séance appuyée : séance Récup 15 min (gainage, bassin, fessiers), pas de mollets la veille. Coucher avant 23h30."
+     "titre": "Repos",
+     "seance": "Repos tant qu'il y a de la fièvre. Pas de renfo."
     },
     {
      "jour": "Sam",
-     "titre": "Urban Trail de Borgo : la séance appuyée (si feu vert)",
-     "seance": "Si VFC ≥ 75, FC de nuit ≤ 52 et bonnes sensations : tu la cours. Départ contrôlé le premier km, 165-170 dans les montées, relance en courant derrière chaque bosse. 15 min d'échauffement. Sinon : en groupe, sous 150."
+     "titre": "Borgo : non (malade)",
+     "seance": "Pas de course : il faut 48 h sans fièvre et une FC de nuit revenue vers 50 avant de recourir. Si tu vas sur place pour le groupe, en spectateur."
     },
     {
      "jour": "Dim",
-     "titre": "Footing ou rando très facile",
-     "seance": "45 min très facile ou rando tranquille. La Base hiver démarre lundi 14/12."
+     "titre": "Repos ou marche",
+     "seance": "Repos, ou 30 min de marche si la fièvre est partie depuis la veille."
     }
    ]
   }
@@ -824,7 +824,7 @@
    "duree": "8h32",
    "coucher": "22:53",
    "lever": "07:25",
-   "score": 79
+   "note": "fièvre et ventre en vrac (gastro probable) : FC de nuit +25"
   }
  },
  "pas": {
@@ -1378,12 +1378,11 @@
   ],
   "2026-12-09": [
    {
-    "nom": "Téléthon Corte",
+    "nom": "Téléthon Corte (déjà malade, explosé après le 1er tour)",
     "type": "Run",
     "km": 9.3,
     "dp": 420,
-    "duree": "52 min",
-    "fc": 166
+    "duree": "55 min"
    }
   ]
  },
@@ -1491,6 +1490,13 @@
     "zone": "flanc gauche",
     "etat": "ok",
     "note": "plus rien"
+   }
+  ],
+  "2026-12-10": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "malade : fièvre, ventre en vrac depuis le 09/12"
    }
   ]
  }
