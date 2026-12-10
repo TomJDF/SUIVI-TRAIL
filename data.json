@@ -1491,13 +1491,25 @@
     "zone": "flanc gauche",
     "etat": "ok",
     "note": "plus rien"
+   },
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "épisode digestif : mal au ventre avant le Téléthon, fièvre et ventre en vrac la nuit (gastro probable, restes bien conservés)"
    }
   ],
   "2026-12-10": [
    {
     "zone": "ventre",
     "etat": "gene",
-    "note": "malade : fièvre, ventre en vrac depuis le 09/12"
+    "note": "suite de l'épisode du 09/12 : fatigué et barbouillé, plus de douleur"
+   }
+  ],
+  "2026-11-20": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "épisode digestif du 19 au 21/11 : crampes après crudités (betterave, radis, fenouil) et plat lentilles-poireaux, sans fièvre"
    }
   ]
  }
