@@ -61,7 +61,7 @@ const RACEPLAN = {
     titre:'San Parteu', date:'Dim. 29/11 · départ 9h · place de Felicetu', obj:'Arrivée vers 12h30-12h45', km:22.2, dp:1830, step:0.2,
     officiel:'23,5 km · 1 950 m D+',
     bilan:{
-      res:"3h32'21 · 11e homme · 12e au scratch · 2e senior",
+      res:"3h32'21 · 11e homme · 12e au scratch · 2e senior · Betrail 55,51 (record, avant 54,42)",
       sous:"Top 10 à 2'18 (Quentin Santelli, 10e en 3h30'03). Pronostic : 12e-15e en 3h30-3h40. Nuit dans le van à 20 min du départ, couru en t-shirt.",
       rows:[
         ['Sommet San Parteu','10h30','10h34','mur à 953 m/h, FC 163, mollets qui chauffent ; 15e-20e place'],
