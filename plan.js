@@ -18,7 +18,7 @@ const PHASES = [
   { id:'base', name:'Base hiver', c:'--p1', start:'2026-12-14', end:'2027-02-14', km:[35,50], dp:[1000,1500],
     sub:'35 → 50 km/sem · 80 % sous 141 · renfo lourd',
     week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','CAB : VMA (30/30, 400, 1000), la séance dure'],['Jeu','GUMP en version légère : avec le groupe, sans forcer'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 2h30 → 3h30'],['Dim','Repos ou rando']],
-    focus:['Le volume facile développe les muscles, ton vrai point faible','Renfo lourd : descente de box et SLRDL lestés jusqu\'à 16 kg','Courses courtes = la séance de qualité de la semaine','Une semaine sur quatre allégée de 30 %'],
+    focus:['Repère Corte : sub 13h ≈ 57,6 sur Betrail (Restonica 2026). Toi : 55,5 à San Parteu → il faut +2 points d\'ici juillet','Le volume facile développe les muscles, ton vrai point faible','Renfo lourd : descente de box et SLRDL lestés jusqu\'à 16 kg','Courses courtes = la séance de qualité de la semaine','Une semaine sur quatre allégée de 30 %'],
     races:['cross','blanc','mandria'] },
   { id:'constr', name:'Construction', c:'--p2', start:'2027-02-15', end:'2027-04-11', km:[45,60], dp:[1500,2200],
     sub:'45 → 60 km/sem · seuil en côte · SL jusqu\'à 5h',
