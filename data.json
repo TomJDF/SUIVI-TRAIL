@@ -1511,6 +1511,13 @@
     "etat": "gene",
     "note": "épisode digestif du 19 au 21/11 : crampes après crudités (betterave, radis, fenouil) et plat lentilles-poireaux, sans fièvre"
    }
+  ],
+  "2026-12-11": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "vomissements dans la nuit du 10 au 11/12, arrêt de travail : suite de l'épisode du 09/12"
+   }
   ]
  }
 }
