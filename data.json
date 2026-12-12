@@ -347,13 +347,53 @@
     },
     {
      "jour": "Sam",
-     "titre": "Borgo : non (malade)",
-     "seance": "Pas de course : il faut 48 h sans fièvre et une FC de nuit revenue vers 50 avant de recourir. Si tu vas sur place pour le groupe, en spectateur."
+     "titre": "Repos (fin de gastro)",
+     "seance": "Repos, boire salé (bouillon, soluté), petits repas. Médecin si les urines restent foncées ou si le mal de tête persiste."
     },
     {
      "jour": "Dim",
-     "titre": "Repos ou marche",
-     "seance": "Repos, ou 30 min de marche si la fièvre est partie depuis la veille."
+     "titre": "Marche 30-45 min si ça va",
+     "seance": "Seulement si plus de fièvre, appétit revenu et urines claires. Sinon repos."
+    }
+   ]
+  },
+  "2026-12-14": {
+   "prevu": "reprise après la gastro : ~25 km, tout facile",
+   "jours": [
+    {
+     "jour": "Lun",
+     "titre": "Renfo Récup 15 min",
+     "seance": "Feu vert pour reprendre si : 48 h sans fièvre, appétit normal, urines claires, FC de nuit revenue vers 50-52. Séance Récup, sans forcer."
+    },
+    {
+     "jour": "Mar",
+     "titre": "GUMP facile 30-40 min",
+     "seance": "Au fond du groupe, sous 141, passages raides marchés. On écourte si les jambes sont vides."
+    },
+    {
+     "jour": "Mer",
+     "titre": "CAB léger ou repos",
+     "seance": "Pas de fractionné à fond cette semaine : échauffement + quelques lignes droites relâchées (travail des bras), ou repos si VFC sous 75."
+    },
+    {
+     "jour": "Jeu",
+     "titre": "Renfo P1 Hanches",
+     "seance": "Programme 1, 2 tours, sans charge lourde."
+    },
+    {
+     "jour": "Ven",
+     "titre": "Repos ou 30 min facile",
+     "seance": "Repos, ou 30 min très facile sous 141."
+    },
+    {
+     "jour": "Sam",
+     "titre": "Sortie facile 1h15",
+     "seance": "Terrain aux pentes douces, tout couru à petits pas vers 145-150, ~400 m D+. Boire et manger comme en vraie sortie."
+    },
+    {
+     "jour": "Dim",
+     "titre": "Repos ou rando",
+     "seance": "Rando tranquille ou repos. La vraie Base hiver repart le 21/12 si la semaine est passée sans souci."
     }
    ]
   }
