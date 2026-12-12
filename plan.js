@@ -48,7 +48,7 @@ const RACES = {
   mandria:  { d:'2027-02-14', label:'~15/02',  name:'Mandrialinca', f:'9 km · 900 D+' },
   figatellu:{ d:'2027-03-07', label:'mars',    name:'Figatellu o Pane Seccu', note:'date à confirmer (8 mars en 2026)', f:'10 km · 600 D+ · Ghisoni' },
   monte:    { d:'2027-03-29', label:'29/03',   name:'Trail di Monte', f:'13 km · 800 D+' },
-  gravona:  { d:'2027-04-18', label:'avril',   name:'Gravona', note:'date à confirmer', f:'Marathon 40 km · 2 600 D+ · Ucciani', key:true },
+  gravona:  { d:'2027-04-25', label:'25/04',   name:'Gravona', note:'Marathon de la Gravona · départ 7h · inscrit', f:'41 km · 2 500 D+ · Ucciani', key:true },
   venaco:   { d:'2027-05-02', label:'déb. mai', name:'Venaco', f:'19 km · 2 000 D+' },
   pietralba:{ d:'2027-06-05', label:'05/06',   name:'Pietralba', note:'en contrôle', f:'L\'Alturaghja 45 km · 2 900 D+', key:true }
 };
