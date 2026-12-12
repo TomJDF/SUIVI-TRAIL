@@ -874,7 +874,17 @@
    "duree": "8h12",
    "coucher": "23:23",
    "lever": "07:35",
-   "score": 81
+   "note": "gastro, en récupération"
+  },
+  "2026-12-12": {
+   "vfc": 66,
+   "fc_min": 55,
+   "fc_moy": 59,
+   "duree": "8h30",
+   "coucher": "01:35",
+   "lever": "10:05",
+   "eveil_min": 12,
+   "note": "fin de gastro : ça remonte"
   }
  },
  "pas": {
