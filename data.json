@@ -352,8 +352,8 @@
     },
     {
      "jour": "Dim",
-     "titre": "Marche 30-45 min si ça va",
-     "seance": "Seulement si plus de fièvre, appétit revenu et urines claires. Sinon repos."
+     "titre": "Repos (avis médical)",
+     "seance": "Selles pâles + urines foncées : pas de rando tant qu'un médecin n'a pas vu ça."
     }
    ]
   },
@@ -1578,6 +1578,13 @@
     "zone": "ventre",
     "etat": "gene",
     "note": "pas de vomissements (c'était pour le message d'absence) ; ventre toujours pas terrible, riz, 2 L bus, urines encore un peu foncées le soir"
+   }
+  ],
+  "2026-12-12": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "ventre toujours pas bien, selles claires (pâles) + urines foncées la veille → avis médical le jour même conseillé ; rando du 13/12 annulée"
    }
   ]
  }
