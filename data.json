@@ -887,13 +887,14 @@
    "note": "fin de gastro : ça remonte"
   },
   "2026-12-13": {
-   "vfc": 55,
-   "fc_min": 58,
-   "fc_moy": 61,
-   "duree": "5h11",
+   "vfc": 57,
+   "fc_min": 57,
+   "fc_moy": 60,
+   "duree": "8h30",
    "coucher": "00:27",
-   "lever": "05:38",
-   "score": 76
+   "lever": "08:57",
+   "eveil_min": 2,
+   "note": "malade : VFC qui redescend, FC de nuit qui remonte"
   }
  },
  "pas": {
