@@ -1597,6 +1597,13 @@
     "etat": "gene",
     "note": "ventre toujours pas bien, selles claires (pâles) + urines foncées la veille → avis médical le jour même conseillé ; rando du 13/12 annulée · soir : douleur et gonflement sous les côtes à droite → vu au pôle santé de Biguglia : Acupan à la demande, Spasfon 7 j, prise de sang à jeun le 13/12 (bilan hépatique, bilirubine, lipase, NFS, CRP, ionogramme, créatinine, ECBU, TSH, EAL, ferritine)"
    }
+  ],
+  "2026-12-13": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "prise de sang faite : CRP 21 (octobre : 7,8), test supplémentaire ajouté par le labo, retour au labo le 14/12"
+   }
   ]
  }
 }
