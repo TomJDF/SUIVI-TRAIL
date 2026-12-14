@@ -595,7 +595,7 @@ function vJour(day){
 }
 
 /* ================= FORME : dos, douleurs, sommeil, pas ================= */
-let fMon = null;
+let fMon = null, BIO = [];
 const J3 = ['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'];
 const sev = x => x.score != null ? +x.score : ({ ok:0, gene:2, douleur:5 }[x.etat] || 0);
 const sevSt = n => n <= 0 ? 'ok' : n <= 3 ? 'mid' : 'low';
@@ -635,6 +635,10 @@ function vForme(){
   const worn = days.map(k => PAS[k]).filter(v => v != null && v >= 1500);
   h += card('', 'Pas', worn.length ? 'moy. <b>' + nf(avgOf(worn)) + '</b> · ' + worn.length + ' jour' + (worn.length > 1 ? 's' : '') : 'montre pas portée la journée',
     strip(fMon, k => PAS[k] == null ? null : PAS[k] >= 1500 ? ['n', dec(PAS[k] / 1000, PAS[k] >= 10000 ? 0 : 1) + 'k'] : ['', '–']));
+  // Bilans sanguins
+  if (BIO.length){ const crp = BIO.filter(b => b.valeurs && b.valeurs.CRP), last = BIO[BIO.length-1];
+    h += card('#forme/bio', 'Bilans sanguins', crp.length ? 'CRP <b>' + esc(crp[crp.length-1].valeurs.CRP) + '</b>' + (crp.length > 1 ? ' · avant ' + esc(crp[crp.length-2].valeurs.CRP) : '') : esc(fmt(D(last.date))),
+      '<p class="muted" style="margin:6px 0 0">Dernier : ' + esc(fmt(D(last.date))) + ' · ' + esc(last.motif) + '</p>'); }
   h += '<p class="foot">Nuit et pas : la montre, relevés chaque matin à 8 h · dos et douleurs : ce que tu me dis</p>';
   $('view').innerHTML = h;
   $('f-prev').onclick = () => { fMon = add(fMon, -7); route(); };
@@ -656,6 +660,13 @@ function vDouleurs(){
   h += '<div class="card blk hist">' + (ks.length ? ks.map(k => (DOUL[k]).map(x => hrow(k,
       '<b>' + esc(x.zone) + '</b> <span class="st ' + sevSt(sev(x)) + '">' + esc(x.score != null ? x.score + '/10' : ({ ok:'passé', gene:'gêne', douleur:'douleur' }[x.etat] || '')) + '</span>',
       x.note ? esc(x.note) : '')).join('')).join('') : '<p class="muted">Rien de signalé.</p>') + '</div>';
+  $('view').innerHTML = h;
+}
+function vBio(){
+  let h = BACK('Forme') + '<div class="page-h"><p class="eyebrow">Historique</p><h1>Bilans sanguins</h1><p class="sub">Envoie-moi chaque bilan : je le compare aux précédents et je le relie à l\'entraînement.</p></div>';
+  h += '<div class="card blk hist">' + BIO.slice().reverse().map(b => hrow(b.date,
+      '<b>' + esc(b.motif) + '</b><br>' + Object.entries(b.valeurs || {}).map(([k,v]) => esc(k) + ' <b>' + esc(v) + '</b>').join(' · '),
+      b.note ? esc(b.note) : '')).join('') + '</div>';
   $('view').innerHTML = h;
 }
 function vSommeil(){
@@ -860,6 +871,7 @@ function route(){
   else if (tab === 'forme' && parts[1] === 'dos') vDos();
   else if (tab === 'forme' && parts[1] === 'douleurs') vDouleurs();
   else if (tab === 'forme' && parts[1] === 'sommeil') vSommeil();
+  else if (tab === 'forme' && parts[1] === 'bio') vBio();
   else if (tab === 'forme' || parts[1] === 'forme') vForme();
   else if (tab === 'saison' && parts[1] === 'phase') vPhase(parts[2]);
   else if (tab === 'saison' && parts[1] === 'restonica') vResto();
@@ -928,7 +940,7 @@ window.addEventListener('message', e => {
 /* ================= DONNÉES ================= */
 function apply(d){
   WEEKS = d.semaines || {}; RESULTS = d.resultats || {}; PLANS = d.plan || {}; SLEEP = d.sommeil || {};
-  PAS = d.pas || {}; SEANCES = d.seances || {}; DOS = d.dos || {}; DOUL = d.douleurs || {}; MAJ = d.maj || '';
+  PAS = d.pas || {}; SEANCES = d.seances || {}; DOS = d.dos || {}; DOUL = d.douleurs || {}; BIO = d.bio || []; MAJ = d.maj || '';
 }
 function header(){ const d = Math.ceil((RACE - today) / DAY); $('cd').textContent = d > 0 ? 'J-' + d : 'Jour J'; }
 async function loadData(){

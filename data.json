@@ -358,42 +358,42 @@
    ]
   },
   "2026-12-14": {
-   "prevu": "reprise après la gastro : ~25 km, tout facile",
+   "prevu": "malade : repos, reprise selon les résultats",
    "jours": [
     {
      "jour": "Lun",
-     "titre": "Renfo Récup 15 min",
-     "seance": "Feu vert pour reprendre si : 48 h sans fièvre, appétit normal, urines claires, FC de nuit revenue vers 50-52. Séance Récup, sans forcer."
+     "titre": "Malade : repos (arrêt)",
+     "seance": "CRP 17 (21 la veille). Réhydratation avec soluté, repas simples peu gras. Résultats du bilan à récupérer."
     },
     {
      "jour": "Mar",
-     "titre": "GUMP facile 30-40 min",
-     "seance": "Au fond du groupe, sous 141, passages raides marchés. On écourte si les jambes sont vides."
+     "titre": "Repos",
+     "seance": "Repos tant que le ventre n'est pas revenu."
     },
     {
      "jour": "Mer",
-     "titre": "CAB léger ou repos",
-     "seance": "Pas de fractionné à fond cette semaine : échauffement + quelques lignes droites relâchées (travail des bras), ou repos si VFC sous 75."
+     "titre": "Repos ou marche 20-30 min",
+     "seance": "Marche seulement si plus de diarrhée depuis 24 h et appétit revenu."
     },
     {
      "jour": "Jeu",
-     "titre": "Renfo P1 Hanches",
-     "seance": "Programme 1, 2 tours, sans charge lourde."
+     "titre": "Renfo Récup 15 min si ça va",
+     "seance": "Feu vert si : 48 h sans fièvre ni diarrhée, FC de nuit vers 52, VFC au-dessus de 70."
     },
     {
      "jour": "Ven",
-     "titre": "Repos ou 30 min facile",
-     "seance": "Repos, ou 30 min très facile sous 141."
+     "titre": "Marche ou 20-30 min très facile",
+     "seance": "Premier footing très facile seulement si tout le reste est revenu."
     },
     {
      "jour": "Sam",
-     "titre": "Sortie facile 1h15",
-     "seance": "Terrain aux pentes douces, tout couru à petits pas vers 145-150, ~400 m D+. Boire et manger comme en vraie sortie."
+     "titre": "Sortie facile 45 min-1h",
+     "seance": "Seulement si la semaine s'est bien passée. Sinon marche."
     },
     {
      "jour": "Dim",
-     "titre": "Repos ou rando",
-     "seance": "Rando tranquille ou repos. La vraie Base hiver repart le 21/12 si la semaine est passée sans souci."
+     "titre": "Repos ou marche",
+     "seance": "On construit la vraie reprise la semaine suivante."
     }
    ]
   }
@@ -1613,5 +1613,35 @@
     "note": "CRP 17 (21 la veille) : en baisse ; retour au pôle santé"
    }
   ]
- }
+ },
+ "bio": [
+  {
+   "date": "2026-10-30",
+   "motif": "Bilan mal de dos (généraliste)",
+   "valeurs": {
+    "CRP": "7,8",
+    "VS": "10",
+    "Gammaglobulines": "14,7",
+    "B12": "187",
+    "Ferritine": "86"
+   },
+   "note": "CRP un peu haute (N < 5), B12 basse-normale. Reste normal."
+  },
+  {
+   "date": "2026-12-13",
+   "motif": "Gastro qui traîne, flanc droit, selles claires",
+   "valeurs": {
+    "CRP": "21"
+   },
+   "note": "Foie, bilirubine, lipase, reins, NFS, ECBU : résultats en attente."
+  },
+  {
+   "date": "2026-12-14",
+   "motif": "Contrôle CRP",
+   "valeurs": {
+    "CRP": "17"
+   },
+   "note": "En baisse : l'inflammation recule."
+  }
+ ]
 }
