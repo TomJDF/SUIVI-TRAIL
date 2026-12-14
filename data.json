@@ -1603,7 +1603,14 @@
    {
     "zone": "ventre",
     "etat": "gene",
-    "note": "prise de sang faite : CRP 21 (octobre : 7,8), test supplémentaire ajouté par le labo, retour au labo le 14/12"
+    "note": "prise de sang faite : CRP 21 (octobre : 7,8), test supplémentaire ajouté par le labo, retour au labo le 14/12 · soir : plus gros épisode de diarrhée depuis le début"
+   }
+  ],
+  "2026-12-14": [
+   {
+    "zone": "ventre",
+    "etat": "gene",
+    "note": "CRP 17 (21 la veille) : en baisse ; retour au pôle santé"
    }
   ]
  }
