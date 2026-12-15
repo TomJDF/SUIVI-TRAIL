@@ -1649,9 +1649,12 @@
    "date": "2026-12-14",
    "motif": "Contrôle CRP",
    "valeurs": {
-    "CRP": "17"
+    "CRP": "17",
+    "ECBU leucocytes": "36 000/ml",
+    "Hématies": "5 000/ml",
+    "Culture": "stérile"
    },
-   "note": "En baisse : l'inflammation recule."
+   "note": "CRP en baisse. Urines jaune foncé, un peu de globules blancs mais aucune bactérie : pas d'infection urinaire."
   }
  ]
 }
