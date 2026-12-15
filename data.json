@@ -1641,9 +1641,21 @@
    "date": "2026-12-13",
    "motif": "Gastro qui traîne, flanc droit, selles claires",
    "valeurs": {
-    "CRP": "21"
+    "CRP": "21",
+    "ALAT": "11",
+    "ASAT": "19",
+    "Bilirubine": "12,6 (libre 10,1)",
+    "Lipase": "16",
+    "Créatinine": "8,7",
+    "Na/K": "140/4,1",
+    "Leucocytes": "5 600",
+    "Lymphocytes": "1 417",
+    "Ferritine": "72",
+    "TSH": "1,68",
+    "HDL": "0,37",
+    "LDL": "0,78"
    },
-   "note": "Foie, bilirubine, lipase, reins, NFS, ECBU : résultats en attente."
+   "note": "Foie, pancréas, reins, thyroïde normaux. Bilirubine à peine haute, surtout libre (déjà limite en mars et octobre). Lymphocytes un peu bas : typique d'une fin d'infection virale. HDL bas : à recontrôler une fois guéri."
   },
   {
    "date": "2026-12-14",
