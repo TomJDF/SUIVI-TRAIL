@@ -372,18 +372,18 @@
     },
     {
      "jour": "Mer",
-     "titre": "Repos ou marche 20-30 min",
-     "seance": "Marche seulement si plus de diarrhée depuis 24 h et appétit revenu."
+     "titre": "Petite balade (faite)",
+     "seance": "Plus de diarrhée de la journée, balade du soir qui a fait du bien. Douleur au flanc droit à la pression : plutôt musculaire, chaleur. Échographie si ça dure 3-4 jours."
     },
     {
      "jour": "Jeu",
-     "titre": "Renfo Récup 15 min si ça va",
-     "seance": "Feu vert si : 48 h sans fièvre ni diarrhée, FC de nuit vers 52, VFC au-dessus de 70."
+     "titre": "Marche 30 min ou Renfo Récup léger",
+     "seance": "Si la nuit est bonne et plus de diarrhée : marche 30 min ou séance Récup sans gainage latéral (le flanc droit). Pas encore de course."
     },
     {
      "jour": "Ven",
-     "titre": "Marche ou 20-30 min très facile",
-     "seance": "Premier footing très facile seulement si tout le reste est revenu."
+     "titre": "Marche ou 20 min très facile",
+     "seance": "Premier trot de 20 min seulement si 48 h sans diarrhée, flanc calme et FC de nuit vers 52."
     },
     {
      "jour": "Sam",
