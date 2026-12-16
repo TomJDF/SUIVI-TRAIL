@@ -383,24 +383,28 @@
      "jour": "Jeu",
      "titre": "Marche 30 min ou renfo léger",
      "seance": "Si la nuit est bonne et plus de diarrhée : marche 30 min ou séance Récup sans gainage latéral (le flanc droit). Pas encore de course.",
-     "km": 2.5
+     "km": 2.5,
+     "fc_max": 130
     },
     {
      "jour": "Ven",
      "titre": "Marche ou 20 min très facile",
      "seance": "Premier trot de 20 min seulement si 48 h sans diarrhée, flanc calme et FC de nuit vers 52.",
-     "km": 3
+     "km": 3,
+     "fc_max": 141
     },
     {
      "jour": "Sam",
      "titre": "Sortie facile 45 min-1h",
      "seance": "Seulement si la semaine s'est bien passée. Sinon marche.",
-     "km": 7
+     "km": 7,
+     "fc_max": 141
     },
     {
      "jour": "Dim",
      "titre": "Repos ou marche",
-     "seance": "On construit la vraie reprise la semaine suivante."
+     "seance": "On construit la vraie reprise la semaine suivante.",
+     "fc_max": 130
     }
    ]
   }

@@ -467,8 +467,11 @@ const slpSt = h => h == null ? 'no' : h >= 7 ? 'ok' : h >= 6 ? 'mid' : 'low';
 const DOS_ST = { ok:'ok', gene:'mid', douleur:'low' };
 const dosTxt = x => x ? (x.score != null ? x.score + '/10' : ({ ok:'rien', gene:'gêne', douleur:'douleur' }[x.etat] || '')) : '';
 const footKm = acts => acts.filter(a => PIED.includes(a.type)).reduce((t,a) => t + (+a.km || 0), 0);
+// FC moyenne des séances à pied du jour, et ce que le plan prévoit (km, FC max à ne pas dépasser)
+const footFc = acts => { const f = acts.filter(a => PIED.includes(a.type) && +a.fc).map(a => +a.fc); return f.length ? Math.round(f.reduce((s,x) => s + x, 0) / f.length) : 0; };
+const prevuTxt = j => [+j.km ? '~' + dec(j.km, j.km % 1 ? 1 : 0) + ' km' : '', +j.fc_max ? 'FC < ' + j.fc_max : ''].filter(Boolean).join(' · ');
 function actLine(a){
-  return '<div class="act"><b>' + esc(a.nom) + '</b><span>' + [a.km ? dec(a.km, 1) + ' km' : '', a.dp ? nf(a.dp) + ' m D+' : '', a.duree ? esc(a.duree) : '', a.fc ? 'FC ' + a.fc : ''].filter(Boolean).join(' · ') + '</span></div>';
+  return '<div class="act"><b>' + esc(a.nom) + '</b><span>' + [a.km ? dec(a.km, 1) + ' km' : '', a.dp ? nf(a.dp) + ' m D+' : '', a.duree ? esc(a.duree) : '', a.fc ? 'FC moy ' + a.fc : ''].filter(Boolean).join(' · ') + '</span></div>';
 }
 function lastNight(){
   if (SLEEP[iso(today)]) return iso(today);
@@ -566,7 +569,7 @@ function vSemaine(){
   const a = WEEKS[iso(mon)] || {}, tg = targetOf(mon), km = +a.km || 0, dp = +a.dplus || 0;
   h += '<div class="sec"><div class="sec-h"><h2>La semaine</h2><span>' + w.jours.filter(j => j.fait).length + ' / ' + w.jours.length + ' fait</span></div><div class="card"><ul class="days">' +
     w.jours.map((j,i) => {
-      const d = add(mon, i), k = footKm(j.acts), meta = k > 0 ? dec(k, k < 10 ? 1 : 0) + ' km' : (j.acts.length ? 'fait' : (+j.km ? '~' + dec(j.km, j.km < 10 && j.km % 1 ? 1 : 0) + ' km' : ''));
+      const d = add(mon, i), k = footKm(j.acts), fc = footFc(j.acts), meta = k > 0 ? dec(k, k < 10 ? 1 : 0) + ' km' + (fc ? ' · FC ' + fc : '') : (j.acts.length ? 'fait' : prevuTxt(j));
       return '<li class="' + (i === ti ? 'is-today ' : '') + (j.fait ? 'is-done' : '') + '"><button class="box' + (j.fait ? ' on' : '') + '" data-tog="' + i + '" aria-label="Marquer ' + JOURS[i] + ' comme fait" aria-pressed="' + j.fait + '"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></button>' +
         '<button class="drow" data-go="#semaine/jour/' + iso(d) + '"><span class="dj">' + esc(j.jour) + '<small>' + fmt(d) + '</small></span><span class="dt">' + esc(titre(j)) + '</span><span class="dm">' + meta + '</span>' + CHEV + '</button></li>';
     }).join('') + '</ul>' +
@@ -581,7 +584,7 @@ function vJour(day){
   const d = D(day), mon = mondayOf(d), i = (d.getDay()+6)%7, w = weekPlan(mon), j = w.jours[i] || { seance:'', acts:[] };
   const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoId(j.seance), pas = PAS[day];
   let h = BACK('Semaine') + '<div class="page-h"><p class="eyebrow">' + (day === iso(today) ? 'Aujourd\'hui · ' : '') + longDate(d) + '</p><h1>' + esc(titre(j) || 'Libre') + '</h1></div>';
-  if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p>' + (+j.km ? '<p class="muted">~' + dec(j.km, j.km % 1 ? 1 : 0) + ' km prévus</p>' : '') + '<div class="acts">' +
+  if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p>' + (prevuTxt(j) ? '<p class="muted">' + prevuTxt(j).replace('FC <', 'FC max') + '</p>' : '') + '<div class="acts">' +
     (rid && !j.fait && !fut ? '<button class="go" data-renfo="' + rid + '">Lancer la séance</button>' : '') +
     (!j.acts.length && !fut ? '<button class="go ghost" data-tog="' + i + '">' + (j.coche ? 'Pas fait finalement' : 'Marquer comme fait') + '</button>' : '') + '</div></div>';
   if (j.acts.length) h += '<div class="card blk"><div class="k">Fait</div>' + j.acts.map(actLine).join('') + '</div>';
