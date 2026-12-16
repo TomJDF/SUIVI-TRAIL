@@ -566,7 +566,7 @@ function vSemaine(){
   const a = WEEKS[iso(mon)] || {}, tg = targetOf(mon), km = +a.km || 0, dp = +a.dplus || 0;
   h += '<div class="sec"><div class="sec-h"><h2>La semaine</h2><span>' + w.jours.filter(j => j.fait).length + ' / ' + w.jours.length + ' fait</span></div><div class="card"><ul class="days">' +
     w.jours.map((j,i) => {
-      const d = add(mon, i), k = footKm(j.acts), meta = k > 0 ? dec(k, k < 10 ? 1 : 0) + ' km' : (j.acts.length ? 'fait' : '');
+      const d = add(mon, i), k = footKm(j.acts), meta = k > 0 ? dec(k, k < 10 ? 1 : 0) + ' km' : (j.acts.length ? 'fait' : (+j.km ? '~' + dec(j.km, j.km < 10 && j.km % 1 ? 1 : 0) + ' km' : ''));
       return '<li class="' + (i === ti ? 'is-today ' : '') + (j.fait ? 'is-done' : '') + '"><button class="box' + (j.fait ? ' on' : '') + '" data-tog="' + i + '" aria-label="Marquer ' + JOURS[i] + ' comme fait" aria-pressed="' + j.fait + '"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></button>' +
         '<button class="drow" data-go="#semaine/jour/' + iso(d) + '"><span class="dj">' + esc(j.jour) + '<small>' + fmt(d) + '</small></span><span class="dt">' + esc(titre(j)) + '</span><span class="dm">' + meta + '</span>' + CHEV + '</button></li>';
     }).join('') + '</ul>' +
@@ -581,7 +581,7 @@ function vJour(day){
   const d = D(day), mon = mondayOf(d), i = (d.getDay()+6)%7, w = weekPlan(mon), j = w.jours[i] || { seance:'', acts:[] };
   const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoId(j.seance), pas = PAS[day];
   let h = BACK('Semaine') + '<div class="page-h"><p class="eyebrow">' + (day === iso(today) ? 'Aujourd\'hui · ' : '') + longDate(d) + '</p><h1>' + esc(titre(j) || 'Libre') + '</h1></div>';
-  if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p><div class="acts">' +
+  if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p>' + (+j.km ? '<p class="muted">~' + dec(j.km, j.km % 1 ? 1 : 0) + ' km prévus</p>' : '') + '<div class="acts">' +
     (rid && !j.fait && !fut ? '<button class="go" data-renfo="' + rid + '">Lancer la séance</button>' : '') +
     (!j.acts.length && !fut ? '<button class="go ghost" data-tog="' + i + '">' + (j.coche ? 'Pas fait finalement' : 'Marquer comme fait') + '</button>' : '') + '</div></div>';
   if (j.acts.length) h += '<div class="card blk"><div class="k">Fait</div>' + j.acts.map(actLine).join('') + '</div>';

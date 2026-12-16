@@ -52,6 +52,10 @@
   "2026-12-07": {
    "km": 9.3,
    "dplus": 420
+  },
+  "2026-12-14": {
+   "km": 3.5,
+   "dplus": 328
   }
  },
  "resultats": {
@@ -378,17 +382,20 @@
     {
      "jour": "Jeu",
      "titre": "Marche 30 min ou renfo léger",
-     "seance": "Si la nuit est bonne et plus de diarrhée : marche 30 min ou séance Récup sans gainage latéral (le flanc droit). Pas encore de course."
+     "seance": "Si la nuit est bonne et plus de diarrhée : marche 30 min ou séance Récup sans gainage latéral (le flanc droit). Pas encore de course.",
+     "km": 2.5
     },
     {
      "jour": "Ven",
      "titre": "Marche ou 20 min très facile",
-     "seance": "Premier trot de 20 min seulement si 48 h sans diarrhée, flanc calme et FC de nuit vers 52."
+     "seance": "Premier trot de 20 min seulement si 48 h sans diarrhée, flanc calme et FC de nuit vers 52.",
+     "km": 3
     },
     {
      "jour": "Sam",
      "titre": "Sortie facile 45 min-1h",
-     "seance": "Seulement si la semaine s'est bien passée. Sinon marche."
+     "seance": "Seulement si la semaine s'est bien passée. Sinon marche.",
+     "km": 7
     },
     {
      "jour": "Dim",
@@ -1472,11 +1479,12 @@
   ],
   "2026-12-16": [
    {
-    "nom": "Petite balade du soir",
-    "type": "Walk",
-    "km": 0,
-    "dp": 0,
-    "duree": ""
+    "nom": "La reprise 🙏",
+    "type": "TrailRun",
+    "km": 3.5,
+    "dp": 328,
+    "duree": "55 min",
+    "fc": 139
    }
   ]
  },
