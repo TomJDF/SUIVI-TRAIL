@@ -1469,6 +1469,15 @@
     "dp": 420,
     "duree": "55 min"
    }
+  ],
+  "2026-12-16": [
+   {
+    "nom": "Petite balade du soir",
+    "type": "Walk",
+    "km": 0,
+    "dp": 0,
+    "duree": ""
+   }
   ]
  },
  "douleurs": {
@@ -1629,6 +1638,13 @@
     "zone": "ventre",
     "etat": "gene",
     "note": "diarrhée encore ce matin, toujours pas en forme (J7) ; bilan sanguin rassurant"
+   }
+  ],
+  "2026-12-16": [
+   {
+    "zone": "sous les côtes à droite",
+    "etat": "gene",
+    "note": "pas de diarrhée de la journée, plutôt en forme ; petite balade le soir qui a fait du bien, mais douleur sous les côtes à droite réapparue dans la descente"
    }
   ]
  },
