@@ -1686,6 +1686,18 @@
     "etat": "gene",
     "note": "pas de diarrhée de la journée, plutôt en forme ; petite balade le soir qui a fait du bien, mais douleur sous les côtes à droite réapparue dans la descente"
    }
+  ],
+  "2026-12-17": [
+   {
+    "zone": "flanc droit",
+    "etat": "ok",
+    "note": "plus rien"
+   },
+   {
+    "zone": "ventre",
+    "etat": "léger",
+    "note": "ça travaille encore un peu mais tranquille"
+   }
   ]
  },
  "bio": [
