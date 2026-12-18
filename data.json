@@ -917,17 +917,13 @@
    "score": 73
   },
   "2026-12-17": {
-   "vfc": 54,
+   "vfc": 55,
    "fc_min": 56,
-   "fc_moy": 59,
-   "duree": "7h18",
-   "coucher": "23:59",
-   "lever": "07:17",
-   "eveil_min": 0,
-   "score": 81,
-   "profond": "2h08",
-   "rem": "1h37",
-   "note": "bonne nuit (endormi vers minuit selon la montre, VFC moyenne de nuit 54) ; VFC et FC de nuit encore marquées par la maladie et la reprise d'hier"
+   "fc_moy": 63,
+   "duree": "7h11",
+   "coucher": "00:08",
+   "lever": "07:19",
+   "note": "VFC toujours basse ; FC moyenne de nuit en hausse (63 contre 59) après le footing de jeudi soir"
   },
   "2026-12-16": {
    "vfc": 54,
