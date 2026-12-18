@@ -1,5 +1,5 @@
 {
- "maj": "17/12/2026",
+ "maj": "18/12/2026",
  "semaines": {
   "2026-09-28": {
    "km": 29.7,
@@ -381,24 +381,24 @@
     },
     {
      "jour": "Jeu",
-     "titre": "Marche 30 min ou renfo léger",
-     "seance": "Si la nuit est bonne et plus de diarrhée : marche 30 min ou séance Récup sans gainage latéral (le flanc droit). Pas encore de course.",
+     "titre": "Footing 5 km (fait)",
+     "seance": "Couru 5,1 km à 7'00/km, 147 de FC moyenne : trop haut pour l'allure, le corps récupère encore.",
      "km": 2.5,
      "fc_max": 130
     },
     {
      "jour": "Ven",
-     "titre": "Marche ou 20 min très facile",
-     "seance": "Premier trot de 20 min seulement si 48 h sans diarrhée, flanc calme et FC de nuit vers 52.",
-     "km": 3,
-     "fc_max": 141
+     "titre": "Pas de course : marche",
+     "seance": "VFC qui ne remonte pas après deux sorties de suite. Marche 30-45 min ou séance Récup sans gainage latéral. Couché avant 23h.",
+     "km": 0,
+     "fc_max": 125
     },
     {
      "jour": "Sam",
-     "titre": "Sortie facile 45 min-1h",
-     "seance": "Seulement si la semaine s'est bien passée. Sinon marche.",
-     "km": 7,
-     "fc_max": 141
+     "titre": "Marche ou 30 min très facile",
+     "seance": "30 min très facile (FC 140 max) seulement si la nuit de vendredi donne VFC 65 ou plus et FC min 54 ou moins. Sinon marche.",
+     "km": 5,
+     "fc_max": 140
     },
     {
      "jour": "Dim",
@@ -1517,6 +1517,17 @@
     "dp": 328,
     "duree": "43 min",
     "fc": 139
+   }
+  ],
+  "2026-12-17": [
+   {
+    "nom": "Footing sous la pluie (Bastia)",
+    "type": "Run",
+    "km": 5.1,
+    "dp": 119,
+    "duree": "36 min",
+    "fc": 147,
+    "note": "7'00/km à 147 de moyenne (max 161) : FC trop haute pour l'allure, corps pas encore remis ; prévu sans course ce jour-là"
    }
   ]
  },
