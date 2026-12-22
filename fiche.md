@@ -1,4 +1,4 @@
-# Fiche athlète — Tom (mise à jour 17/12/2026)
+# Fiche athlète — Tom (mise à jour 22/12/2026)
 
 À lire au début de chaque conversation, et à mettre à jour au fur et à mesure (objectifs, santé, leçons, résultats). Le suivi au jour le jour va dans data.json. Tom écrit en français, tutoiement, réponses brèves et directes. **Une conversation = le coaching.** Le dev de l'app, le perso et le boulot se traitent dans d'autres conversations.
 
@@ -53,7 +53,7 @@
 
 ## Courses
 - Résultats 2026 : Pietralba (07/06) 44 km / 2 979 m D+ en 8h01 · Festa di u Sport 7 km 44e/296 · 5 km Portivechju 20'11 · U Periplu 16e/114 · Trail in Calvi 11 km : 1h01, 29e/323 · **San Parteu (29/11) : Betrail 55,51, record** · Téléthon Corte (09/12) couru malade, explosé après le 1er tour.
-- 2027 : cross de Corte (24/01) · Restonica Trail Blanc (31/01) · A Mandrialinca (14/02) · Figatellu (07/03) · Trail di Monte (29/03) · **Gravona (25/04, inscrit)** · Venaco (02/05) · Pietralba (05/06) · **Restonica 69 (10/07, inscrit)**. Les dates précises sont dans plan.js.
+- 2027 : cross de Corte (24/01) · Restonica Trail Blanc (31/01) · A Mandrialinca (14/02) · Figatellu (07/03) · Trail di Monte (29/03) · **Gravona (25/04, inscrit)** · Venaco (02/05) · **Pietralba, L'Alturaghja 45 km / 3 000 m D+ (sam. 05/06, inscrit)** · **Restonica 69 (10/07, inscrit)**. Les dates précises sont dans plan.js.
 
 ## Fonctionnement
 - Web app : https://tomjdf.github.io/SUIVI-TRAIL/ (dépôt TomJDF/SUIVI-TRAIL), utilisée uniquement sur iPhone. Onglets Semaine, Forme (dont Bilans sanguins), Saison, Renfo. Widget iPhone « Suivi Trail » (aux couleurs du logo) qui lit data.json.
