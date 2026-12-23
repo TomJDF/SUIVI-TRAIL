@@ -9,6 +9,7 @@
 - **À surveiller** : coproculture + parasitologie si la diarrhée revient ; échographie si la douleur au flanc revient (surtout après les repas) ; recontrôler HDL, B12 et vitamine D une fois guéri ; test de la maladie cœliaque seulement si les épisodes digestifs se répètent (ne pas arrêter le gluten avant). Tom tient un carnet des épisodes digestifs (data.json → douleurs).
 - **Reprise** : seulement après 48 h sans fièvre ni diarrhée, FC de nuit revenue vers 52 et VFC au-dessus de 70-75. Nuits : 14/12 VFC 64 · 15/12 VFC 65 · 16/12 VFC 54, FC min 56. Pas encore récupéré.
 - Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h32 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
+- 23/12 : aucune douleur, ni au dos ni ailleurs.
 - **Fin d'année légère, choix de Tom** : ~12 km la semaine de Noël, ~15-20 km la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 25-30 km la première semaine, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 23/12 : à relancer en premier.
 
 ## Objectifs
@@ -36,7 +37,7 @@
 
 ## Santé (hors maladie de décembre)
 - **Dos** : IRM 01/12/2025, possible sacro-iliite bilatérale, minime discopathie L5-S1. Profil inflammatoire (mieux en bougeant, pire au repos). CRP 7,8 le 30/10, pas de HLA-B27. Ne prend pas le kétoprofène, ne veut pas retourner chez le kiné. Avis rhumato si réveils nocturnes plusieurs fois par semaine ou raideur matinale > 30 min sur 3-4 semaines. Décision à Tom.
-- Dos calme depuis début décembre (17/12 : rien).
+- Dos calme depuis début décembre (23/12 : rien).
 - Ne jamais sauter les renfos trop longtemps : c'est ce qui tient le dos.
 
 ## Renfo (programmes de la kiné)

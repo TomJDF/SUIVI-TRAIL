@@ -1234,6 +1234,11 @@
    "etat": "ok",
    "score": 0,
    "note": "pas de douleur au dos"
+  },
+  "2026-12-23": {
+   "etat": "ok",
+   "score": 0,
+   "note": "rien, ni au dos ni ailleurs"
   }
  },
  "seances": {
@@ -1816,6 +1821,13 @@
     "zone": "ventre",
     "etat": "léger",
     "note": "ça travaille encore un peu mais tranquille"
+   }
+  ],
+  "2026-12-23": [
+   {
+    "zone": "flanc droit",
+    "etat": "ok",
+    "note": "plus rien, aucune douleur nulle part"
    }
   ]
  },
