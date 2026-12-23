@@ -1,14 +1,15 @@
-# Fiche athlète — Tom (mise à jour 22/12/2026)
+# Fiche athlète — Tom (mise à jour 23/12/2026)
 
 À lire au début de chaque conversation, et à mettre à jour au fur et à mesure (objectifs, santé, leçons, résultats). Le suivi au jour le jour va dans data.json. Tom écrit en français, tutoiement, réponses brèves et directes. **Une conversation = le coaching.** Le dev de l'app, le perso et le boulot se traitent dans d'autres conversations.
 
-## Où on en est (17/12/2026)
+## Où on en est (23/12/2026)
 - **Sortie de maladie.** Du 05 au 16/12 : grosse gastro virale probable, aggravée par l'accumulation (soirée jusqu'à 3h + rando 13 km / 1 228 m D+ le week-end du 5-6/12, stress familial le 08/12, Téléthon de Corte couru déjà malade le 09/12). Fièvre, diarrhée jusqu'au 15/12, douleur sous les côtes à droite (musculaire au vu de l'examen), arrêt de travail.
 - Bilans : 13/12 CRP 21, foie / pancréas / reins / thyroïde normaux, bilirubine un peu haute surtout libre (profil type Gilbert) ; 14/12 CRP 17, ECBU stérile. Tout est dans l'app, Forme → Bilans sanguins.
 - 17/12 : plus de diarrhée depuis le 16, flanc droit calme, ventre « travaille encore un peu mais tranquille », dos sans douleur.
 - **À surveiller** : coproculture + parasitologie si la diarrhée revient ; échographie si la douleur au flanc revient (surtout après les repas) ; recontrôler HDL, B12 et vitamine D une fois guéri ; test de la maladie cœliaque seulement si les épisodes digestifs se répètent (ne pas arrêter le gluten avant). Tom tient un carnet des épisodes digestifs (data.json → douleurs).
 - **Reprise** : seulement après 48 h sans fièvre ni diarrhée, FC de nuit revenue vers 52 et VFC au-dessus de 70-75. Nuits : 14/12 VFC 64 · 15/12 VFC 65 · 16/12 VFC 54, FC min 56. Pas encore récupéré.
-- Plan de la semaine du 14/12 (dans l'app) : marche jeudi, 20 min très facile vendredi si les feux sont verts, sortie facile 45 min-1h samedi, repos ou marche dimanche.
+- Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h32 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
+- **Fin d'année légère, choix de Tom** : ~12 km la semaine de Noël, ~15-20 km la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 25-30 km la première semaine, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 23/12 : à relancer en premier.
 
 ## Objectifs
 - **Restonica Trail by UTMB** : 69 km, 3 950 m D+, samedi 10/07/2027, départ 2h (Corte). Inscrit. **Objectif SUB 13H.**
