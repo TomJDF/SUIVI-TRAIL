@@ -1,8 +1,8 @@
-# Fiche athlète — Tom (mise à jour 23/12/2026)
+# Fiche athlète — Tom (mise à jour 30/12/2026)
 
 À lire au début de chaque conversation, et à mettre à jour au fur et à mesure (objectifs, santé, leçons, résultats). Le suivi au jour le jour va dans data.json. Tom écrit en français, tutoiement, réponses brèves et directes. **Une conversation = le coaching.** Le dev de l'app, le perso et le boulot se traitent dans d'autres conversations.
 
-## Où on en est (23/12/2026)
+## Où on en est (30/12/2026)
 - **Sortie de maladie.** Du 05 au 16/12 : grosse gastro virale probable, aggravée par l'accumulation (soirée jusqu'à 3h + rando 13 km / 1 228 m D+ le week-end du 5-6/12, stress familial le 08/12, Téléthon de Corte couru déjà malade le 09/12). Fièvre, diarrhée jusqu'au 15/12, douleur sous les côtes à droite (musculaire au vu de l'examen), arrêt de travail.
 - Bilans : 13/12 CRP 21, foie / pancréas / reins / thyroïde normaux, bilirubine un peu haute surtout libre (profil type Gilbert) ; 14/12 CRP 17, ECBU stérile. Tout est dans l'app, Forme → Bilans sanguins.
 - 17/12 : plus de diarrhée depuis le 16, flanc droit calme, ventre « travaille encore un peu mais tranquille », dos sans douleur.
@@ -10,7 +10,8 @@
 - **Reprise** : seulement après 48 h sans fièvre ni diarrhée, FC de nuit revenue vers 52 et VFC au-dessus de 70-75. Nuits : 14/12 VFC 64 · 15/12 VFC 65 · 16/12 VFC 54, FC min 56. Pas encore récupéré.
 - Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h32 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
 - 23/12 : aucune douleur, ni au dos ni ailleurs.
-- **Fin d'année légère, choix de Tom** : ~12 km la semaine de Noël, ~15-20 km la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 25-30 km la première semaine, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 23/12 : à relancer en premier.
+- 28-29/12 : reprise avec un trail (10,4 km / 512 m D+) et une rando (10 km / 953 m D+). Le 30/12, le dos se fait sentir un peu, rien d'alarmant : pas de renfo depuis le 08/12. Montre non portée la nuit jusqu'en janvier.
+- **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~25 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 25-30 km la première semaine, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
 
 ## Objectifs
 - **Restonica Trail by UTMB** : 69 km, 3 950 m D+, samedi 10/07/2027, départ 2h (Corte). Inscrit. **Objectif SUB 13H.**
@@ -37,7 +38,7 @@
 
 ## Santé (hors maladie de décembre)
 - **Dos** : IRM 01/12/2025, possible sacro-iliite bilatérale, minime discopathie L5-S1. Profil inflammatoire (mieux en bougeant, pire au repos). CRP 7,8 le 30/10, pas de HLA-B27. Ne prend pas le kétoprofène, ne veut pas retourner chez le kiné. Avis rhumato si réveils nocturnes plusieurs fois par semaine ou raideur matinale > 30 min sur 3-4 semaines. Décision à Tom.
-- Dos calme depuis début décembre (23/12 : rien).
+- Dos calme depuis début décembre (23/12 : rien ; 30/12 : se fait sentir un peu, sans renfo depuis 3 semaines).
 - Ne jamais sauter les renfos trop longtemps : c'est ce qui tient le dos.
 
 ## Renfo (programmes de la kiné)

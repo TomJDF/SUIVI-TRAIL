@@ -1,5 +1,5 @@
 {
- "maj": "23/12/2026",
+ "maj": "30/12/2026",
  "semaines": {
   "2026-09-28": {
    "km": 29.7,
@@ -60,6 +60,10 @@
   "2026-12-21": {
    "km": 6.7,
    "dplus": 16
+  },
+  "2026-12-28": {
+   "km": 20.4,
+   "dplus": 1465
   }
  },
  "resultats": {
@@ -413,7 +417,7 @@
    ]
   },
   "2026-12-21": {
-   "prevu": "semaine de Noël : ~12 km",
+   "prevu": "semaine de Noël : ~7 km",
    "jours": [
     {
      "jour": "Lun",
@@ -427,8 +431,8 @@
     },
     {
      "jour": "Mer",
-     "titre": "Renfo Récup 15-20 min",
-     "seance": "Aucun renfo enregistré depuis le 08/12 : on relance doucement, sans gainage latéral si le flanc tire. C'est ce qui tient le dos."
+     "titre": "Renfo prévu, pas fait",
+     "seance": "Pas de renfo pendant les fêtes."
     },
     {
      "jour": "Jeu",
@@ -443,37 +447,33 @@
     },
     {
      "jour": "Sam",
-     "titre": "Footing 40 min ou rando",
-     "seance": "Facile, sur terrain souple. Repos si la nuit a été courte.",
-     "km": 5.5,
-     "fc_max": 141
+     "titre": "Repos",
+     "seance": "Aucune sortie enregistrée."
     },
     {
      "jour": "Dim",
-     "titre": "Repos + mobilité 10 min",
-     "seance": "Hanches et mollets."
+     "titre": "Repos",
+     "seance": "Aucune sortie enregistrée."
     }
    ]
   },
   "2026-12-28": {
-   "prevu": "vacances : ~15-20 km",
+   "prevu": "vacances : ~25 km",
    "jours": [
     {
      "jour": "Lun",
-     "titre": "Renfo P1 hanches, 2 tours",
-     "seance": "Charges légères : première vraie séance depuis le 08/12."
+     "titre": "Trail 10,4 km / 512 D+ (fait)",
+     "seance": "Serra di Pignu, 145 de FC moyenne."
     },
     {
      "jour": "Mar",
-     "titre": "Footing facile 40 min",
-     "seance": "Sous 141, quitte à marcher dans les bosses.",
-     "km": 6,
-     "fc_max": 141
+     "titre": "Rando 10 km / 953 D+ (faite)",
+     "seance": "Castiglione, 125 de FC moyenne."
     },
     {
      "jour": "Mer",
-     "titre": "Renfo P3 mollets léger",
-     "seance": "2 tours, peu de descentes de talon lentes (elles donnent des courbatures)."
+     "titre": "Mobilité 10 min",
+     "seance": "Séance Mobilité de l'app. Passe la planche latérale si le dos lance. Pas de sortie : le dos se fait sentir après deux jours de D+ et le jardin."
     },
     {
      "jour": "Jeu",
@@ -482,21 +482,20 @@
     },
     {
      "jour": "Ven",
-     "titre": "Repos ou marche",
-     "seance": "Récupération du réveillon.",
-     "fc_max": 130
+     "titre": "Renfo Récup 15 min",
+     "seance": "On relance le renfo en douceur, sans charge. Marche si envie."
     },
     {
      "jour": "Sam",
-     "titre": "Montagne douce 1h30-2h",
-     "seance": "En aisance, marche dans le raide. Pas de chrono.",
-     "km": 10,
+     "titre": "Footing facile 40 min",
+     "seance": "À plat ou vallonné, sous 141. Marche à la place si le dos se fait encore sentir : le D+ de la semaine est déjà fait.",
+     "km": 5.5,
      "fc_max": 141
     },
     {
      "jour": "Dim",
-     "titre": "Repos + mobilité 10 min",
-     "seance": "La vraie reprise démarre lundi 4 janvier."
+     "titre": "Repos",
+     "seance": "La vraie reprise démarre lundi 4 janvier, avec le renfo P1."
     }
    ]
   }
@@ -1239,6 +1238,10 @@
    "etat": "ok",
    "score": 0,
    "note": "rien, ni au dos ni ailleurs"
+  },
+  "2026-12-30": {
+   "etat": "gene",
+   "note": "se fait sentir un peu après trail, rando et jardinage, rien d'alarmant ; plus de renfo depuis début décembre (note sur 10 non donnée)"
   }
  },
  "seances": {
@@ -1641,6 +1644,28 @@
     "duree": "46 min",
     "fc": 145,
     "note": "à plat, avec des pauses (59 min en tout), 6'55/km, max 159"
+   }
+  ],
+  "2026-12-28": [
+   {
+    "nom": "Trail Serra di Pignu",
+    "type": "TrailRun",
+    "km": 10.4,
+    "dp": 512,
+    "duree": "1h39",
+    "fc": 145,
+    "note": "2h19 avec les pauses, max 177 dans la montée raide"
+   }
+  ],
+  "2026-12-29": [
+   {
+    "nom": "Rando Castiglione",
+    "type": "Hike",
+    "km": 10.0,
+    "dp": 953,
+    "duree": "2h50",
+    "fc": 125,
+    "note": "5h58 dehors avec les pauses"
    }
   ]
  },
