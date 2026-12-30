@@ -546,7 +546,7 @@ function vSemaine(){
       return '<li class="' + (i === ti ? 'is-today ' : '') + (j.fait ? 'is-done' : '') + '"><button class="box' + (j.fait ? ' on' : '') + '" data-tog="' + i + '" aria-label="Marquer ' + JOURS[i] + ' comme fait" aria-pressed="' + j.fait + '"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></i></button>' +
         '<button class="drow" data-go="#semaine/jour/' + iso(d) + '"><span class="dj">' + esc(j.jour) + '<small>' + fmt(d) + '</small></span><span class="dt">' + esc(titre(j)) + '</span><span class="dm">' + meta + '</span>' + CHEV + '</button></li>';
     }).join('') + '</ul>' +
-    '<div class="wkbar"><div class="l"><span><b>' + nf(km) + ' km</b> · ' + nf(dp) + ' m D+</span><span>' + (w.prevu ? esc(String(w.prevu).split(' dont')[0].split(' · ')[0]) : (tg ? '~' + nf(tg.tKm) + ' km' : '')) + '</span></div>' +
+    '<div class="wkbar"><div class="l"><span><b>' + nf(km) + ' km</b> · ' + nf(dp) + ' m D+</span><span>' + (w.prevu ? esc(String(w.prevu).split(' dont')[0].split(' · ')[0]) : (tg ? 'max ' + nf(tg.tKm) + ' km' : '')) + '</span></div>' +
     (tg ? '<div class="trk"><i style="width:' + Math.min(100, km / tg.tKm * 100).toFixed(1) + '%"></i></div>' : '') + '</div></div></div>';
   $('view').innerHTML = h;
   $('view').querySelectorAll('[data-tog]').forEach(b => b.onclick = () => toggleDay(mon, +b.dataset.tog));
@@ -710,7 +710,10 @@ function vSaison(){
   const cur = current();
   let h = hero('trail', (weekNo(today) - 1) / 36) + '<div class="page-h"><p class="eyebrow">Saison 2026 – 2027</p><h1>Vers la Restonica</h1><p class="sub">Semaine ' + weekNo(today) + ' sur 37</p></div>' +
     '<button class="goal-big" data-go="#saison/restonica"><span class="gk">Objectif Restonica</span><span class="gv">SUB 13H</span><span class="gl">Plan de course' + CHEV + '</span></button>';
-  h += '<div class="sec"><div class="sec-h"><h2>Semaine par semaine</h2><span>km visés · ▼ = course</span></div><div class="card blk trend" id="s-vol"></div></div>';
+  h += '<div class="sec"><div class="sec-h"><h2>Semaine par semaine</h2><span>km max · ▼ = course</span></div><div class="card blk trend" id="s-vol"></div></div>';
+  h += '<div class="sec"><div class="sec-h"><h2>Un maximum, pas un minimum</h2></div><div class="card blk"><p style="margin:0">' + esc(LIMITES.txt) + '</p>' +
+    '<div class="k" style="margin-top:14px">Signaux pour réduire</div>' + LIMITES.rows.map(([t, x]) => '<div class="pbr"><b>' + esc(t) + '</b><span>' + esc(x) + '</span></div>').join('') +
+    '<ul class="focus" style="margin-top:12px">' + [LIMITES.un, LIMITES.deux, LIMITES.malade].map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></div>';
   // Le plan : la phase en cours est ouverte, les autres en une ligne
   h += '<div class="sec"><div class="sec-h"><h2>Le plan</h2></div><div class="card prows">' + PHASES.filter(p => !p.pre).map(p => {
     const st = status(p), isCur = cur && cur.id === p.id;
@@ -755,7 +758,7 @@ function volume(box){
   box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Volume prévu chaque semaine jusqu\'à la Restonica">' + s + '</svg><div class="ro" id="v-ro" style="min-height:4.4em"></div>';
   const show = i => { const w = ws[i], a = WEEKS[w.key], r = race(w), cx = G + (i + .5) * step;
     $('v-x').setAttribute('x1', cx); $('v-x').setAttribute('x2', cx);
-    $('v-ro').innerHTML = '<b>' + fmt(w.start) + ' → ' + fmt(add(w.start, 6)) + '</b> · ' + esc(w.p.name) + '<br>' + (a ? 'Fait <b>' + nf(+a.km || 0) + ' km</b> · ' + nf(+a.dplus || 0) + ' m D+ · prévu ' : 'Prévu <b>') + nf(w.tKm) + ' km' + (a ? '' : '</b> · ' + nf(w.tDp) + ' m D+') + (w.obj ? '<br>' + esc(w.obj) : r ? '<br>' + esc(r.name) : ''); };
+    $('v-ro').innerHTML = '<b>' + fmt(w.start) + ' → ' + fmt(add(w.start, 6)) + '</b> · ' + esc(w.p.name) + '<br>' + (a ? 'Fait <b>' + nf(+a.km || 0) + ' km</b> · ' + nf(+a.dplus || 0) + ' m D+ · max ' : 'Maximum <b>') + nf(w.tKm) + ' km' + (a ? '' : '</b> · ' + nf(w.tDp) + ' m D+') + (w.obj ? '<br>' + esc(w.obj) : r ? '<br>' + esc(r.name) : ''); };
   show(Math.max(0, ws.findIndex(w => w.key === cur)));
   const el = box.querySelector('svg'), read = e => { const r = el.getBoundingClientRect(); show(Math.max(0, Math.min(ws.length - 1, Math.floor(((e.clientX - r.left) / r.width * W - G) / step)))); };
   el.addEventListener('pointermove', read); el.addEventListener('pointerdown', read);
@@ -845,7 +848,7 @@ function vPhase(id){
   h += '<div class="card blk" style="--c:var(' + p.c + ')"><div class="k">Points clés</div><ul class="focus">' + p.focus.map(f => '<li>' + esc(f) + '</li>').join('') + '</ul></div>';
   if (p.week.length) h += '<div class="card blk" style="--c:var(' + p.c + ')"><div class="k">Semaine type</div><dl class="wk-type">' + p.week.map(([j,s]) => '<dt>' + j + '</dt><dd>' + esc(s) + '</dd>').join('') + '</dl></div>';
   const weeks = weeksOf(p), max = Math.max(1, ...weeks.map(w => Math.max(w.tKm, +(WEEKS[w.key] || {}).km || 0))) * 1.1;
-  h += '<div class="card blk" style="--c:var(' + p.c + ')"><div class="k">Semaine par semaine' + (p.pre ? '' : ' · le trait = objectif') + '</div><div class="lines">' + weeks.map(w => {
+  h += '<div class="card blk" style="--c:var(' + p.c + ')"><div class="k">Semaine par semaine' + (p.pre ? '' : ' · le trait = maximum') + '</div><div class="lines">' + weeks.map(w => {
     const a = WEEKS[w.key], k = a ? +a.km || 0 : 0, d = a ? +a.dplus || 0 : 0;
     return '<div class="wkr' + (w.start > today ? ' fut' : '') + '" style="padding:7px 0"><span class="wd">' + fmt(w.start) + '</span>' +
       '<div class="wb"><i style="width:' + (k / max * 100).toFixed(1) + '%"></i>' + (p.pre ? '' : '<b style="left:calc(' + (w.tKm / max * 100).toFixed(1) + '% - 1px)"></b>') + '</div>' +
