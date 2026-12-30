@@ -416,6 +416,8 @@ function renfoId(s){
   if (s.includes('mobilit')) return 'mobilite';
   return null;
 }
+/* Le titre dit quel renfo ouvrir ; à défaut, le texte de la séance */
+const renfoDe = j => renfoId(j.titre || '') || renfoId(j.seance || '');
 /* Titre court d'une séance : celui du plan s'il existe, sinon le début du texte */
 function titre(j){
   if (j.titre) return j.titre;
@@ -526,7 +528,7 @@ window.addEventListener('scroll', paral, { passive:true });
 /* ================= SEMAINE ================= */
 function vSemaine(){
   const mon = mondayOf(today), w = weekPlan(mon), ti = (today.getDay()+6)%7, p = current();
-  const tj = w.jours[ti], rid = tj && renfoId(tj.seance);
+  const tj = w.jours[ti], rid = tj && renfoDe(tj);
   // Aujourd'hui
   let h = hero('sun') + '<div class="page-h"><p class="eyebrow">Semaine ' + weekNo(today) + (p ? ' · ' + esc(p.name) : '') + '</p><h1>' + longDate(today) + '</h1></div>';
   if (tj) h += '<div class="card today"><div class="k">Aujourd\'hui</div><div class="t">' + esc(tj.seance) + '</div>' +
@@ -555,7 +557,7 @@ function vSemaine(){
 /* Sous-page : un jour */
 function vJour(day){
   const d = D(day), mon = mondayOf(d), i = (d.getDay()+6)%7, w = weekPlan(mon), j = w.jours[i] || { seance:'', acts:[] };
-  const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoId(j.seance), kg = POIDS[day];
+  const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoDe(j), kg = POIDS[day];
   let h = BACK('Semaine') + '<div class="page-h"><p class="eyebrow">' + (day === iso(today) ? 'Aujourd\'hui · ' : '') + longDate(d) + '</p><h1>' + esc(titre(j) || 'Libre') + '</h1></div>';
   if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p>' + (prevuTxt(j) ? '<p class="muted">' + prevuTxt(j).replace('FC <', 'FC max') + '</p>' : '') + '<div class="acts">' +
     (rid && !j.fait && !fut ? '<button class="go" data-renfo="' + rid + '">Lancer la séance</button>' : '') +
@@ -938,7 +940,7 @@ window.addEventListener('message', e => {
   }
   if (m.type !== 'renfo-done') return;
   const mon = mondayOf(today), ti = (today.getDay()+6)%7, j = weekPlan(mon).jours[ti];
-  if (j && !j.fait && renfoId(j.seance) === m.id){ const k = 'saison.coches.' + iso(mon), c = lsGet(k, {}); c[ti] = true; lsSet(k, c); }
+  if (j && !j.fait && renfoDe(j) === m.id){ const k = 'saison.coches.' + iso(mon), c = lsGet(k, {}); c[ti] = true; lsSet(k, c); }
 });
 
 /* ================= DONNÉES ================= */

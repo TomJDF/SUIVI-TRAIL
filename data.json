@@ -486,13 +486,13 @@
     },
     {
      "jour": "Ven",
-     "titre": "Renfo Récup 13 min",
-     "seance": "On relance le renfo en douceur, sans charge. À décaler au samedi si la soirée du 31 a été arrosée."
+     "titre": "Renfo P1 hanches, 2 tours",
+     "seance": "Si la soirée du 31 a été calme et si le dos est à 2/10 ou moins : Programme 1, 2 tours, sans charge ajoutée, même si ça passe bien. Sinon, fais la séance Récup (13 min), et décale-la à samedi si la soirée a été arrosée."
     },
     {
      "jour": "Sam",
      "titre": "Repos ou mobilité",
-     "seance": "Pas de course : footing GUMP demain. Renfo Récup ici s'il n'a pas été fait vendredi."
+     "seance": "Pas de course : footing GUMP demain. Séance Récup ici si le renfo de vendredi n'a pas été fait."
     },
     {
      "jour": "Dim",
@@ -509,7 +509,7 @@
     {
      "jour": "Lun",
      "titre": "Renfo P1 hanches, 2 tours",
-     "seance": "Charges légères : première vraie séance depuis le 08/12."
+     "seance": "Programme 1, charges légères. Même séance que vendredi si tu l'as faite, sinon c'est la première depuis le 08/12."
     },
     {
      "jour": "Mar",
