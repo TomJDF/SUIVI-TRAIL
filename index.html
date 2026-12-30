@@ -289,34 +289,6 @@ button.race{width:100%;text-align:left;font:inherit;color:inherit;background:non
 .fcb{border:1px solid color-mix(in srgb,var(--p3) 30%,var(--line))}
 .fcb .k{color:var(--p3)}
 .fcb p{margin:4px 0 0;font-size:14px}
-.pr-cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.pr-c{padding:14px 13px;display:flex;flex-direction:column;gap:6px;border-top:3px solid var(--p2)}
-.pr-c.ari{border-top-color:var(--p4)}
-.pr-n{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.pr-big{font-family:var(--display);font-size:28px;font-weight:800;font-stretch:110%;line-height:1;font-variant-numeric:tabular-nums}
-.pr-c.tom .pr-big{color:var(--p2)} .pr-c.ari .pr-big{color:var(--p4)}
-.pr-big small{display:block;font-size:12px;font-weight:600;color:var(--muted);font-stretch:100%;margin-top:3px}
-.pr-row{display:flex;justify-content:space-between;gap:6px;font-size:12.5px;color:var(--muted)}
-.pr-row b{color:var(--ink);font-variant-numeric:tabular-nums}
-.pr-c p{margin:2px 0 0;font-size:12.5px;line-height:1.4}
-.pr-l{padding:10px 12px;display:flex;flex-direction:column;gap:2px;margin-top:8px}
-.pr-i{display:grid;grid-template-columns:22px minmax(0,1fr) 34% 34px;align-items:center;gap:8px;padding:4px 6px;border-radius:9px;font-size:13px}
-.pr-r{font-variant-numeric:tabular-nums;color:var(--muted);font-size:12px;text-align:right}
-.pr-nm{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.pr-nm em{font-style:normal;font-size:10px;font-weight:800;color:var(--muted)}
-.pr-nm em.dn{color:var(--p3)}
-.pr-bar{height:6px;border-radius:3px;background:var(--card-2);overflow:hidden}
-.pr-bar i{display:block;height:100%;border-radius:3px;background:color-mix(in srgb,var(--ink) 28%,transparent)}
-.pr-v{font-variant-numeric:tabular-nums;font-size:12.5px;text-align:right;color:var(--muted)}
-.pr-i.tom{background:color-mix(in srgb,var(--p2) 16%,transparent);font-weight:800}
-.pr-i.tom .pr-bar i{background:var(--p2)} .pr-i.tom .pr-v,.pr-i.tom .pr-r{color:var(--ink)}
-.pr-i.ari{background:color-mix(in srgb,var(--p4) 16%,transparent);font-weight:800}
-.pr-i.ari .pr-bar i{background:var(--p4)} .pr-i.ari .pr-v,.pr-i.ari .pr-r{color:var(--ink)}
-.pr-lg{display:flex;flex-wrap:wrap;gap:6px 14px;padding:8px 6px 2px;font-size:11.5px;color:var(--muted)}
-.pr-lg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}
-.pr-lg i.tom{background:var(--p2)} .pr-lg i.ari{background:var(--p4)}
-.pr-lg em{font-style:normal;font-weight:800}
-.pr-lg em.dn{color:var(--p3)}
 .ess ol{margin:6px 0 0;padding-left:20px;display:flex;flex-direction:column;gap:7px;font-size:14px}
 .ess ol li::marker{font-weight:800;color:var(--p2)}
 .ess{border:1px solid color-mix(in srgb,var(--p2) 30%,var(--line))}
@@ -418,7 +390,7 @@ const lsSet = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } ca
 const CHEV = '<span class="chev" aria-hidden="true"></span>';
 const BACK = t => '<button class="back" data-back><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>' + t + '</button>';
 
-let WEEKS = {}, RESULTS = {}, PLANS = {}, SLEEP = {}, PAS = {}, SEANCES = {}, DOS = {}, DOUL = {}, MAJ = '';
+let WEEKS = {}, RESULTS = {}, PLANS = {}, SLEEP = {}, POIDS = {}, SEANCES = {}, DOS = {}, DOUL = {}, MAJ = '';
 let today = new Date(); today.setHours(0,0,0,0);
 const S0 = D('2026-10-26'), RACE = D('2027-07-10');
 const PIED = ['Run','TrailRun','Hike','Walk','VirtualRun'];
@@ -430,7 +402,8 @@ const mondayOf = d => add(d, -((d.getDay()+6)%7));
 const weekNo = d => Math.max(1, Math.min(37, Math.floor((mondayOf(d) - S0) / (7*DAY)) + 1));
 function weeksOf(p){
   const out = []; for (let w = D(p.start); w <= D(p.end); w = add(w, 7)) out.push(w);
-  return out.map((w,i,a) => { const r = a.length > 1 ? i/(a.length-1) : 0;
+  return out.map((w,i,a) => { const x = p.sem && p.sem[i], r = a.length > 1 ? i/(a.length-1) : 0;
+    if (x) return { start:w, key:iso(w), tKm:x[0], tDp:x[1], obj:x[2] };
     return { start:w, key:iso(w), tKm:p.km[0]+(p.km[1]-p.km[0])*r, tDp:p.dp[0]+(p.dp[1]-p.dp[0])*r }; });
 }
 const targetOf = mon => { for (const p of PHASES){ if (p.pre) continue; const w = weeksOf(p).find(x => x.key === iso(mon)); if (w) return w; } return null; };
@@ -561,10 +534,10 @@ function vSemaine(){
   // Ce matin
   const nk = lastNight(), n = nk ? SLEEP[nk] : null, ds = DOS[iso(today)], fresh = nk === iso(today);
   const st = fresh ? vfcSt(+n.vfc) : 'no';
-  const bits = fresh ? [n.duree ? esc(n.duree) + ' de sommeil' : '', n.vfc ? 'VFC ' + n.vfc : ''] : ['Pas encore de nuit · ouvre l\'app Suunto'];
-  bits.push(ds ? 'dos ' + dosTxt(ds) : 'dos : à me dire');
+  const bits = fresh ? [n.duree ? esc(n.duree) + ' de sommeil' : '', n.vfc ? 'VFC ' + n.vfc : ''] : [];
+  bits.push(ds ? 'dos : ' + dosTxt(ds) : 'dos : à me dire');
   h += '<button class="card morning" data-go="#forme"><div class="m"><div class="k">Ce matin</div>' +
-    '<div><span class="st ' + st + '">' + (fresh ? VFC_TXT[st] : 'En attente') + '</span></div><div class="l">' + bits.filter(Boolean).join(' · ') + '</div></div>' + CHEV + '</button>';
+    '<div><span class="st ' + st + '">' + (fresh ? VFC_TXT[st] : 'Pas de nuit') + '</span></div><div class="l">' + bits.filter(Boolean).join(' · ') + '</div></div>' + CHEV + '</button>';
   // La semaine
   const a = WEEKS[iso(mon)] || {}, tg = targetOf(mon), km = +a.km || 0, dp = +a.dplus || 0;
   h += '<div class="sec"><div class="sec-h"><h2>La semaine</h2><span>' + w.jours.filter(j => j.fait).length + ' / ' + w.jours.length + ' fait</span></div><div class="card"><ul class="days">' +
@@ -582,7 +555,7 @@ function vSemaine(){
 /* Sous-page : un jour */
 function vJour(day){
   const d = D(day), mon = mondayOf(d), i = (d.getDay()+6)%7, w = weekPlan(mon), j = w.jours[i] || { seance:'', acts:[] };
-  const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoId(j.seance), pas = PAS[day];
+  const n = SLEEP[day], ds = DOS[day], fut = d > today, rid = renfoId(j.seance), kg = POIDS[day];
   let h = BACK('Semaine') + '<div class="page-h"><p class="eyebrow">' + (day === iso(today) ? 'Aujourd\'hui · ' : '') + longDate(d) + '</p><h1>' + esc(titre(j) || 'Libre') + '</h1></div>';
   if (j.seance) h += '<div class="card blk"><div class="k">Prévu</div><p>' + esc(j.seance) + '</p>' + (prevuTxt(j) ? '<p class="muted">' + prevuTxt(j).replace('FC <', 'FC max') + '</p>' : '') + '<div class="acts">' +
     (rid && !j.fait && !fut ? '<button class="go" data-renfo="' + rid + '">Lancer la séance</button>' : '') +
@@ -591,18 +564,24 @@ function vJour(day){
   if (n) h += '<div class="card blk"><div class="k">Nuit</div><p>' + [n.coucher && n.lever ? esc(n.coucher) + ' → ' + esc(n.lever) : '', n.duree ? esc(n.duree) : '', n.vfc ? 'VFC ' + n.vfc : '', n.fc_min ? 'FC min ' + n.fc_min : ''].filter(Boolean).join(' · ') +
     '</p>' + (n.note ? '<p class="muted">' + esc(n.note) + '</p>' : '') + '</div>';
   if (ds) h += '<div class="card blk"><div class="k">Dos</div><p>' + esc(dosTxt(ds)) + (ds.nuit ? ' · réveils la nuit' : '') + (ds.note && ds.note !== dosTxt(ds) + ' au réveil' ? ' <span class="muted">· ' + esc(ds.note) + '</span>' : '') + '</p></div>';
-  if (pas >= 1500) h += '<p class="foot">' + nf(pas) + ' pas ce jour-là</p>';
+  if (kg) h += '<p class="foot">' + dec(kg.kg, 1) + ' kg ce matin-là</p>';
   if (!j.seance && !j.acts.length && !n && !ds) h += '<p class="sub">Rien d\'enregistré ce jour-là.</p>';
   $('view').innerHTML = h;
   $('view').querySelectorAll('[data-tog]').forEach(b => b.onclick = () => toggleDay(mon, +b.dataset.tog));
 }
 
-/* ================= FORME : dos, douleurs, sommeil, pas ================= */
+/* ================= FORME : dos, douleurs, sommeil, poids ================= */
 let fMon = null, BIO = [];
 const J3 = ['Lun','Mar','Mer','Jeu','Ven','Sam','Dim'];
 const sev = x => x.score != null ? +x.score : ({ ok:0, gene:2, douleur:5 }[x.etat] || 0);
 const sevSt = n => n <= 0 ? 'ok' : n <= 3 ? 'mid' : 'low';
 const avgOf = a => a.length ? a.reduce((t,x) => t + x, 0) / a.length : null;
+/* Moyenne des pesées sur les 7 jours qui finissent à la dernière pesée */
+function poidsMoy(end){
+  const ks = Object.keys(POIDS).sort(), l = end || ks[ks.length-1]; if (!l) return null;
+  const a = ks.filter(k => k <= l && k > iso(add(D(l), -7))).map(k => +POIDS[k].kg);
+  return a.length ? { v:avgOf(a), n:a.length } : null;
+}
 /* 7 cases pour la semaine ; cell(k) renvoie [classe, texte] ou rien */
 function strip(mon, cell){
   return '<div class="strip">' + [...Array(7)].map((_,i) => {
@@ -611,7 +590,7 @@ function strip(mon, cell){
   }).join('') + '</div>';
 }
 function vForme(){
-  const cur = mondayOf(today), keys = Object.keys(SLEEP).concat(Object.keys(DOS), Object.keys(DOUL), Object.keys(PAS)).sort();
+  const cur = mondayOf(today), keys = Object.keys(SLEEP).concat(Object.keys(DOS), Object.keys(DOUL), Object.keys(POIDS)).sort();
   const first = keys.length ? mondayOf(D(keys[0])) : cur;
   if (!fMon || fMon > cur) fMon = cur;
   if (fMon < first) fMon = first;
@@ -634,15 +613,15 @@ function vForme(){
   h += card('#forme/sommeil', 'Sommeil', nights.length ? 'moy. <b>' + hm(aH) + '</b>' + (aV ? ' · VFC <b>' + Math.round(aV) + '</b>' : '') : 'pas de nuit',
     '<div class="rl">Durée</div>' + strip(fMon, k => { const n = SLEEP[k], x = n && hrs(n.duree); return x != null ? [slpSt(x), hm(x)] : null; }) +
     '<div class="rl">VFC</div>' + strip(fMon, k => { const n = SLEEP[k]; return n && n.vfc ? [vfcSt(+n.vfc), n.vfc] : null; }));
-  // Pas
-  const worn = days.map(k => PAS[k]).filter(v => v != null && v >= 1500);
-  h += card('', 'Pas', worn.length ? 'moy. <b>' + nf(avgOf(worn)) + '</b> · ' + worn.length + ' jour' + (worn.length > 1 ? 's' : '') : 'montre pas portée la journée',
-    strip(fMon, k => PAS[k] == null ? null : PAS[k] >= 1500 ? ['n', dec(PAS[k] / 1000, PAS[k] >= 10000 ? 0 : 1) + 'k'] : ['', '–']));
+  // Poids
+  const pm = poidsMoy();
+  h += card('#forme/poids', 'Poids', pm ? (pm.n > 1 ? 'moy. 7 j ' : '') + '<b>' + dec(pm.v, 1) + ' kg</b>' : 'pas encore pesé',
+    strip(fMon, k => POIDS[k] ? ['n', dec(POIDS[k].kg, 1)] : null));
   // Bilans sanguins
   if (BIO.length){ const crp = BIO.filter(b => b.valeurs && b.valeurs.CRP), last = BIO[BIO.length-1];
     h += card('#forme/bio', 'Bilans sanguins', crp.length ? 'CRP <b>' + esc(crp[crp.length-1].valeurs.CRP) + '</b>' + (crp.length > 1 ? ' · avant ' + esc(crp[crp.length-2].valeurs.CRP) : '') : esc(fmt(D(last.date))),
       '<p class="muted" style="margin:6px 0 0">Dernier : ' + esc(fmt(D(last.date))) + ' · ' + esc(last.motif) + '</p>'); }
-  h += '<p class="foot">Nuit et pas : la montre, relevés chaque matin à 8 h · dos et douleurs : ce que tu me dis</p>';
+  h += '<p class="foot">Nuit : la montre, lue à chaque point · dos, douleurs et poids : ce que tu me dis</p>';
   $('view').innerHTML = h;
   $('f-prev').onclick = () => { fMon = add(fMon, -7); route(); };
   $('f-next').onclick = () => { fMon = add(fMon, 7); route(); };
@@ -665,6 +644,14 @@ function vDouleurs(){
       x.note ? esc(x.note) : '')).join('')).join('') : '<p class="muted">Rien de signalé.</p>') + '</div>';
   $('view').innerHTML = h;
 }
+function vPoids(){
+  const ks = Object.keys(POIDS).sort().reverse(), pm = poidsMoy();
+  let h = BACK('Forme') + '<div class="page-h"><p class="eyebrow">Le matin, à jeun</p><h1>Poids</h1><p class="sub">On regarde la moyenne sur 7 jours, pas le chiffre d\'un matin.</p></div>';
+  if (pm) h += '<div class="card blk"><div class="big3"><div><div class="v">' + dec(pm.v, 1) + ' <small>kg</small></div><div class="l">' + (pm.n > 1 ? 'Moy. 7 jours' : 'Dernier') + '</div></div>' +
+    '<div><div class="v">57-58</div><div class="l">Ton repère</div></div></div><p class="muted">Le but : revenir à 57-58 kg et y rester quand la charge remonte. Si la moyenne baisse, on mange plus et on allège.</p></div>';
+  h += '<div class="card blk hist">' + (ks.length ? ks.slice(0, 40).map(k => hrow(k, '<b>' + dec(POIDS[k].kg, 1) + ' kg</b>', POIDS[k].note ? esc(POIDS[k].note) : '')).join('') : '<p class="muted">Pas encore de pesée.</p>') + '</div>';
+  $('view').innerHTML = h;
+}
 function vBio(){
   let h = BACK('Forme') + '<div class="page-h"><p class="eyebrow">Historique</p><h1>Bilans sanguins</h1><p class="sub">Envoie-moi chaque bilan : je le compare aux précédents et je le relie à l\'entraînement.</p></div>';
   h += '<div class="card blk hist">' + BIO.slice().reverse().map(b => hrow(b.date,
@@ -674,8 +661,8 @@ function vBio(){
 }
 function vSommeil(){
   const nk = lastNight(), n = nk ? SLEEP[nk] : {}, st = vfcSt(+n.vfc), fresh = nk === iso(today);
-  let h = BACK('Forme') + '<div class="page-h"><p class="eyebrow">' + (nk ? (fresh ? 'Nuit dernière' : 'Nuit du ' + fmt(add(D(nk), -1)) + ' au ' + fmt(D(nk))) : 'Sommeil') + '</p><h1>' + (nk ? VFC_TXT[st] : 'Pas de nuit') + '</h1>' +
-    (nk ? '<p class="sub">' + (st === 'low' ? 'On allège la séance du jour.' : st === 'mid' ? 'Séance prévue, sans forcer.' : st === 'ok' ? 'Feu vert pour la séance prévue.' : '') + '</p>' : '') + '</div>';
+  let h = BACK('Forme') + '<div class="page-h"><p class="eyebrow">' + (nk ? (fresh ? 'Nuit dernière' : 'Nuit du ' + fmt(add(D(nk), -1)) + ' au ' + fmt(D(nk))) : 'Sommeil') + '</p><h1>' + (nk ? (fresh ? VFC_TXT[st] : 'Dernière nuit') : 'Pas de nuit') + '</h1>' +
+    (nk && fresh ? '<p class="sub">' + (st === 'low' ? 'On allège la séance du jour.' : st === 'mid' ? 'Séance prévue, sans forcer.' : st === 'ok' ? 'Feu vert pour la séance prévue.' : '') + '</p>' : '') + '</div>';
   if (nk) h += '<div class="card blk"><div class="big3">' +
       '<div><div class="v">' + (n.vfc || '—') + ' <small>ms</small></div><div class="l">VFC</div></div>' +
       '<div><div class="v">' + (n.fc_min || '—') + ' <small>bpm</small></div><div class="l">FC min</div></div>' +
@@ -723,6 +710,7 @@ function vSaison(){
   const cur = current();
   let h = hero('trail', (weekNo(today) - 1) / 36) + '<div class="page-h"><p class="eyebrow">Saison 2026 – 2027</p><h1>Vers la Restonica</h1><p class="sub">Semaine ' + weekNo(today) + ' sur 37</p></div>' +
     '<button class="goal-big" data-go="#saison/restonica"><span class="gk">Objectif Restonica</span><span class="gv">SUB 13H</span><span class="gl">Plan de course' + CHEV + '</span></button>';
+  h += '<div class="sec"><div class="sec-h"><h2>Semaine par semaine</h2><span>km visés · ▼ = course</span></div><div class="card blk trend" id="s-vol"></div></div>';
   // Le plan : la phase en cours est ouverte, les autres en une ligne
   h += '<div class="sec"><div class="sec-h"><h2>Le plan</h2></div><div class="card prows">' + PHASES.filter(p => !p.pre).map(p => {
     const st = status(p), isCur = cur && cur.id === p.id;
@@ -740,15 +728,37 @@ function vSaison(){
   const colorOf = k => { const p = PHASES.find(x => x.races.includes(k)); return p ? p.c : '--title'; };
   const row = ([k,r], i, past) => {
     const res = RESULTS[k], days = Math.ceil((D(r.d) - today) / DAY), isNext = !past && i === 0;
-    const right = past ? (res ? '<b>' + esc(res.temps || '') + '</b>' + esc(res.place || '') : '') : r.final ? '<span class="ok-tag">Inscrit</span>' : (isNext ? '<b>J-' + days + '</b>' : '');
+    const right = past ? (res ? '<b>' + esc(res.temps || '') + '</b>' + esc(res.place || '') : '') : isNext ? '<b>J-' + days + '</b>' : (r.final || r.ins) ? '<span class="ok-tag">Inscrit</span>' : '';
     const link = (typeof RACEPLAN !== 'undefined' && RACEPLAN[k]) ? '#saison/course/' + k : (!past && r.final ? '#saison/restonica' : '');
     const tag = link ? 'button' : 'div';
     return '<' + tag + ' class="race' + (r.key ? ' key' : '') + (past ? ' past' : '') + (isNext && !r.final ? ' next' : '') + (r.final ? ' final' : '') + (link ? ' lk' : '') + '"' + (link ? ' data-go="' + link + '"' : '') + ' style="--c:var(' + colorOf(k) + ')"><span class="d">' + esc(r.label) + '</span>' +
-      '<span class="rn">' + esc(r.name) + '</span><span class="r">' + right + '</span><span class="f">' + esc(r.f) + (r.note && !past ? ' · ' + esc(r.note) : '') + (link ? '<em class="plk">' + (RACEPLAN && RACEPLAN[k] ? (past ? 'Bilan et plan de course' : 'Profil et plan nutri') : 'Plan de course') + ' ›</em>' : '') + '</span></' + tag + '>';
+      '<span class="rn">' + esc(r.name) + '</span><span class="r">' + right + '</span><span class="f">' + esc(r.f) + (r.note && !past ? ' · ' + esc(r.note) : '') + (link ? '<em class="plk">' + (RACEPLAN && RACEPLAN[k] ? (past ? 'Bilan et profil' : 'Profil et plan nutri') : 'Plan de course') + ' ›</em>' : '') + '</span></' + tag + '>';
   };
-  h += '<div class="sec"><div class="sec-h"><h2>Courses à venir</h2><span>le point = course clé</span></div><div class="card races">' + todo.map((x,i) => row(x, i, false)).join('') + '</div></div>';
+  const sure = todo.filter(([k,r]) => !r.opt), opt = todo.filter(([k,r]) => r.opt);
+  h += '<div class="sec"><div class="sec-h"><h2>Tes courses</h2><span>inscrit · le point = course clé</span></div><div class="card races">' + sure.map((x,i) => row(x, i, false)).join('') + '</div></div>';
+  if (opt.length) h += '<div class="sec"><div class="sec-h"><h2>En option</h2><span>pas inscrit</span></div><div class="card races">' + opt.map(x => row(x, -1, false)).join('') + '</div></div>';
   if (done.length) h += '<div class="sec"><div class="sec-h"><h2>Résultats</h2></div><div class="card races">' + done.map((x,i) => row(x, i, true)).join('') + '</div></div>';
   $('view').innerHTML = h;
+  volume($('s-vol'));
+}
+/* Volume prévu de la reprise à la Restonica : une barre par semaine, couleur du bloc ; plein = fait, clair = à venir */
+function volume(box){
+  const ws = PHASES.filter(p => !p.pre).flatMap(p => weeksOf(p).map(w => Object.assign(w, { p }))).filter(w => w.start >= D('2026-12-28'));
+  const W = 320, H1 = 104, T = 20, H = T + H1 + 16, G = 18, step = (W - G) / ws.length, y = v => T + H1 - v / 80 * H1, cur = iso(mondayOf(today));
+  const race = w => Object.values(ALL_RACES()).find(r => (r.ins || r.final) && D(r.d) >= w.start && D(r.d) <= add(w.start, 6));
+  let s = [25, 50, 75].map(v => '<line x1="' + G + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--line)"/><text x="0" y="' + (y(v) + 3) + '">' + v + '</text>').join('');
+  s += ws.map((w,i) => { const x = G + i * step + 1, bw = step - 2, a = +(WEEKS[w.key] || {}).km || 0, past = w.key < cur, h = past ? a : w.tKm, r = race(w);
+    const bar = (v, o) => v > 0 ? '<path d="M' + x.toFixed(1) + ' ' + (T + H1) + 'V' + (y(v) + 2).toFixed(1) + 'q0 -2 2 -2h' + (bw - 4).toFixed(1) + 'q2 0 2 2V' + (T + H1) + 'Z" fill="var(' + w.p.c + ')" opacity="' + o + '"/>' : '';
+    return bar(h, past ? 1 : .42) + (past ? '' : bar(Math.min(a, h), 1)) + (r ? '<path d="M' + (x + bw / 2).toFixed(1) + ' ' + (y(h) - 4).toFixed(1) + 'l-3.4 -6h6.8z" fill="var(--ink)"/>' : ''); }).join('');
+  let lm = -1; s += ws.map((w,i) => { const m = w.start.getMonth(); if (m === lm || (i === 0 && ws[1].start.getMonth() !== m)) return ''; lm = m; return '<text x="' + (i === ws.length - 1 ? W : G + i * step + 1).toFixed(1) + '" y="' + (H - 3) + '"' + (i === ws.length - 1 ? ' text-anchor="end"' : '') + '>' + ['janv', 'févr', 'mars', 'avr', 'mai', 'juin', 'juil'][m] + '</text>'; }).join('');
+  s += '<line id="v-x" x1="-10" x2="-10" y1="' + T + '" y2="' + (T + H1) + '" stroke="var(--ink)" opacity=".5"/>';
+  box.innerHTML = '<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="Volume prévu chaque semaine jusqu\'à la Restonica">' + s + '</svg><div class="ro" id="v-ro" style="min-height:4.4em"></div>';
+  const show = i => { const w = ws[i], a = WEEKS[w.key], r = race(w), cx = G + (i + .5) * step;
+    $('v-x').setAttribute('x1', cx); $('v-x').setAttribute('x2', cx);
+    $('v-ro').innerHTML = '<b>' + fmt(w.start) + ' → ' + fmt(add(w.start, 6)) + '</b> · ' + esc(w.p.name) + '<br>' + (a ? 'Fait <b>' + nf(+a.km || 0) + ' km</b> · ' + nf(+a.dplus || 0) + ' m D+ · prévu ' : 'Prévu <b>') + nf(w.tKm) + ' km' + (a ? '' : '</b> · ' + nf(w.tDp) + ' m D+') + (w.obj ? '<br>' + esc(w.obj) : r ? '<br>' + esc(r.name) : ''); };
+  show(Math.max(0, ws.findIndex(w => w.key === cur)));
+  const el = box.querySelector('svg'), read = e => { const r = el.getBoundingClientRect(); show(Math.max(0, Math.min(ws.length - 1, Math.floor(((e.clientX - r.left) / r.width * W - G) / step)))); };
+  el.addEventListener('pointermove', read); el.addEventListener('pointerdown', read);
 }
 
 /* Sous-page : le plan de course de la Restonica */
@@ -805,29 +815,16 @@ function vCourse(k){
   h += '<div class="nstats"><div><b>~' + tot + ' g</b><span>glucides en course</span></div><div><b>~60 g/h</b><span>sur 3h30</span></div><div><b>1 L</b><span>au départ</span></div></div>';
   if (c.essentiel) h += '<div class="card blk ess"><div class="k">L\'essentiel</div><ol>' + c.essentiel.map(x => '<li>' + esc(x) + '</li>').join('') + '</ol></div>';
   if (c.fc) h += '<div class="card blk fcb"><div class="k">Le cardio</div><p>' + esc(c.fc) + '</p></div>';
-  h += '<div class="sec"><div class="sec-h"><h2>Le jour J</h2><span>veille et matin</span></div><div class="card blk">' + c.avant.map(([t, x]) => '<div class="nrow"><span class="nt">' + esc(t) + '</span><span>' + esc(x) + '</span></div>').join('') + '</div></div>';
-  h += '<div class="sec"><div class="sec-h"><h2>Tronçon par tronçon</h2><span>heure de départ du tronçon</span></div>' + c.segs.map(sg => {
+  if (c.avant) h += '<div class="sec"><div class="sec-h"><h2>Le jour J</h2><span>veille et matin</span></div><div class="card blk">' + c.avant.map(([t, x]) => '<div class="nrow"><span class="nt">' + esc(t) + '</span><span>' + esc(x) + '</span></div>').join('') + '</div></div>';
+  if (!c.bilan) h += '<div class="sec"><div class="sec-h"><h2>Tronçon par tronçon</h2><span>heure de départ du tronçon</span></div>' + c.segs.map(sg => {
     const m = c.marks.find(x => Math.abs(x.km - sg.a) < .05), t0 = sg.a === 0 ? '9h00' : m ? m.t : '';
     return '<div class="card nseg ' + (sg.up ? 'up' : 'dn') + '"><div class="ns-h"><span class="pi ' + (sg.up ? 'up' : 'dn') + '">' + (sg.up ? '↗' : '↘') + '</span><div><div class="pt2">' + esc(sg.n) + '</div><div class="pk">km ' + String(sg.a).replace('.', ',') + ' → ' + String(sg.b).replace('.', ',') + ' · ' + sg.dv + ' · ' + sg.t + '</div></div><span class="ns-t">' + t0 + '</span></div>' + (sg.fc ? '<div class="ns-fc"><span>FC</span>' + esc(sg.fc) + '</div>' : '') +
       '<div class="ns-w">' + esc(sg.what) + '<b>' + sg.g + ' g</b></div><p>' + esc(sg.how) + '</p></div>';
   }).join('') + '</div>';
-  h += '<div class="sec"><div class="sec-h"><h2>Dans la ceinture</h2></div><div class="card blk"><ul class="focus">' + c.sac.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></div>';
+  if (c.sac) h += '<div class="sec"><div class="sec-h"><h2>Dans la ceinture</h2></div><div class="card blk"><ul class="focus">' + c.sac.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div></div>';
   if (c.planb) h += '<div class="sec"><div class="sec-h"><h2>Plans B</h2><span>si ça ne se passe pas comme prévu</span></div><div class="card blk">' + c.planb.map(([t, x]) => '<div class="pbr"><b>' + esc(t) + '</b><span>' + esc(x) + '</span></div>').join('') + '</div></div>';
-  h += '<div class="card blk tst"><div class="k">' + esc(c.testk || 'À tester') + '</div><p>' + esc(c.test) + '</p></div>';
+  if (c.test) h += '<div class="card blk tst"><div class="k">' + esc(c.testk || 'À tester') + '</div><p>' + esc(c.test) + '</p></div>';
   if (c.infos) h += '<div class="sec"><div class="sec-h"><h2>Infos officielles</h2><span>règlement v3</span></div><div class="card blk">' + c.infos.map(([t, x]) => '<div class="pbr"><b>' + esc(t) + '</b><span>' + esc(x) + '</span></div>').join('') + '</div></div>';
-  if (c.prono) {
-    const P = c.prono, lo = 45, hi = 82;
-    h += '<div class="sec"><div class="sec-h"><h2>Pronostic</h2><span>niveaux Betrail au ' + P.maj + '</span></div>';
-    h += '<div class="pr-cards">' + P.cards.map(x => '<div class="card pr-c ' + x.k + '"><div class="pr-n">' + esc(x.nom) + '</div>' +
-      '<div class="pr-big">' + esc(x.prono) + '<small>' + esc(x.cat) + '</small></div>' +
-      '<div class="pr-row"><span>À la cote</span><b>' + esc(x.theo) + ' scratch</b></div><div class="pr-row"><span>Temps visé</span><b>' + esc(x.temps) + '</b></div>' +
-      '<p>' + esc(x.obj) + '</p></div>').join('') + '</div>';
-    h += '<div class="card blk pr-l">' + P.liste.map((r, n) => {
-      const w = Math.max(4, (r[1] - lo) / (hi - lo) * 100), cls = r[2] || '';
-      return '<div class="pr-i ' + cls + '"><span class="pr-r">' + (n + 1) + '</span><span class="pr-nm">' + esc(r[0]) + (cls === 'f' || cls === 'ari' ? ' <em>F</em>' : '') + (cls === 'b' ? ' <em class="dn">↘</em>' : '') + '</span>' +
-        '<span class="pr-bar"><i style="width:' + w.toFixed(1) + '%"></i></span><span class="pr-v">' + String(r[1]).replace('.', ',') + '</span></div>';
-    }).join('') + '<div class="pr-lg"><span><i class="tom"></i>Tom</span><span><i class="ari"></i>Ariane</span><span><em>F</em> femme</span><span><em class="dn">↘</em> forme 2026 sous sa cote</span></div></div></div>';
-  }
   h += '<p class="foot">Profil et heures estimés à partir du GPX lissé (22,2 km / 1 830 m D+) ; le règlement annonce 23,5 km / 1 950 m D+, sommet à 1 688 m.</p>';
   $('view').innerHTML = h;
   const el = $('view').querySelector('.prof'), ln = $('pf-l'), tt = $('pf-t');
@@ -853,7 +850,7 @@ function vPhase(id){
     return '<div class="wkr' + (w.start > today ? ' fut' : '') + '" style="padding:7px 0"><span class="wd">' + fmt(w.start) + '</span>' +
       '<div class="wb"><i style="width:' + (k / max * 100).toFixed(1) + '%"></i>' + (p.pre ? '' : '<b style="left:calc(' + (w.tKm / max * 100).toFixed(1) + '% - 1px)"></b>') + '</div>' +
       '<span class="wv">' + (a ? nf(k) + ' km · ' + nf(d) + ' m' : '<span>' + nf(w.tKm) + ' km · ' + nf(w.tDp) + ' m</span>') + '</span></div>' +
-      (a && a.note ? '<div class="wkn">' + esc(a.note) + '</div>' : '');
+      (a && a.note ? '<div class="wkn">' + esc(a.note) + '</div>' : w.obj ? '<div class="wkn">' + esc(w.obj) + '</div>' : '');
   }).join('') + '</div></div>';
   $('view').innerHTML = h;
 }
@@ -874,6 +871,7 @@ function route(){
   else if (tab === 'forme' && parts[1] === 'dos') vDos();
   else if (tab === 'forme' && parts[1] === 'douleurs') vDouleurs();
   else if (tab === 'forme' && parts[1] === 'sommeil') vSommeil();
+  else if (tab === 'forme' && parts[1] === 'poids') vPoids();
   else if (tab === 'forme' && parts[1] === 'bio') vBio();
   else if (tab === 'forme' || parts[1] === 'forme') vForme();
   else if (tab === 'saison' && parts[1] === 'phase') vPhase(parts[2]);
@@ -943,7 +941,7 @@ window.addEventListener('message', e => {
 /* ================= DONNÉES ================= */
 function apply(d){
   WEEKS = d.semaines || {}; RESULTS = d.resultats || {}; PLANS = d.plan || {}; SLEEP = d.sommeil || {};
-  PAS = d.pas || {}; SEANCES = d.seances || {}; DOS = d.dos || {}; DOUL = d.douleurs || {}; BIO = d.bio || []; MAJ = d.maj || '';
+  POIDS = d.poids || {}; SEANCES = d.seances || {}; DOS = d.dos || {}; DOUL = d.douleurs || {}; BIO = d.bio || []; MAJ = d.maj || '';
 }
 function header(){ const d = Math.ceil((RACE - today) / DAY); $('cd').textContent = d > 0 ? 'J-' + d : 'Jour J'; }
 async function loadData(){

@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Fusionne les données du jour dans data.json (utilisé par la tâche du matin et par Claude).
+"""Fusionne les données du jour dans data.json (utilisé par Claude à chaque point).
 
 Usage : python3 scripts/maj_jour.py payload.json
 
 payload.json peut contenir, toutes facultatives :
   "sommeil": { "AAAA-MM-JJ" (date du réveil): {vfc, fc_min, fc_moy, duree, coucher, lever, score, profond, rem, note} }
-  "pas":     { "AAAA-MM-JJ": nombre_de_pas }
+  "poids":   { "AAAA-MM-JJ": {kg, note} }   (le matin, à jeun)
   "seances": { "AAAA-MM-JJ": [ {nom, type, km, dp, fc, duree} ] }   (remplace les séances Strava du jour ; les renfos et séances "manuel" restent)
   "dos":     { "AAAA-MM-JJ": {etat: "ok"|"gene"|"douleur", score, derouillage, nuit, note} }
   "douleurs":{ "AAAA-MM-JJ": [ {zone: "mollet droit", etat: "ok"|"gene"|"douleur", score, note} ] }   (hors dos)
@@ -32,8 +32,8 @@ def main(path):
         if note and not v.get('note'):
             cur['note'] = note
         d['sommeil'][k] = cur
-    for k, v in p.get('pas', {}).items():
-        d.setdefault('pas', {})[k] = int(v)
+    for k, v in p.get('poids', {}).items():
+        d.setdefault('poids', {}).setdefault(k, {}).update(v)
     for k, v in p.get('dos', {}).items():
         d.setdefault('dos', {}).setdefault(k, {}).update(v)
     for k, v in p.get('douleurs', {}).items():
@@ -57,7 +57,7 @@ def main(path):
         w['dplus'] = int(round(sum(float(a.get('dp') or 0) for a in acts)))
     d['maj'] = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime('%d/%m/%Y')
     DATA.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n')
-    print(json.dumps({'ok': True, 'sommeil': sorted(p.get('sommeil', {})), 'pas': sorted(p.get('pas', {})),
+    print(json.dumps({'ok': True, 'sommeil': sorted(p.get('sommeil', {})), 'poids': sorted(p.get('poids', {})),
                       'seances': sorted(p.get('seances', {})), 'semaines': sorted(touched)}, ensure_ascii=False))
 
 if __name__ == '__main__':

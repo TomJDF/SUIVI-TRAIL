@@ -8,7 +8,8 @@
 - 17/12 : plus de diarrhée depuis le 16, flanc droit calme, ventre « travaille encore un peu mais tranquille », dos sans douleur.
 - **À surveiller** : coproculture + parasitologie si la diarrhée revient ; échographie si la douleur au flanc revient (surtout après les repas) ; recontrôler HDL, B12 et vitamine D une fois guéri ; test de la maladie cœliaque seulement si les épisodes digestifs se répètent (ne pas arrêter le gluten avant). Tom tient un carnet des épisodes digestifs (data.json → douleurs).
 - **Reprise** : seulement après 48 h sans fièvre ni diarrhée, FC de nuit revenue vers 52 et VFC au-dessus de 70-75. Nuits : 14/12 VFC 64 · 15/12 VFC 65 · 16/12 VFC 54, FC min 56. Pas encore récupéré.
-- Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h32 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
+- Poids au 30/12 : 56,6 kg (repère habituel 57-58, taille ≈ 1m80). Pesée le matin à jeun, on suit la moyenne sur 7 jours ; objectif : remonter vers 57-58, jamais perdre.
+- Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h18 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
 - 23/12 : aucune douleur, ni au dos ni ailleurs.
 - 28-29/12 : reprise avec un trail (10,4 km / 512 m D+) et une rando (10 km / 953 m D+). Le 30/12, le dos se fait sentir un peu, rien d'alarmant : pas de renfo depuis le 08/12. Montre non portée la nuit jusqu'en janvier.
 - **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~26 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 23 km la première semaine avec un jeudi allégé, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
@@ -18,6 +19,8 @@
   - Repère Betrail : sub 13h ≈ cote 57,6 (Basile Biard 12h59'55 = 57,62, ≈ 100e sur ≈ 860 en 2026). **Tom : 55,51 après San Parteu (record, avant 54,42 aux Marcaires)** → il faut environ +2 points d'ici juillet. À son niveau actuel : ≈ 13h20-13h40.
   - Plan de course dans l'app (Saison → SUB 13H → Plan de course ; plan.js, `RESTO`).
 - **Marathon de la Gravona** : dimanche 25/04/2027, 41 km / 2 500 m D+, départ Ucciani 7h. **Inscrit.**
+- **Restonica Trail Blanc** : dimanche 31/01/2027, 18 km / 625 m D+, départ 10h (dossards dès 8h), forêt de Valdu Niellu, secteur Vergio (Albertacce). PPS ou licence demandé. **Inscrit.** En séance de qualité, sans chrono. Lieu de départ à revérifier dans le règlement : maison forestière de Popaghja (organisateur) ou hôtel Castel de Vergio (autres sites).
+- **Pietralba, L'Alturaghja** : samedi 05/06/2027, 45 km / 3 000 m D+. **Inscrit.** En contrôle.
 - Long terme : être à son meilleur en catégorie master ; un 100K plus tard.
 
 ## Leçon de San Parteu (29/11/2026) : ce qu'on travaille cet hiver
@@ -33,7 +36,7 @@
 
 ## Sommeil
 - Repères : VFC 80-90 ms, FC min 47-51. VFC sous 70 = journée facile. Regarder la tendance, pas une nuit seule.
-- Montre Suunto lue via Freddy (sleep_AvgHRV, sleep_HRMin, sleep_HRAvg, sleep_Duration, sleep_BedtimeStart/End). La nuit est datée du jour où elle commence. Pièges : faux sommeils de jour, nuits coupées (scripts/nuit.py).
+- Montre Suunto lue via Freddy (sleep_AvgHRV, sleep_HRMin, sleep_HRAvg, sleep_Duration, sleep_BedtimeStart/End). **Dans data.json, une nuit est datée du jour du réveil** (nuit du 17 au 18 → 18), comme l'attendent l'app et le widget ; Freddy, lui, la date du jour du coucher. Pièges : faux sommeils de jour, nuits coupées (scripts/nuit.py).
 - Ce qui fait chuter sa VFC : alcool, séance tard + coucher tard, stress, maladie (27 le 10/12, avec FC 75).
 
 ## Santé (hors maladie de décembre)
@@ -56,10 +59,11 @@
 
 ## Courses
 - Résultats 2026 : Pietralba (07/06) 44 km / 2 979 m D+ en 8h01 · Festa di u Sport 7 km 44e/296 · 5 km Portivechju 20'11 · U Periplu 16e/114 · Trail in Calvi 11 km : 1h01, 29e/323 · **San Parteu (29/11) : Betrail 55,51, record** · Téléthon Corte (09/12) couru malade, explosé après le 1er tour.
-- 2027 : cross de Corte (24/01) · Restonica Trail Blanc (31/01) · A Mandrialinca (14/02) · Figatellu (07/03) · Trail di Monte (29/03) · **Gravona (25/04, inscrit)** · Venaco (02/05) · **Pietralba, L'Alturaghja 45 km / 3 000 m D+ (sam. 05/06, inscrit)** · **Restonica 69 (10/07, inscrit)**. Les dates précises sont dans plan.js.
+- 2027, inscrit : **Trail Blanc (31/01) · Gravona (25/04) · Pietralba (05/06) · Restonica 69 (10/07)**. En option, pas inscrit : cross de Corte (24/01, plutôt non : 7 jours avant le Trail Blanc), Mandrialinca (février), Figatellu (mars), Trail di Monte (fin mars), Venaco (02/05, plutôt non : 7 jours après la Gravona).
+- **Volume prévu** (semaine par semaine dans plan.js, `sem`) : 23 km la semaine du 04/01, 35 mi-février, 54 fin mars, pic à 60 km / 2 800 m D+ la semaine du 17/05, dernier week-end long les 19-20/06. Une semaine allégée après chaque bloc et après chaque course.
 
 ## Fonctionnement
 - Web app : https://tomjdf.github.io/SUIVI-TRAIL/ (dépôt TomJDF/SUIVI-TRAIL), utilisée uniquement sur iPhone. Onglets Semaine, Forme (dont Bilans sanguins), Saison, Renfo. Widget iPhone « Suivi Trail » (aux couleurs du logo) qui lit data.json.
-- data.json : `sommeil`, `seances`, `dos`, `douleurs`, `plan` (par lundi, chaque jour avec un `titre` court ≈ 30 caractères, lu aussi par le widget), `semaines`, `resultats`, `bio`. Augmenter `saison-vNN` dans sw.js à chaque changement d'index.html, renfo.html ou plan.js.
-- Pas de score de stress ou de moral dans l'app.
+- data.json : `sommeil`, `seances`, `dos`, `douleurs`, `plan` (par lundi, chaque jour avec un `titre` court ≈ 30 caractères, lu aussi par le widget), `semaines`, `resultats`, `bio`, `poids` ({kg, note} par jour). Augmenter `saison-vNN` dans sw.js à chaque changement d'index.html, renfo.html ou plan.js.
+- Pas de score de stress ou de moral dans l'app, ni de compteur de pas (retiré le 30/12/2026).
 - Chaque point : lire la nuit (Freddy), relire Strava, vérifier date et météo à Biguglia, puis ajuster. Être exact sur les dates et l'ordre des séances.

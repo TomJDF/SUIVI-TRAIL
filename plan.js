@@ -3,7 +3,7 @@ const PHASES = [
   { id:'pre', name:'Avant le plan', c:'--pr', start:'2026-09-28', end:'2026-10-25', km:[0,0], dp:[0,0], pre:true,
     sub:'Les 4 semaines qui ont lancé la saison',
     week:[],
-    focus:['Vameval : FC max 181, VMA 17,5-18 km/h','U Periplu : 16e sur 114, 91 % de FC max pendant 1h45','Point de départ : environ 35 km et 1 200 m de D+ par semaine','Alerte : footings faciles qui partent vers 150, aine droite qui tire'],
+    focus:['Vameval : FC max 181, VMA 17,5-18 km/h','U Periplu : 16e sur 114, 91 % de FC max pendant 1h45','Point de départ : environ 35 km et 1 200 m de D+ par semaine'],
     races:['pv5k','periplu'] },
   { id:'nov', name:'Bloc novembre', c:'--p0', start:'2026-10-26', end:'2026-11-29', km:[30,40], dp:[1000,1800],
     sub:'30-40 km/sem · San Parteu le 29/11',
@@ -15,25 +15,29 @@ const PHASES = [
     week:[['Lun','Renfo léger'],['Mar','GUMP tranquille'],['Mer','Footing ou vélo'],['Jeu','Mobilité'],['Ven','Repos'],['Sam','Rando'],['Dim','Libre']],
     focus:['Faire le point sur l\'aine et le dos','Rien d\'intense, on recharge'],
     races:['borgo'] },
-  { id:'base', name:'Base hiver', c:'--p1', start:'2026-12-14', end:'2027-02-14', km:[35,50], dp:[1000,1500],
-    sub:'35 → 50 km/sem · 80 % sous 141 · renfo lourd',
-    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou fractionné, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 2h30 → 3h30'],['Dim','Repos ou rando']],
-    focus:['Repère Corte : sub 13h ≈ 57,6 sur Betrail (Restonica 2026). Toi : 55,5 à San Parteu → il faut +2 points d\'ici juillet','Le volume facile développe les muscles, ton vrai point faible','Renfo lourd : descente de box et SLRDL lestés jusqu\'à 16 kg','Courses courtes = la séance de qualité de la semaine','Une semaine sur quatre allégée de 30 %'],
+  { id:'base', name:'Base hiver', c:'--p1', start:'2026-12-14', end:'2027-02-14', km:[23,35], dp:[650,1100],
+    sub:'23 → 35 km/sem à partir du 4/01 · le renfo revient',
+    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou fractionné, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 1h30 → 2h30'],['Dim','Repos ou marche']],
+    focus:['Priorité : deux renfos par semaine, c\'est ce qui tient le dos','Le volume repart de 23 km, le vrai niveau après décembre, pas de 35-50','Trail Blanc du 31/01 en séance de qualité : pas d\'objectif de chrono','Repère Corte : sub 13h ≈ 57,6 sur Betrail (Restonica 2026). Toi : 55,5 à San Parteu → il faut +2 points d\'ici juillet','Chantiers de San Parteu : mollets et force en montée, relancer en courant après une montée raide'],
+    sem:[[10,450,'Fin de maladie'],[7,0,'Noël'],[26,1500,'Vacances : trail et rando'],[23,650,'Reprise : jeudi à moitié, samedi 1h30'],[28,850,'Samedi 2h de montagne douce'],[32,1000,'Samedi 2h15'],[29,700,'Trail Blanc dimanche : jeudi très léger'],[25,650,'Semaine allégée après la course'],[35,1100,'Samedi 2h30']],
     races:['cross','blanc','mandria'] },
-  { id:'constr', name:'Construction', c:'--p2', start:'2027-02-15', end:'2027-04-11', km:[45,60], dp:[1500,2200],
-    sub:'45 → 60 km/sem · seuil en côte · SL jusqu\'à 5h',
-    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes, la séance dure : montées au seuil, 160-165'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 3h30 → 5h'],['Dim','1h30 facile en montagne']],
-    focus:['Nutrition 60-70 g/h sur chaque sortie de plus de 2h30','Premiers week-ends doublés','Renfo : fente bulgare, step-down lent, sauts sur box'],
+  { id:'constr', name:'Construction', c:'--p2', start:'2027-02-15', end:'2027-04-11', km:[38,54], dp:[1300,2200],
+    sub:'38 → 54 km/sem · côtes le jeudi · sorties longues jusqu\'à 5h',
+    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes, la séance dure : montées au seuil, 160-165'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 2h45 → 5h'],['Dim','Repos, ou 1h facile les semaines chargées']],
+    focus:['Nutrition 60-70 g/h sur chaque sortie de plus de 2h30','La plus longue sortie (5h) tombe trois semaines avant la Gravona','Renfo plus lourd : descente de box et SLRDL lestés, fente bulgare','Une course courte remplace la séance dure du jeudi, elle ne s\'ajoute pas'],
+    sem:[[38,1300,'Samedi 2h45'],[42,1500,'Samedi 3h'],[45,1700,'Samedi 3h30'],[32,1000,'Semaine allégée'],[46,1800,'Samedi 3h30'],[50,2000,'Samedi 4h'],[54,2200,'Samedi 5h : la plus longue avant la Gravona'],[40,1400,'Semaine allégée']],
     races:['figatellu','monte'] },
-  { id:'spe', name:'Spécifique', c:'--p3', start:'2027-04-12', end:'2027-06-13', km:[55,70], dp:[2200,3000],
-    sub:'55 → 70 km/sem · terrain Corte · sorties de nuit',
-    week:[['Lun','Renfo kiné, 2 tours'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou descente rapide, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne longue 5h → 7h'],['Dim','1h30 → 3h de montagne douce']],
-    focus:['Reconnaissances autour de Corte dès que la neige le permet','Trois sorties qui partent vers 2h-3h du matin','Week-ends choc : 1 500 m puis 1 000 m de D+','Gravona en gérant, Pietralba à 145-150 de FC'],
+  { id:'spe', name:'Spécifique', c:'--p3', start:'2027-04-12', end:'2027-06-13', km:[42,60], dp:[1500,2800],
+    sub:'Gravona, bloc de mai autour de Corte, Pietralba',
+    week:[['Lun','Renfo kiné, 2 tours'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou descente rapide, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne longue 4h → 6h'],['Dim','2h douces les week-ends chocs, sinon repos']],
+    focus:['Gravona en gérant : répétition de la nutrition et du matériel','Week-end choc des 22-23/05 : 6h puis 2h, autour de Corte','Une sortie qui part vers 2h-3h du matin, à la frontale','Pietralba en contrôle, à 145-150 de FC','Pas de séance dure la semaine d\'une course ni celle d\'après'],
+    sem:[[42,1500,'On baisse avant la Gravona, samedi 2h'],[52,2700,'Gravona dimanche : 41 km'],[15,300,'Récupération'],[35,1200,'Reprise, samedi 2h30'],[52,2300,'Samedi 4h'],[60,2800,'Week-end choc à Corte : 6h + 2h'],[35,1200,'On baisse avant Pietralba'],[55,3200,'Pietralba samedi : 45 km en contrôle'],[25,600,'Récupération']],
     races:['gravona','venaco','pietralba'] },
-  { id:'aff', name:'Affûtage', c:'--p4', start:'2027-06-14', end:'2027-07-10', km:[45,25], dp:[1500,800],
-    sub:'Volume −30 puis −50 % · sommeil · rien de nouveau',
-    week:[['Lun','Renfo mobilité et activation'],['Mar','Footing court'],['Mer','Rappel d\'intensité court'],['Jeu','Footing court'],['Ven','Repos'],['Sam','Sortie 2h-3h max'],['Dim','Repos']],
-    focus:['Pause GUMP pendant l\'affûtage : coucher tôt, zéro alcool, footings seul','Matériel et nutrition figés','Dernière semaine : grosses nuits du lundi au jeudi','Sieste le vendredi après-midi avant le départ de 2h'],
+  { id:'aff', name:'Affûtage', c:'--p4', start:'2027-06-14', end:'2027-07-10', km:[48,10], dp:[2200,300],
+    sub:'Un dernier week-end long, puis on baisse',
+    week:[['Lun','Renfo mobilité et activation'],['Mar','Footing court'],['Mer','Repos'],['Jeu','Rappel d\'intensité court'],['Ven','Repos'],['Sam','Sortie de plus en plus courte'],['Dim','Repos']],
+    focus:['19-20/06 : dernier week-end long, départ de nuit le samedi','Pause GUMP ensuite : coucher tôt, zéro alcool, footings seul','Matériel et nutrition figés','Dernière semaine : grosses nuits du lundi au jeudi','Sieste le vendredi après-midi avant le départ de 2h'],
+    sem:[[48,2200,'Dernier week-end long : 4h de nuit + 3h'],[38,1400,'On baisse, samedi 3h'],[25,800,'Samedi 1h30'],[77,4100,'Restonica samedi : 69 km']],
     races:[] }
 ];
 
@@ -42,19 +46,21 @@ const RACES = {
   periplu:  { d:'2026-10-18', label:'18/10',   name:'U Periplu', f:'11 km · 1 060 D+' },
   calvi:    { d:'2026-11-07', label:'07/11',   name:'Trail in Calvi', note:'objectif sub 1h', f:'Giru di a Serra · 11 km · 324 D+ · une montée de 240 m' },
   parteu:   { d:'2026-11-29', label:'29/11',   name:'San Parteu', note:'Trail di a Sant\'Andria, Felicetu · départ 9h · inscrit', f:'A Teppa di San Parteu · 23 km · 1 958 D+', key:true },
-  borgo:    { d:'2026-12-12', label:'12/12',   name:'Urban Trail de Borgo', note:'samedi soir · dossard en poche', f:'9 km · 300 D+ · nocturne' },
-  cross:    { d:'2027-01-24', label:'24/01',   name:'Cross de Corte', f:'cross' },
-  blanc:    { d:'2027-01-31', label:'fin jan.', name:'Restonica Trail Blanc', note:'date à confirmer', f:'18 km · 650 D+ · Corte' },
-  mandria:  { d:'2027-02-14', label:'~15/02',  name:'Mandrialinca', f:'9 km · 900 D+' },
-  figatellu:{ d:'2027-03-07', label:'mars',    name:'Figatellu o Pane Seccu', note:'date à confirmer (8 mars en 2026)', f:'10 km · 600 D+ · Ghisoni' },
-  monte:    { d:'2027-03-29', label:'29/03',   name:'Trail di Monte', f:'13 km · 800 D+' },
-  gravona:  { d:'2027-04-25', label:'25/04',   name:'Gravona', note:'Marathon de la Gravona · départ 7h · inscrit', f:'41 km · 2 500 D+ · Ucciani', key:true },
-  venaco:   { d:'2027-05-02', label:'déb. mai', name:'Venaco', f:'19 km · 2 000 D+' },
-  pietralba:{ d:'2027-06-05', label:'05/06',   name:'Pietralba', note:'inscrit · en contrôle', f:'L\'Alturaghja 45 km · 3 000 D+', key:true }
+  borgo:    { d:'2026-12-12', label:'12/12',   name:'Urban Trail de Borgo', note:'pas couru (malade)', f:'9 km · 300 D+ · nocturne' },
+  cross:    { d:'2027-01-24', label:'24/01',   name:'Cross de Corte', note:'plutôt non : 7 jours avant le Trail Blanc', f:'cross', opt:true },
+  blanc:    { d:'2027-01-31', label:'31/01',   name:'Restonica Trail Blanc', note:'forêt de Valdu Niellu, secteur Vergio · départ 10h · PPS ou licence', f:'18 km · 625 D+', ins:true },
+  mandria:  { d:'2027-02-14', label:'février', name:'Mandrialinca', note:'date à confirmer', f:'9,2 km · 950 D+ · Borgo', opt:true },
+  figatellu:{ d:'2027-03-07', label:'mars',    name:'Figatellu o Pane Seccu', note:'date à confirmer', f:'10 km · 600 D+ · Ghisoni', opt:true },
+  monte:    { d:'2027-03-29', label:'fin mars', name:'Trail di Monte', note:'date à confirmer · en facile seulement, grosse semaine', f:'13 km · 800 D+', opt:true },
+  gravona:  { d:'2027-04-25', label:'25/04',   name:'Gravona', note:'Marathon de la Gravona · départ 7h', f:'41 km · 2 500 D+ · Ucciani', key:true, ins:true },
+  venaco:   { d:'2027-05-02', label:'déb. mai', name:'Venaco', note:'plutôt non : 7 jours après la Gravona', f:'19 km · 2 000 D+', opt:true },
+  pietralba:{ d:'2027-06-05', label:'05/06',   name:'Pietralba', note:'en contrôle', f:'L\'Alturaghja 45 km · 3 000 D+', key:true, ins:true }
 };
 
 
-/* Fiche course San Parteu (29/11) : profil tiré du GPX (un point tous les 200 m), passages estimés, plan nutri.
+/* Fiche San Parteu (29/11) : bilan et profil tiré du GPX (un point tous les 200 m).
+   Le détail du plan d'avant-course est dans l'historique git (avant le 30/12/2026).
+   Une fiche de course à venir peut aussi avoir : fc, avant, essentiel, planb, infos, sac, test.
    Le GPX donne 22,2 km / 1 830 D+ (le règlement annonce 23 km / 1 958 D+). */
 const RACEPLAN = {
   parteu: {
@@ -98,68 +104,6 @@ const RACEPLAN = {
       { a:10.3, b:14.6, up:true, fc:'165-170', n:'Ravito 1 et remontée', dv:'+350 m', t:'35 min', what:'Sachet 320 CAF dans la A · sachet 160 dans la B · un gobelet d\'eau', how:'Debout, 1 min max : sachets ouverts dans la descente, tu remplis, tu bois un gobelet d\'eau sur place et tu repars en secouant. La caféine arrive pour la remontée et la descente finale, là où se joue le classement. La moitié de la A dans la remontée (40 g). Montée courte : 165-170 jusqu\'au col.', g:45 },
       { a:14.6, b:22.2, up:false, fc:'lâche les chevaux, puis tout', n:'Ravito 2 et descente finale', dv:'−815 m', t:'45 min', what:'Un gobelet d\'eau au ravito 2 et tu repars', how:'Ici plus rien derrière : tu descends comme tu sais, à fond. Le reste de la A (CAF) et de la B par gorgées dans les passages roulants. La petite remontée finale (+75 m) : tout ce qui reste, 170 et plus.', g:55 },
     ],
-    fc:'Repère : U Periplu (1h45) à 165 de moyenne, montées à 168-172, max 175. Calvi (1h02) à 170. Ici 2 fois plus long et 2 fois plus de D+ : le cardio sert de plafond, ce sont les jambes qui décident. La grosse montée arrive jambes fraîches, la remontée ne fait que 350 m : c\'est là que tu peux appuyer. Moyenne attendue ~160-163.',
-    // Pronostic (niveaux Betrail des inscrits, relevés le 18/11/2026). f = femme, b = forme récente plus basse que la cote
-    prono:{
-      maj:'18/11',
-      liste:[
-        ['Lambert Santelli',80.8],['Noël Giordano',76.8],['Quentin Pécheul',68.2],['Antony Ceccaldi',63.3],['Joseph Lovati',63.1],
-        ['Ange Riu',62.5,'b'],['Sébastien Dumont',61.2],['Tiger-Lily Keyser',60.3,'f'],['Xavier Saint-Antonin',59.4],['Émile Bahaji',57.9],
-        ['Sylvain Bonachera',55.5],['F.-Xavier Farrucci',55.3,'b'],['Morad Boustatin',55.1],['Fabien Duvalet',55.1,'b'],['Petru Byrde',54.6],
-        ['Nathalie Quilghini',53.5,'f'],['Timao Glavieux',53.2],['J.-François Bernardini',52.6,'b'],['Tom Paillasson',52.5,'tom'],
-        ['Andrea Forneris',51.9],['Sébastien Baudino',51.9],['Jean-Noël Santelli',50.5],['Dumenicu Frediani',49.8],['Nicolas Vertu',49.8],
-        ['Clémence Imard',49.3,'f'],['Ariane Verzura',49.3,'ari']
-      ],
-      cards:[
-        { k:'tom', nom:'Tom', theo:'19e', prono:'12e-15e', cat:'au scratch', temps:'3h30-3h40', obj:'Top 10 : il faut ta meilleure course (~57 de niveau, ≈ 3h20). Ton repère : Boustatin, 3 places devant toi au Periplu.' },
-        { k:'ari', nom:'Ariane', theo:'25e', prono:'3e-4e', cat:'femme', temps:'3h50-4h05', obj:'Podium jouable : Quilghini favorite, Keyser inconnue, puis Ariane, Imard et Calabio dans un mouchoir.' }
-      ]
-    },
-    avant:[
-      ['Sam. soir','Dîner simple : pâtes ou riz, pas de crudités ni de lentilles. Zéro alcool. Sac prêt, flasques et sachets posés, tenue sortie. Au lit vers 22h.'],
-      ['5h15','Lever.'],
-      ['5h30','Petit-déj ~120 g, peu de fibres : pain blanc + miel ou confiture, compote. Pas de café : la caféine est gardée pour le ravito 1.'],
-      ['6h15','Départ de Biguglia (compte ~1h15 de route, à vérifier sur le GPS).'],
-      ['7h30','Arrivée au village : retrait du dossard (pièce d\'identité + licence ou PPS) et contrôle du matériel. Demande si la boisson compte dans le litre d\'eau obligatoire. Toilettes.'],
-      ['8h00','Flasques : A = 320 (500 ml) en main, B = 160 (500 ml) en ceinture. Sachets 320 CAF + 160 dans la ceinture. Dossard devant, bien visible.'],
-      ['8h30','½ Naak ou une banane (~15-20 g), le seul solide de la journée.'],
-      ['8h35','Échauffement 15 min : 10 min de trot très facile + 3-4 accélérations en montée. Le 21/11, jambes lourdes et cardio haut pendant 30 min : on règle ça avant le départ.'],
-      ['8h50','Dans le sas : 2e-3e rang, pour entrer dans le single autour de la 15e-20e place (ton niveau). Derrière les cadors, devant le gros du peloton. Veste dans le dos, bâtons prêts.']
-    ],
-    essentiel:[
-      'Single dès le départ : les 200-300 premiers mètres un peu vite pour entrer dans le single vers la 15e-20e place, puis tu te poses. Km 0-2 (+350 m) : tu cours le doux, tu marches fort aux bâtons au-dessus de ~15 %, 160-165. Km 2-3,4 : replat, tu cours. Tu laisses partir ceux qui courent tout.',
-      'Le mur (km 3,4 → 6, +930 m) : aux jambes, plafond 170. Il y a un prix pour le premier au sommet : ce n\'est pas ta course, ne te fais pas aspirer.',
-      'Une gorgée toutes les 8-10 min : la flasque A (320) vide au sommet.',
-      'Grande descente à 80 % : un cran sous la Zucca du 21/11. Tu ne doubles personne.',
-      'Ravito 1 en 1 min : 320 CAF + 160, un gobelet d\'eau. Remontée à 165-170.',
-      'Descente finale : là, tu lâches tout. C\'est là que se joue le top 10.'
-    ],
-    planb:[
-      ['Dos qui lance dans le mur','Quelques pas mains sur les genoux, foulée plus courte, et les bâtons poussent vraiment. S\'il dépasse 5/10 et ne redescend pas dans la descente : tu finis en gestion, le classement n\'en vaut pas la peine.'],
-      ['Ventre qui tourne','Plus rien de concentré pendant 15 min : eau du ravito et petites gorgées de 160. Pas de solide. Ça repart presque toujours.'],
-      ['Crampes ou cuisses qui brûlent','Foulée plus courte, cadence haute, tu lèves le pied. Bois, et prends du salé au ravito s\'il y en a (bouillon, chips).'],
-      ['Froid et vent au sommet','Veste fermée AVANT le sommet, dans le dernier hectomètre du mur, gants et bonnet si tu les as. Deux minutes perdues valent mieux qu\'une descente frigorifiée.'],
-      ['Coup de mou dans la remontée','Ta Naak de réserve est faite pour ça : tu la manges. Le matériel obligatoire, c\'est d\'en avoir une au départ.'],
-      ['Parcours modifié (météo)','L\'organisation peut neutraliser la partie haute. Le plan reste : 320 en montée, 160 en descente, eau aux ravitos.'],
-      ['Chute ou blessure','Tu préviens un signaleur, un poste de secours ou le PC course (numéro sur le dossard). Abandon = toujours signalé, dossard rendu.']
-    ],
-    infos:[
-      ['Distance officielle','23,5 km · 1 950 m D+ (règlement v3), sommet du Monte San Parteo à 1 688 m'],
-      ['Barrières','Sommet 12h30 · ravito 2 (Croce d\'Olu) 14h45 · fermeture 16h30 : à ton rythme, environ 2h de marge'],
-      ['Pointages','Départ, sommet, ravito 1 (Bocca di Scuperta, km 10,3), ravito 2 (km 15,8), arrivée'],
-      ['Semi-autosuffisance','Pas d\'eau entre le départ et le km 10,3. Sans gobelet jetable : ton gobelet à chaque ravito'],
-      ['Matériel contrôlé au départ','1 L d\'eau, veste à capuche imperméable ou déperlante, couverture de survie, sifflet, téléphone chargé avec le n° du PC course, gobelet, réserve alimentaire'],
-      ['Recommandé','Bonnet, gants, veste chaude, bâtons (autorisés)'],
-      ['Défi de la montée','Classement à part du segment d\'ascension, prix au premier homme et à la première femme au sommet'],
-      ['Après','Repas coureur inclus (dès 12h30), récompenses à 15h30 (3 premiers scratch H/F). Nuit vers 17h'],
-      ['Contact','felicetutrail@gmail.com · n° du PC course sur le dossard, à enregistrer dans le téléphone']
-    ],
-    sac:['Flasque A en main : Maurten 320 (80 g)','Flasque B en ceinture : Maurten 160 (40 g) — 1 L de liquide au total','Pour le ravito 1 : 1 sachet 320 CAF 100 + 1 sachet 160','1 Naak en réserve alimentaire obligatoire (on n\'y touche pas)',
-      'Veste à capuche, couverture, sifflet, gobelet, tél. chargé avec le n° du PC course',
-      'Bonnet et gants (recommandés, il fera 0-5 °C au sommet), dossard devant',
-      'Bâtons, Merrell MTL Long Sky 2 (celles de la Zucca)'],
-    testk:'Validé à l\'entraînement',
-    test:'14/11 : double Zucca avec tout le matériel, bâtons et Maurten 320 (80 g en 50 min sans souci). 21/11 : Maurten 320 CAF bien passée, montée record (54\'35 à 156), descente rapide payée en courbatures le lendemain. Le 23/11 : passage au 100 % liquide (320 en montée, 160 en descente), la 160 est déjà connue.'
   }
 };
 

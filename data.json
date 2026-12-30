@@ -82,6 +82,10 @@
    "temps": "3h32'21",
    "place": "11e H · 12e scratch · 2e SEM",
    "betrail": 55.51
+  },
+  "borgo": {
+   "temps": "",
+   "place": "malade, pas couru"
   }
  },
  "plan": {
@@ -903,6 +907,9 @@
    "lever": "07:21",
    "note": "ventre pas terrible au réveil"
   },
+  "2026-11-21": {
+   "note": "montre non portée : pas de données (bien dormi selon Tom)"
+  },
   "2026-11-22": {
    "duree": "~8h",
    "coucher": "01:00",
@@ -916,9 +923,6 @@
    "coucher": "00:05",
    "lever": "07:10",
    "note": "tempête : du mal à s'endormir à cause du vent (16 min d'éveil)"
-  },
-  "2026-11-21": {
-   "note": "montre non portée : pas de données (bien dormi selon Tom)"
   },
   "2026-11-24": {
    "vfc": 82,
@@ -1043,83 +1047,56 @@
    "eveil_min": 2,
    "note": "malade : VFC qui redescend, FC de nuit qui remonte"
   },
+  "2026-12-14": {
+   "vfc": 64,
+   "fc_min": 53,
+   "fc_moy": 60,
+   "duree": "6h52",
+   "coucher": "02:05",
+   "lever": "08:58",
+   "score": 80
+  },
   "2026-12-15": {
-   "vfc": 67,
+   "vfc": 65,
    "fc_min": 55,
-   "fc_moy": 58,
-   "duree": "5h09",
+   "fc_moy": 59,
+   "duree": "7h10",
    "coucher": "01:43",
-   "lever": "06:52",
-   "score": 73
+   "lever": "08:53",
+   "score": 81
   },
   "2026-12-17": {
-   "vfc": 55,
-   "fc_min": 56,
-   "fc_moy": 63,
-   "duree": "7h11",
-   "coucher": "00:08",
-   "lever": "07:19",
-   "note": "VFC toujours basse ; FC moyenne de nuit en hausse (63 contre 59) après le footing de jeudi soir"
-  },
-  "2026-12-16": {
    "vfc": 54,
    "fc_min": 56,
    "fc_moy": 59,
    "duree": "7h18",
    "coucher": "23:59",
    "lever": "07:17",
-   "note": "VFC encore basse, le corps récupère toujours"
+   "score": 81,
+   "profond": "2h08",
+   "rem": "1h37",
+   "note": "VFC et FC de nuit encore marquées par la maladie et la reprise de la veille"
   },
   "2026-12-18": {
+   "vfc": 55,
+   "fc_min": 56,
+   "fc_moy": 63,
+   "duree": "7h07",
+   "coucher": "00:08",
+   "lever": "07:19",
+   "note": "VFC toujours basse ; FC moyenne de nuit en hausse (63 contre 59) après le footing de jeudi soir",
+   "score": 81
+  },
+  "2026-12-19": {
    "vfc": 68,
    "fc_min": 52,
    "fc_moy": 58,
-   "duree": "10h32",
+   "duree": "10h18",
    "coucher": "22:53",
    "lever": "09:25",
-   "note": "grosse nuit : meilleure VFC depuis la maladie, FC min revenue à 52"
+   "note": "grosse nuit : meilleure VFC depuis la maladie, FC min revenue à 52",
+   "score": 76
   }
- },
- "pas": {
-  "2026-11-02": 16,
-  "2026-11-03": 12486,
-  "2026-11-04": 10774,
-  "2026-11-05": 30,
-  "2026-11-06": 3675,
-  "2026-11-07": 20304,
-  "2026-11-08": 115,
-  "2026-11-09": 278,
-  "2026-11-10": 16732,
-  "2026-11-11": 1932,
-  "2026-11-12": 13872,
-  "2026-11-13": 3051,
-  "2026-11-15": 18004,
-  "2026-11-16": 3248,
-  "2026-11-17": 12013,
-  "2026-11-18": 8517,
-  "2026-11-21": 11058,
-  "2026-11-22": 2548,
-  "2026-11-23": 32,
-  "2026-11-24": 12593,
-  "2026-11-25": 11,
-  "2026-11-26": 8250,
-  "2026-11-28": 267,
-  "2026-11-29": 27083,
-  "2026-11-30": 0,
-  "2026-12-01": 0,
-  "2026-12-02": 10623,
-  "2026-12-03": 11927,
-  "2026-12-06": 24733,
-  "2026-12-07": 53,
-  "2026-12-08": 0,
-  "2026-12-09": 10103,
-  "2026-12-10": 34,
-  "2026-12-11": 0,
-  "2026-12-12": 406,
-  "2026-12-13": 48,
-  "2026-12-14": 26,
-  "2026-12-15": 8,
-  "2026-12-16": 5647
  },
  "dos": {
   "2026-10-27": {
@@ -1945,5 +1922,11 @@
    },
    "note": "CRP en baisse. Urines jaune foncé, un peu de globules blancs mais aucune bactérie : pas d'infection urinaire."
   }
- ]
+ ],
+ "poids": {
+  "2026-12-30": {
+   "kg": 56.6,
+   "note": "même poids sur les deux derniers matins de pesée"
+  }
+ }
 }
