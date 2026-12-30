@@ -89,13 +89,13 @@ const RACES = {
   calvi:    { d:'2026-11-07', label:'07/11',   name:'Trail in Calvi', note:'objectif sub 1h', f:'Giru di a Serra · 11 km · 324 D+ · une montée de 240 m' },
   parteu:   { d:'2026-11-29', label:'29/11',   name:'San Parteu', note:'Trail di a Sant\'Andria, Felicetu · départ 9h · inscrit', f:'A Teppa di San Parteu · 23 km · 1 958 D+', key:true },
   borgo:    { d:'2026-12-12', label:'12/12',   name:'Urban Trail de Borgo', note:'pas couru (malade)', f:'9 km · 300 D+ · nocturne' },
-  cross:    { d:'2027-01-24', label:'24/01',   name:'Cross de Corte', note:'plutôt non : 7 jours avant le Trail Blanc', f:'cross', opt:true },
+  cross:    { d:'2027-01-24', label:'24/01',   name:'Cross de Corte', note:'championnat de Corse · plutôt non : 7 jours avant le Trail Blanc', f:'cross', opt:true },
   blanc:    { d:'2027-01-31', label:'31/01',   name:'Restonica Trail Blanc', note:'forêt de Valdu Niellu, secteur Vergio · départ 10h · PPS ou licence', f:'18 km · 625 D+', ins:true },
-  mandria:  { d:'2027-02-14', label:'février', name:'Mandrialinca', note:'date à confirmer', f:'9,2 km · 950 D+ · Borgo', opt:true },
-  figatellu:{ d:'2027-03-07', label:'mars',    name:'Figatellu o Pane Seccu', note:'date à confirmer', f:'10 km · 600 D+ · Ghisoni', opt:true },
-  monte:    { d:'2027-03-29', label:'fin mars', name:'Trail di Monte', note:'date à confirmer · en facile seulement, grosse semaine', f:'13 km · 800 D+', opt:true },
+  mandria:  { d:'2027-02-14', label:'mi-fév.', name:'Mandrialinca', note:'date à confirmer (le 15/02 en 2026)', f:'9,2 km · 950 D+ · Borgo', opt:true },
+  figatellu:{ d:'2027-03-07', label:'déb. mars', name:'Figatellu o Pane Seccu', note:'date à confirmer (le 08/03 en 2026)', f:'10 km · 600 D+ · Ghisoni', opt:true },
+  monte:    { d:'2027-03-28', label:'fin mars', name:'Trail in Monte', note:'date à confirmer, sans doute dim. 28/03', f:'23 km · 1 300 D+ ou 13 km · 800 D+ (formats 2026)', opt:true },
   gravona:  { d:'2027-04-25', label:'25/04',   name:'Gravona', note:'Marathon de la Gravona · départ 7h', f:'41 km · 2 500 D+ · Ucciani', key:true, ins:true },
-  venaco:   { d:'2027-05-02', label:'déb. mai', name:'Venaco', note:'plutôt non : 7 jours après la Gravona', f:'19 km · 2 000 D+', opt:true },
+  venaco:   { d:'2027-05-08', label:'déb. mai', name:'Venaco (Monte Cardu)', note:'date à confirmer, sans doute le 8 ou 9/05 (sam. 09/05 en 2026)', f:'19 km · 2 000 D+ ou 13 km · 1 250 D+', opt:true },
   pietralba:{ d:'2027-06-05', label:'05/06',   name:'Pietralba', note:'en contrôle', f:'L\'Alturaghja 45 km · 3 000 D+', key:true, ins:true }
 };
 
