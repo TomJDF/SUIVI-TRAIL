@@ -47,7 +47,7 @@
 - Ne jamais sauter les renfos trop longtemps : c'est ce qui tient le dos.
 
 ## Renfo (programmes de la kiné)
-- Programme 1 hanches ; Programme 2 quadri / ischios ; Programme 3 mollets (avec la descente de talon lente, qui donne des courbatures). 2 séances par semaine : P1 le lundi, P3 léger le mercredi.
+- Programme 1 hanches ; Programme 2 quadri / ischios ; Programme 3 mollets (avec la descente de talon lente, qui donne des courbatures). 2 séances par semaine : P1 chaque lundi (ce qui tient le dos), P3 léger le mercredi ; à partir de février, P2 quadri remplace P3 un mercredi sur deux (03/02, 17/02, 03/03, 17/03, 07/04, 05/05), jamais une semaine à 55 km et plus, ni une semaine de course. Descentes de box sans charge et moitié moins au début : les courbatures tomberaient sur la séance du vendredi. Si les jambes sont lourdes le vendredi, alléger P2 en premier.
 - Pas de renfo dans les 2 jours avant une course. Renfo Récup léger possible en reprise (sans gainage latéral).
 
 ## Organisation
