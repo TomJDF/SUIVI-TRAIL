@@ -33,6 +33,7 @@
 - Repère montée (Zucca, 14/11) : ≈ 700 m/h à 148, ≈ 810 m/h à 158. La montée 1 de la Restonica demande ≈ 790 m/h à 145-150.
 - Le cœur n'est pas le facteur limitant, ce sont les muscles. Très fort en descente technique. Plus fort sur raide et technique que sur roulant rapide.
 - Course : tendance à se crisper quand ça va vite (trapèzes, bras écartés, « comme un bout de bois ») → consignes de relâchement et gammes de bras.
+- Mobilité (30/12, mesure et ressenti de Tom) : **chevilles, point fort** (genou au mur à 17 cm, talon au sol, pareil des deux côtés), pas besoin de les travailler. **Raide des hanches** (90/90 : obligé de se pencher en arrière) **et du haut du dos** : c'est la priorité de la séance Mobilité.
 
 ## Sommeil
 - Repères : VFC 80-90 ms, FC min 47-51. VFC sous 70 = journée facile. Regarder la tendance, pas une nuit seule.

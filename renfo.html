@@ -627,7 +627,7 @@ const SESSIONS = {
 
   mobilite: {
     name: 'Mobilité', day: 'En plus · quand tu veux', mins: '10 min', fixed: true, rounds: 1,
-    meta: 'Colonne, hanches, chevilles : on bouge sans rien forcer',
+    meta: 'Colonne et hanches : on bouge sans rien forcer',
     blocks: [
       { label: 'Au sol', when: 'start', items: [
         { name: 'Bascules de bassin allongé', reps: 10, cues: [
@@ -640,10 +640,14 @@ const SESSIONS = {
           'À quatre pattes, lent, amplitude moyenne.' ] },
         { name: 'Rotation du haut du dos', sides: true, reps: 6, cues: [
           'À quatre pattes, une main derrière la tête. Passe le coude sous le buste, puis ouvre vers le plafond en le suivant du regard.',
-          'Le bassin ne bouge pas : ça tourne entre les omoplates, pas dans les lombaires.' ] },
+          'Fesses un peu reculées vers les talons, dos plat : le bassin ne bouge pas, ça tourne entre les omoplates.' ] },
         { name: 'Rotation de hanches 90/90', sides: true, reps: 6, cues: [
-          'Assis, mains au sol derrière toi, pieds écartés, genoux pliés. Laisse tomber les deux genoux du même côté, puis reviens.',
-          'Lent, amplitude confortable. Si l\'aine ou le dos tire, va moins loin.' ] }
+          'Assis, pieds écartés, genoux pliés. Laisse tomber les deux genoux du même côté, puis reviens. Les talons restent posés au même endroit.',
+          'Buste vers le plafond. S\'il part en arrière : mains au sol derrière toi, ou assis sur un coussin.',
+          'Lent, sans forcer les genoux jusqu\'au sol. Si l\'aine ou le dos tire, va moins loin.' ] },
+        { name: 'Étirement du fessier en « 4 »', sides: true, time: 30, cues: [
+          'Sur le dos, cheville posée sur le genou opposé. Attrape la cuisse d\'en dessous et tire-la vers toi.',
+          'Le bas du dos reste au sol. Ça tire dans la fesse, pas dans le dos ni dans le genou.' ] }
       ]},
       { label: 'Debout', when: 'end', items: [
         { name: 'Enroulé de colonne, à vide', reps: 5,
@@ -651,9 +655,6 @@ const SESSIONS = {
           cues: [
             'Comme le Jefferson curl chez la kiné : menton vers la poitrine, puis descends vertèbre par vertèbre, bras relâchés, jambes presque tendues.',
             'Remonte aussi lentement, en partant du bassin, la tête en dernier.' ] },
-        { name: 'Cheville, genou au mur', sides: true, reps: 8, cues: [
-          'Pied à quelques centimètres du mur : avance le genou pour toucher le mur, talon collé au sol.',
-          'Si c\'est facile, recule un peu le pied.' ] },
         { name: 'Extension de hanche debout', sides: true, reps: 8, cues: [
           'Face au mur, mains posées. Bassin verrouillé, fesse serrée, talon vers l\'arrière sur 10-15 cm.',
           'Tiens 3 s, reviens lentement. Le dos ne se creuse pas.' ] }
