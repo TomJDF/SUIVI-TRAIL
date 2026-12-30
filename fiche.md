@@ -25,7 +25,7 @@
 
 ## Leçon de San Parteu (29/11/2026) : ce qu'on travaille cet hiver
 - Comparé au 8e (Berto) et au 10e (Q. Santelli) : l'écart s'est fait dans la première heure (Falcunaghja, plat des km 2-3,5 marché à 165 de FC). Il n'était pas bloqué dans la foule : limité par la FC et les mollets.
-- 3 blocs en Base hiver : **mollets et force en montée** (descente de talon lente ajoutée au Programme 3), **seuil en montée**, **relancer après les montées raides**. Le samedi : sorties « tout couru » sur pentes douces. Sur du raide, accepter 155-160 et compter ça comme une séance moyenne.
+- 3 blocs en Base hiver : **mollets et force en montée** (descente de talon lente ajoutée au Programme 3), **seuil en montée**, **relancer après les montées raides**. En montagne le week-end : sorties « tout couru » sur pentes douces. Sur du raide, accepter 155-160 et compter ça comme une séance moyenne.
 
 ## Physio
 - FC max 181 mesurée (Vameval 01/10, vraie FC max probable 183-185). VMA 17,5-18 km/h. FC de repos 47-51. Seuil ≈ 170.
@@ -47,12 +47,14 @@
 - Ne jamais sauter les renfos trop longtemps : c'est ce qui tient le dos.
 
 ## Renfo (programmes de la kiné)
-- Programme 1 hanches ; Programme 2 quadri / ischios ; Programme 3 mollets (avec la descente de talon lente, qui donne des courbatures). 2 séances par semaine : P1 en début de semaine, P3 léger en fin de semaine.
+- Programme 1 hanches ; Programme 2 quadri / ischios ; Programme 3 mollets (avec la descente de talon lente, qui donne des courbatures). 2 séances par semaine : P1 le lundi, P3 léger le mercredi.
 - Pas de renfo dans les 2 jours avant une course. Renfo Récup léger possible en reprise (sans gainage latéral).
 
 ## Organisation
-- Depuis le 30/12/2026 : **plus de CAB le mercredi**. Mardi soir footing GUMP facile. **Jeudi GUMP : facile aussi** (choix de Tom : le groupe n'est pas tourné performance et personne ne le challenge, il accompagne les moins rapides), sauté si les jambes sont lourdes. **La vraie séance se fait en solo, le mercredi** (jour proposé par Claude, à confirmer par Tom) : côtes ou fractionné, cadrée et progressive, **la seule séance dure de la semaine**.
-- Progression solo en côte (plan.js, 4e valeur de `sem`) : 6 × 2 min le 13/01, 5-6 × 3 min mi-février, 4 × 5 min début mars, 4 × 8 min à 160-165 le 24/03, entretien en mai, dernière grosse le 16/06. Rien la semaine d'une course ni celle d'après. Un signal pour réduire : on refait la même séance au lieu de monter.
+- Depuis le 30/12/2026 : **plus de CAB le mercredi**. Mardi soir footing GUMP facile. **Jeudi GUMP : facile aussi** (choix de Tom : le groupe n'est pas tourné performance et personne ne le challenge, il accompagne les moins rapides), sauté si les jambes sont lourdes. **La vraie séance se fait en solo, le vendredi** (jour choisi par Tom) : côtes ou fractionné, cadrée et progressive, **la seule séance dure de la semaine**. Si le jeudi a été appuyé, le vendredi devient un footing facile.
+- **Semaine type** (à partir du 11/01) : lundi renfo P1 (léger si montagne la veille) · mardi GUMP facile · mercredi renfo P3 léger, pas de course · jeudi GUMP facile · vendredi séance solo · samedi ou dimanche montagne douce selon la météo, dimanche de préférence, l'autre jour repos.
+- Montagne longue (à partir de ~3h30) : le dimanche. Si la météo impose le samedi, ou si le week-end est doublé, le vendredi devient facile et la séance dure passe au jeudi ou saute.
+- Progression solo en côte (plan.js, 4e valeur de `sem`) : 6 × 2 min le 15/01, 5-6 × 3 min mi-février, 4 × 5 min début mars, 4 × 8 min à 160-165 le 26/03, entretien en mai, dernière grosse le jeudi 17/06. Rien la semaine d'une course ni celle d'après. Un signal pour réduire : on refait la même séance au lieu de monter.
 - Le volume en plus = de la montagne douce le week-end. Sort souvent avec son père, Ariane et Gabriel.
 - **Pas d'empilement de charges** : pas de grosse soirée + grosse sortie + course dans la même semaine. **Ne pas courir malade.** Des courbatures dans des muscles qui n'ont pas travaillé = signal d'arrêt.
 - Pas de soirée dans les 3 jours avant une course.
