@@ -34,7 +34,7 @@
 - Le cœur n'est pas le facteur limitant, ce sont les muscles. Très fort en descente technique. Plus fort sur raide et technique que sur roulant rapide.
 - Course : tendance à se crisper quand ça va vite (trapèzes, bras écartés, « comme un bout de bois ») → consignes de relâchement et gammes de bras.
 - Mobilité (30/12, mesure et ressenti de Tom) : **chevilles, point fort** (genou au mur à 17 cm, talon au sol, pareil des deux côtés), pas besoin de les travailler. **Raide des hanches** (90/90 : obligé de se pencher en arrière) **et du haut du dos** : c'est la priorité de la séance Mobilité.
-- Étirement du fessier : allongé, en « 4 » ou genou tiré vers l'épaule opposée, ça pince dans le pli de l'aine des deux côtés, sans tirer la fesse (30/12) ; **sur chaise, ça passe**. Ne pas proposer les versions allongées. À surveiller seulement si ça apparaît en marchant, en courant ou au repos.
+- Étirement du fessier : allongé, en « 4 » ou genou tiré vers l'épaule opposée, ça pince dans le pli de l'aine des deux côtés, sans tirer la fesse (30/12) ; **sur chaise, ça passe**. Ne pas proposer les versions allongées. Rien en courant, et serrage des genoux sans douleur sauf à fond (30/12 ; c'était 3-4/10 le 27/10). À surveiller seulement si ça apparaît en marchant, en courant ou au repos.
 
 ## Sommeil
 - Repères : VFC 80-90 ms, FC min 47-51. VFC sous 70 = journée facile. Regarder la tendance, pas une nuit seule.
