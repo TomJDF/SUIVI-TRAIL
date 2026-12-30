@@ -631,38 +631,37 @@ const SESSIONS = {
   },
 
   mobilite: {
-    name: 'Mobilité', day: 'En plus · avant footing', mins: '10 min', fixed: true, rounds: 1,
-    meta: 'Bassin, hanche droite, aine : on prépare sans rien forcer',
+    name: 'Mobilité', day: 'En plus · quand tu veux', mins: '10 min', fixed: true, rounds: 1,
+    meta: 'Colonne, hanches, chevilles : on bouge sans rien forcer',
     blocks: [
-      { label: 'Relâcher', when: 'start', items: [
-        { name: 'Psoas au repos', time: 60, cues: [
-          'Allongé sur le dos, mollets posés sur une chaise ou le canapé, hanches et genoux à 90°.',
-          'Respire lentement par le ventre : 4 s à l\'inspiration, 6 s à l\'expiration.' ] },
+      { label: 'Au sol', when: 'start', items: [
         { name: 'Bascules de bassin allongé', reps: 10, cues: [
           'Pieds au sol. Expire et colle doucement le bas du dos au sol, puis relâche.',
-          'Petite amplitude autour du neutre. Si ça pince, réduis encore.' ] }
-      ]},
-      { label: 'Activer', when: 'round', items: [
+          'Petite amplitude autour du neutre. Si ça pince, réduis encore.' ] },
         { name: 'Dead bug', sides: true, reps: 5, cues: [
           'Hanches et genoux à 90°, bras vers le plafond.',
-          'Bas du dos collé au sol, tends lentement une jambe et le bras opposé, reviens, change.' ] },
-        { name: 'Planche latérale + jambe (genou)', sides: true, reps: 6, unit: 'montées de jambe',
-          warn: 'Même exercice que dans le Programme 1. Si le bas du dos lance, tu t\'arrêtes pour ce côté.',
-          cues: [
-            'Sur l\'avant-bras, appui sur le genou du dessous, jambe du dessus tendue.',
-            'Monte la jambe doucement à hauteur de hanche, talon en premier, redescends sans poser.',
-            'Le bassin ne bouge pas, il ne recule pas et ne roule pas vers l\'avant.' ] },
-        { name: 'Serrage adducteurs', time: 20, sets: 2, rest: 15, cues: [
-          'Coussin ou poings entre les genoux, à 50 % de ta force. 2-3/10 maximum.' ] },
+          'Bas du dos collé au sol, tends lentement une jambe et le bras opposé, puis reviens.' ] },
         { name: 'Chat-vache', reps: 8, cues: [
-          'À quatre pattes, lent, amplitude moyenne.' ] }
+          'À quatre pattes, lent, amplitude moyenne.' ] },
+        { name: 'Rotation du haut du dos', sides: true, reps: 6, cues: [
+          'À quatre pattes, une main derrière la tête. Passe le coude sous le buste, puis ouvre vers le plafond en le suivant du regard.',
+          'Le bassin ne bouge pas : ça tourne entre les omoplates, pas dans les lombaires.' ] },
+        { name: 'Rotation de hanches 90/90', sides: true, reps: 6, cues: [
+          'Assis, mains au sol derrière toi, pieds écartés, genoux pliés. Laisse tomber les deux genoux du même côté, puis reviens.',
+          'Lent, amplitude confortable. Si l\'aine ou le dos tire, va moins loin.' ] }
       ]},
       { label: 'Debout', when: 'end', items: [
+        { name: 'Enroulé de colonne, à vide', reps: 5,
+          warn: 'Sans charge. Si ça pince en te redressant, tu le sautes aujourd\'hui.',
+          cues: [
+            'Comme le Jefferson curl chez la kiné : menton vers la poitrine, puis descends vertèbre par vertèbre, bras relâchés, jambes presque tendues.',
+            'Remonte aussi lentement, en partant du bassin, la tête en dernier.' ] },
+        { name: 'Cheville, genou au mur', sides: true, reps: 8, cues: [
+          'Pied à quelques centimètres du mur : avance le genou pour toucher le mur, talon collé au sol.',
+          'Si c\'est facile, recule un peu le pied.' ] },
         { name: 'Extension de hanche debout', sides: true, reps: 8, cues: [
           'Face au mur, mains posées. Bassin verrouillé, fesse serrée, talon vers l\'arrière sur 10-15 cm.',
-          'Tiens 3 s, reviens lentement. Le dos ne se creuse pas.' ] },
-        { name: 'Marche', time: 120, cues: [
-          'Marche active, puis tu pars en footing, très tranquille les 10 premières minutes.' ] }
+          'Tiens 3 s, reviens lentement. Le dos ne se creuse pas.' ] }
       ]}
     ]
   },
