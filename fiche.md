@@ -60,7 +60,7 @@
 ## Courses
 - Résultats 2026 : Pietralba (07/06) 44 km / 2 979 m D+ en 8h01 · Festa di u Sport 7 km 44e/296 · 5 km Portivechju 20'11 · U Periplu 16e/114 · Trail in Calvi 11 km : 1h01, 29e/323 · **San Parteu (29/11) : Betrail 55,51, record** · Téléthon Corte (09/12) couru malade, explosé après le 1er tour.
 - 2027, inscrit : **Trail Blanc (31/01) · Gravona (25/04) · Pietralba (05/06) · Restonica 69 (10/07)**. En option, pas inscrit : cross de Corte (24/01, plutôt non : 7 jours avant le Trail Blanc), Mandrialinca (février), Figatellu (mars), Trail di Monte (fin mars), Venaco (02/05, plutôt non : 7 jours après la Gravona).
-- **Volume prévu** (semaine par semaine dans plan.js, `sem`) : 23 km la semaine du 04/01, 35 mi-février, 54 fin mars, pic à 60 km / 2 800 m D+ la semaine du 17/05, dernier week-end long les 19-20/06. Une semaine allégée après chaque bloc et après chaque course.
+- **Volume prévu** (semaine par semaine dans plan.js, `sem`) : 23 km la semaine du 04/01, 35 mi-février, 54 fin mars, pic à 60 km / 3 300-3 500 m D+ la semaine du 17/05 (validé par Tom le 30/12, à confirmer après la Gravona si dos calme, poids stable ou en hausse et renfos faits ; sinon ≈ 2 800 m), dernier week-end long les 19-20/06. Une semaine allégée après chaque bloc et après chaque course.
 
 ## Fonctionnement
 - Web app : https://tomjdf.github.io/SUIVI-TRAIL/ (dépôt TomJDF/SUIVI-TRAIL), utilisée uniquement sur iPhone. Onglets Semaine, Forme (dont Bilans sanguins), Saison, Renfo. Widget iPhone « Suivi Trail » (aux couleurs du logo) qui lit data.json.
