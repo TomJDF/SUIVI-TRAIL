@@ -1263,7 +1263,7 @@
   },
   "2026-12-30": {
    "etat": "gene",
-   "note": "se fait sentir un peu après trail, rando et jardinage, rien d'alarmant ; plus de renfo depuis début décembre (note sur 10 non donnée)"
+   "note": "senti le matin en portant des seaux lourds au jardin, après deux jours de trail et de rando ; rien pendant la mobilité de l'après-midi (note sur 10 à venir)"
   }
  },
  "seances": {
@@ -1688,6 +1688,13 @@
     "duree": "2h50",
     "fc": 125,
     "note": "5h58 dehors avec les pauses"
+   }
+  ],
+  "2026-12-30": [
+   {
+    "nom": "Mobilité",
+    "type": "Renfo",
+    "note": "séance refaite, rien au dos pendant"
    }
   ]
  },
