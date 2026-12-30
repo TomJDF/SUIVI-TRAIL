@@ -515,7 +515,7 @@
      "jour": "Mar",
      "titre": "Footing GUMP facile",
      "seance": "Sous 141, même si le groupe accélère.",
-     "km": 7,
+     "km": 10,
      "fc_max": 141
     },
     {
@@ -527,7 +527,7 @@
      "jour": "Jeu",
      "titre": "GUMP côtes ou frac, à moitié",
      "seance": "Avant de partir, serre les genoux contre tes poings 5 s : si l'aine tire, prends les côtes tranquilles, pas de sprint. Environ la moitié des répétitions, sans finir à fond : c'est la semaine de reprise.",
-     "km": 7
+     "km": 6
     },
     {
      "jour": "Ven",
@@ -536,9 +536,9 @@
     },
     {
      "jour": "Sam",
-     "titre": "Montagne douce 1h30",
+     "titre": "Montagne douce 1h20",
      "seance": "En aisance, marche dans le raide. À faire dimanche si la météo est meilleure.",
-     "km": 9,
+     "km": 7,
      "fc_max": 141
     },
     {
@@ -560,7 +560,7 @@
      "jour": "Mar",
      "titre": "Footing GUMP facile",
      "seance": "Sous 141, même si le groupe accélère.",
-     "km": 8,
+     "km": 10,
      "fc_max": 141
     },
     {
@@ -572,7 +572,7 @@
      "jour": "Jeu",
      "titre": "GUMP côtes ou fractionné",
      "seance": "La séance dure de la semaine, avec le groupe. Efforts réguliers, sans finir à fond. Si l'aine tire au serrage des genoux, pas de sprint.",
-     "km": 8
+     "km": 7
     },
     {
      "jour": "Ven",
@@ -583,7 +583,7 @@
      "jour": "Sam",
      "titre": "Montagne douce 2h",
      "seance": "En aisance, marche dans le raide. À faire dimanche si la météo est meilleure.",
-     "km": 12,
+     "km": 11,
      "fc_max": 141
     },
     {

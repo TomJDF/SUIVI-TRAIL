@@ -403,7 +403,7 @@ const weekNo = d => Math.max(1, Math.min(37, Math.floor((mondayOf(d) - S0) / (7*
 function weeksOf(p){
   const out = []; for (let w = D(p.start); w <= D(p.end); w = add(w, 7)) out.push(w);
   return out.map((w,i,a) => { const x = p.sem && p.sem[i], r = a.length > 1 ? i/(a.length-1) : 0;
-    if (x) return { start:w, key:iso(w), tKm:x[0], tDp:x[1], obj:[x[2], x[3] ? (/^Jeudi/.test(x[3]) ? x[3].replace(' :', ' solo :') : 'Vendredi solo : ' + x[3]) : ''].filter(Boolean).join(' · ') };
+    if (x) return { start:w, key:iso(w), tKm:x[0], tDp:x[1], obj:x[2] };
     return { start:w, key:iso(w), tKm:p.km[0]+(p.km[1]-p.km[0])*r, tDp:p.dp[0]+(p.dp[1]-p.dp[0])*r }; });
 }
 const targetOf = mon => { for (const p of PHASES){ if (p.pre) continue; const w = weeksOf(p).find(x => x.key === iso(mon)); if (w) return w; } return null; };
