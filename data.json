@@ -525,9 +525,10 @@
     },
     {
      "jour": "Jeu",
-     "titre": "GUMP côtes ou frac, léger",
-     "seance": "Environ la moitié des répétitions, sans finir à fond : c'est la semaine de reprise. Avant d'y aller, serre les genoux contre tes poings 5 s : si l'aine tire, prends les côtes plutôt que les sprints.",
-     "km": 7
+     "titre": "GUMP facile avec le groupe",
+     "seance": "Tranquille avec les moins rapides, sous 141. Pas de fractionné cette semaine. À sauter si les jambes sont lourdes.",
+     "km": 7,
+     "fc_max": 141
     },
     {
      "jour": "Ven",
@@ -545,6 +546,53 @@
      "jour": "Dim",
      "titre": "Repos",
      "seance": "Point sur la semaine avant de remonter le volume."
+    }
+   ]
+  },
+  "2027-01-11": {
+   "prevu": "max 28 km",
+   "jours": [
+    {
+     "jour": "Lun",
+     "titre": "Renfo P1 hanches, 2 tours",
+     "seance": "Programme 1. Charges un peu plus lourdes seulement si la semaine d'avant est bien passée."
+    },
+    {
+     "jour": "Mar",
+     "titre": "Footing GUMP facile",
+     "seance": "Sous 141, même si le groupe accélère.",
+     "km": 7,
+     "fc_max": 141
+    },
+    {
+     "jour": "Mer",
+     "titre": "Solo : 6 × 2 min en côte",
+     "seance": "Avant de partir, serre les genoux contre tes poings 5 s : si l'aine tire, fais un footing facile à la place. 20 min d'échauffement, puis 6 × 2 min en côte régulière, effort soutenu mais pas à fond, récup en trottinant dans la descente, 10 min de retour au calme. La sixième au même rythme que la première.",
+     "km": 7
+    },
+    {
+     "jour": "Jeu",
+     "titre": "GUMP facile, court",
+     "seance": "4 km avec les moins rapides, sous 141. À sauter si les jambes sont lourdes.",
+     "km": 4,
+     "fc_max": 141
+    },
+    {
+     "jour": "Ven",
+     "titre": "Renfo P3 mollets léger",
+     "seance": "2 tours, peu de descentes de talon lentes : montagne demain."
+    },
+    {
+     "jour": "Sam",
+     "titre": "Montagne douce 2h",
+     "seance": "En aisance, marche dans le raide.",
+     "km": 10,
+     "fc_max": 141
+    },
+    {
+     "jour": "Dim",
+     "titre": "Repos",
+     "seance": "Point sur la semaine : dos, poids, renfos, sommeil."
     }
    ]
   }

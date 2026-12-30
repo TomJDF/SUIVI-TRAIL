@@ -1,4 +1,5 @@
 /* Le plan de saison (fixe). Les données réalisées sont dans data.json. */
+/* sem : [km max, D+ max, repère de la semaine, séance solo du mercredi en côte] */
 const PHASES = [
   { id:'pre', name:'Avant le plan', c:'--pr', start:'2026-09-28', end:'2026-10-25', km:[0,0], dp:[0,0], pre:true,
     sub:'Les 4 semaines qui ont lancé la saison',
@@ -17,27 +18,27 @@ const PHASES = [
     races:['borgo'] },
   { id:'base', name:'Base hiver', c:'--p1', start:'2026-12-14', end:'2027-02-14', km:[23,38], dp:[650,1300],
     sub:'23 → 38 km/sem max à partir du 4/01 · le renfo revient',
-    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou fractionné, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 1h30 → 2h45'],['Dim','Repos ou marche']],
-    focus:['Priorité : deux renfos par semaine, c\'est ce qui tient le dos','Les semaines du 4 et du 11/01 restent douces : décembre a été presque vide. La vraie montée commence le 18/01','Trail Blanc du 31/01 en séance de qualité : pas d\'objectif de chrono','Repère Corte : sub 13h ≈ 57,6 sur Betrail (Restonica 2026). Toi : 55,5 à San Parteu → il faut +2 points d\'ici juillet','Chantiers de San Parteu : mollets et force en montée, relancer en courant après une montée raide'],
-    sem:[[10,450,'Fin de maladie'],[7,0,'Noël'],[26,1500,'Vacances : trail et rando'],[23,650,'Reprise : jeudi à moitié, samedi 1h30'],[28,850,'Samedi 2h de montagne douce'],[34,1200,'Samedi 2h30'],[30,750,'Trail Blanc dimanche : jeudi très léger'],[28,800,'Semaine allégée après la course'],[38,1300,'Samedi 2h45']],
+    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Séance solo en côte, la séance dure (à partir du 13/01)'],['Jeu','GUMP facile avec le groupe, sous 141 ; court, ou sauté si jambes lourdes'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 1h30 → 2h45'],['Dim','Repos ou marche']],
+    focus:['Séance solo : 20 min d\'échauffement, côte régulière, récup en trottinant dans la descente, 10 min de retour au calme. Efforts réguliers, jamais à fond ; la dernière au même rythme que la première','Priorité : deux renfos par semaine, c\'est ce qui tient le dos','Les semaines du 4 et du 11/01 restent douces : décembre a été presque vide. La vraie montée commence le 18/01','Trail Blanc du 31/01 en séance de qualité : pas d\'objectif de chrono','Repère Corte : sub 13h ≈ 57,6 sur Betrail (Restonica 2026). Toi : 55,5 à San Parteu → il faut +2 points d\'ici juillet','Chantiers de San Parteu : mollets et force en montée, relancer en courant après une montée raide'],
+    sem:[[10,450,'Fin de maladie'],[7,0,'Noël'],[26,1500,'Vacances : trail et rando'],[23,650,'Reprise tout en facile, samedi 1h30'],[28,850,'Samedi 2h de montagne douce','6 × 2 min'],[34,1200,'Samedi 2h30','8 × 2 min'],[30,750,'Trail Blanc dimanche'],[28,800,'Semaine allégée après la course'],[38,1300,'Samedi 2h45','5 × 3 min']],
     races:['cross','blanc','mandria'] },
   { id:'constr', name:'Construction', c:'--p2', start:'2027-02-15', end:'2027-04-11', km:[42,60], dp:[1600,2800],
-    sub:'42 → 60 km/sem max · côtes le jeudi · sorties longues jusqu\'à 5h30',
-    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes, la séance dure : montées au seuil, 160-165'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 3h → 5h30'],['Dim','Repos, ou 1h facile les semaines à 55-60 km']],
-    focus:['Nutrition 60-70 g/h sur chaque sortie de plus de 2h30','La plus longue sortie (5h30) tombe trois semaines avant la Gravona','Renfo plus lourd : descente de box et SLRDL lestés, fente bulgare','Une course courte remplace la séance dure du jeudi, elle ne s\'ajoute pas'],
-    sem:[[42,1600,'Samedi 3h'],[46,1800,'Samedi 3h30'],[50,2100,'Samedi 4h'],[34,1100,'Semaine allégée'],[50,2100,'Samedi 4h'],[55,2500,'Samedi 4h30, dimanche 1h facile'],[60,2800,'Samedi 5h30, dimanche 1h facile : le pic avant la Gravona'],[40,1300,'Semaine allégée']],
+    sub:'42 → 60 km/sem max · côtes en solo le mercredi · sorties longues jusqu\'à 5h30',
+    week:[['Lun','Renfo kiné (programme du cycle)'],['Mar','GUMP, footing sous 141'],['Mer','Séance solo en côte, la séance dure : 160-165 sur les blocs longs'],['Jeu','GUMP facile avec le groupe, sous 141 ; sauté si jambes lourdes'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne douce 3h → 5h30'],['Dim','Repos, ou 1h facile les semaines à 55-60 km']],
+    focus:['Nutrition 60-70 g/h sur chaque sortie de plus de 2h30','La plus longue sortie (5h30) tombe trois semaines avant la Gravona','Renfo plus lourd : descente de box et SLRDL lestés, fente bulgare','Une course courte remplace la séance solo du mercredi, elle ne s\'ajoute pas'],
+    sem:[[42,1600,'Samedi 3h','6 × 3 min'],[46,1800,'Samedi 3h30','5 × 4 min'],[50,2100,'Samedi 4h','4 × 5 min'],[34,1100,'Semaine allégée','5 × 1 min, simple rappel'],[50,2100,'Samedi 4h','4 × 6 min'],[55,2500,'Samedi 4h30, dimanche 1h facile','4 × 8 min'],[60,2800,'Samedi 5h30, dimanche 1h facile : le pic avant la Gravona','3 × 8 min, la longue de samedi passe avant'],[40,1300,'Semaine allégée','5 × 1 min, simple rappel']],
     races:['figatellu','monte'] },
   { id:'spe', name:'Spécifique', c:'--p3', start:'2027-04-12', end:'2027-06-13', km:[42,70], dp:[1500,3800],
     sub:'Gravona, deux grosses semaines en mai (70 km max), Pietralba',
-    week:[['Lun','Renfo kiné, 2 tours'],['Mar','GUMP, footing sous 141'],['Mer','Libre : repos, mobilité ou footing 45 min sous 141'],['Jeu','GUMP côtes ou descente rapide, la séance dure'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne longue 3h → 6h30'],['Dim','2h à 3h30 douces les deux grosses semaines, sinon repos']],
-    focus:['Gravona en gérant : répétition de la nutrition et du matériel','Pic du 17 au 23/05 : 70 km et 3 800 m de D+. Samedi 6h30 (~2 300 m) et dimanche 3h30 en rando-course (~1 000 m) autour de Corte, côtes le jeudi, footings en plus','Feu vert du pic après la semaine du 10/05 : aucun signal rouge. Sinon 58 km et 2 700 m, pas plus','Une sortie qui part vers 2h-3h du matin, à la frontale','Pietralba en contrôle, à 145-150 de FC','Pas de séance dure la semaine d\'une course ni celle d\'après'],
-    sem:[[42,1500,'On baisse avant la Gravona, samedi 2h'],[52,2700,'Gravona dimanche : 41 km'],[15,300,'Récupération'],[38,1400,'Reprise, samedi 3h, pas de séance dure'],[58,2700,'Grosse semaine 1 : samedi 5h, dimanche 2h'],[70,3800,'Grosse semaine 2, à Corte : samedi 6h30, dimanche 3h30'],[32,1000,'On baisse avant Pietralba'],[55,3200,'Pietralba samedi : 45 km en contrôle'],[25,600,'Récupération']],
+    week:[['Lun','Renfo kiné, 2 tours'],['Mar','GUMP, footing sous 141'],['Mer','Séance solo en côte, la séance dure'],['Jeu','GUMP facile avec le groupe, sous 141 ; sauté si jambes lourdes'],['Ven','Renfo kiné (programme suivant) ou repos'],['Sam','Montagne longue 3h → 6h30'],['Dim','2h à 3h30 douces les deux grosses semaines, sinon repos']],
+    focus:['Gravona en gérant : répétition de la nutrition et du matériel','Pic du 17 au 23/05 : 70 km et 3 800 m de D+. Samedi 6h30 (~2 300 m) et dimanche 3h30 en rando-course (~1 000 m) autour de Corte, côtes le mercredi, footings en plus','Feu vert du pic après la semaine du 10/05 : aucun signal rouge. Sinon 58 km et 2 700 m, pas plus','Une sortie qui part vers 2h-3h du matin, à la frontale','Pietralba en contrôle, à 145-150 de FC','Pas de séance dure la semaine d\'une course ni celle d\'après'],
+    sem:[[42,1500,'On baisse avant la Gravona, samedi 2h','3 × 6 min, la dernière avant la Gravona'],[52,2700,'Gravona dimanche : 41 km'],[15,300,'Récupération'],[38,1400,'Reprise, samedi 3h, pas de séance dure'],[58,2700,'Grosse semaine 1 : samedi 5h, dimanche 2h','4 × 6 min'],[70,3800,'Grosse semaine 2, à Corte : samedi 6h30, dimanche 3h30','3 × 6 min, pas plus'],[32,1000,'On baisse avant Pietralba','5 × 2 min'],[55,3200,'Pietralba samedi : 45 km en contrôle'],[25,600,'Récupération']],
     races:['gravona','venaco','pietralba'] },
   { id:'aff', name:'Affûtage', c:'--p4', start:'2027-06-14', end:'2027-07-10', km:[50,25], dp:[2400,800],
     sub:'Un dernier week-end long, puis on baisse',
-    week:[['Lun','Renfo mobilité et activation'],['Mar','Footing court'],['Mer','Repos'],['Jeu','Rappel d\'intensité court'],['Ven','Repos'],['Sam','Sortie de plus en plus courte'],['Dim','Repos']],
-    focus:['19-20/06 : dernier week-end long, départ de nuit le samedi','Pause GUMP ensuite : coucher tôt, zéro alcool, footings seul','Matériel et nutrition figés','Dernière semaine : grosses nuits du lundi au jeudi','Sieste le vendredi après-midi avant le départ de 2h'],
-    sem:[[50,2400,'Dernier week-end long : 4h de nuit + 3h'],[38,1400,'On baisse, samedi 3h'],[25,800,'Samedi 1h30'],[77,4100,'Restonica samedi : 69 km']],
+    week:[['Lun','Renfo mobilité et activation'],['Mar','Footing court'],['Mer','Séance solo de plus en plus courte'],['Jeu','Repos ou footing court'],['Ven','Repos'],['Sam','Sortie de plus en plus courte'],['Dim','Repos']],
+    focus:['19-20/06 : dernier week-end long, départ de nuit le samedi','Pause GUMP ensuite : coucher tôt, zéro alcool, footings seul','Matériel et nutrition figés','Dernière semaine : 4 × 30 s vives le mardi, puis repos, et grosses nuits du lundi au jeudi','Sieste le vendredi après-midi avant le départ de 2h'],
+    sem:[[50,2400,'Dernier week-end long : 4h de nuit + 3h','3 × 8 min, la dernière grosse'],[38,1400,'On baisse, samedi 3h','4 × 4 min'],[25,800,'Samedi 1h30','5 × 1 min, simple rappel'],[77,4100,'Restonica samedi : 69 km']],
     races:[] }
 ];
 
@@ -50,7 +51,7 @@ const LIMITES = {
     ['Fatigue','VFC sous 70 trois nuits de suite, FC min au-dessus de 55, ou jambes lourdes plus de 3 jours'],
     ['Renfos','moins de deux dans la semaine (hors semaine de course)']
   ],
-  un:'Un signal : la semaine suivante ne monte pas.',
+  un:'Un signal : la semaine suivante ne monte pas, et on refait la même séance solo.',
   deux:'Deux signaux : 30 % de moins et pas de séance dure.',
   malade:'Malade : zéro course, et on reprend à la moitié.'
 };
