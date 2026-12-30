@@ -316,6 +316,7 @@ button.race{width:100%;text-align:left;font:inherit;color:inherit;background:non
 .race.final{background:linear-gradient(135deg,color-mix(in srgb,var(--title) 24%,transparent),transparent 75%)}
 .race.final .rn{font-family:var(--display);font-weight:800;font-stretch:112%;text-transform:uppercase;color:var(--title);font-size:14px;letter-spacing:.02em}
 .ok-tag{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--on-accent);background:var(--p2);border-radius:10px;padding:3px 9px}
+.ok-tag.prv{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px currentColor;opacity:.75}
 .focus{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px}
 .focus li{position:relative;padding-left:16px}
 .focus li::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;border-radius:50%;background:var(--c,var(--p2))}
@@ -733,14 +734,14 @@ function vSaison(){
   const colorOf = k => { const p = PHASES.find(x => x.races.includes(k)); return p ? p.c : '--title'; };
   const row = ([k,r], i, past) => {
     const res = RESULTS[k], days = Math.ceil((D(r.d) - today) / DAY), isNext = !past && i === 0;
-    const right = past ? (res ? '<b>' + esc(res.temps || '') + '</b>' + esc(res.place || '') : '') : isNext ? '<b>J-' + days + '</b>' : (r.final || r.ins) ? '<span class="ok-tag">Inscrit</span>' : '';
+    const right = past ? (res ? '<b>' + esc(res.temps || '') + '</b>' + esc(res.place || '') : '') : isNext ? '<b>J-' + days + '</b>' : (r.final || r.ins) ? '<span class="ok-tag">Inscrit</span>' : r.prevu ? '<span class="ok-tag prv">Prévu</span>' : '';
     const link = (typeof RACEPLAN !== 'undefined' && RACEPLAN[k]) ? '#saison/course/' + k : (!past && r.final ? '#saison/restonica' : '');
     const tag = link ? 'button' : 'div';
     return '<' + tag + ' class="race' + (r.key ? ' key' : '') + (past ? ' past' : '') + (isNext && !r.final ? ' next' : '') + (r.final ? ' final' : '') + (link ? ' lk' : '') + '"' + (link ? ' data-go="' + link + '"' : '') + ' style="--c:var(' + colorOf(k) + ')"><span class="d">' + esc(r.label) + '</span>' +
       '<span class="rn">' + esc(r.name) + '</span><span class="r">' + right + '</span><span class="f">' + esc(r.f) + (r.note && !past ? ' · ' + esc(r.note) : '') + (link ? '<em class="plk">' + (RACEPLAN && RACEPLAN[k] ? (past ? 'Bilan et profil' : 'Profil et plan nutri') : 'Plan de course') + ' ›</em>' : '') + '</span></' + tag + '>';
   };
   const sure = todo.filter(([k,r]) => !r.opt), opt = todo.filter(([k,r]) => r.opt);
-  h += '<div class="sec"><div class="sec-h"><h2>Tes courses</h2><span>inscrit · le point = course clé</span></div><div class="card races">' + sure.map((x,i) => row(x, i, false)).join('') + '</div></div>';
+  h += '<div class="sec"><div class="sec-h"><h2>Tes courses</h2><span>le point = course clé</span></div><div class="card races">' + sure.map((x,i) => row(x, i, false)).join('') + '</div></div>';
   if (opt.length) h += '<div class="sec"><div class="sec-h"><h2>En option</h2><span>pas inscrit</span></div><div class="card races">' + opt.map(x => row(x, -1, false)).join('') + '</div></div>';
   if (done.length) h += '<div class="sec"><div class="sec-h"><h2>Résultats</h2></div><div class="card races">' + done.map((x,i) => row(x, i, true)).join('') + '</div></div>';
   $('view').innerHTML = h;
@@ -750,7 +751,7 @@ function vSaison(){
 function volume(box){
   const ws = PHASES.filter(p => !p.pre).flatMap(p => weeksOf(p).map(w => Object.assign(w, { p }))).filter(w => w.start >= D('2026-12-28'));
   const W = 320, H1 = 104, T = 20, H = T + H1 + 16, G = 18, step = (W - G) / ws.length, y = v => T + H1 - v / 80 * H1, cur = iso(mondayOf(today));
-  const race = w => Object.values(ALL_RACES()).find(r => (r.ins || r.final) && D(r.d) >= w.start && D(r.d) <= add(w.start, 6));
+  const race = w => Object.values(ALL_RACES()).find(r => (r.ins || r.prevu || r.final) && D(r.d) >= w.start && D(r.d) <= add(w.start, 6));
   let s = [25, 50, 75].map(v => '<line x1="' + G + '" x2="' + W + '" y1="' + y(v) + '" y2="' + y(v) + '" stroke="var(--line)"/><text x="0" y="' + (y(v) + 3) + '">' + v + '</text>').join('');
   s += ws.map((w,i) => { const x = G + i * step + 1, bw = step - 2, a = +(WEEKS[w.key] || {}).km || 0, past = w.key < cur, h = past ? a : w.tKm, r = race(w);
     const bar = (v, o) => v > 0 ? '<path d="M' + x.toFixed(1) + ' ' + (T + H1) + 'V' + (y(v) + 2).toFixed(1) + 'q0 -2 2 -2h' + (bw - 4).toFixed(1) + 'q2 0 2 2V' + (T + H1) + 'Z" fill="var(' + w.p.c + ')" opacity="' + o + '"/>' : '';
