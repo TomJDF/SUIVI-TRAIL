@@ -592,13 +592,10 @@ const SESSIONS = {
   },
 
   recup: {
-    name: 'Récup', day: 'Lendemain de course ou de grosse sortie', mins: '15 min', fixed: true, rounds: 2,
+    name: 'Récup', day: 'Lendemain de course ou de grosse sortie', mins: '13 min', fixed: true, rounds: 2,
     meta: 'Gainage, bassin, fessiers : on bouge sans charger les jambes',
     blocks: [
       { label: 'Relâcher', when: 'start', items: [
-        { name: 'Psoas au repos', time: 60, cues: [
-          'Allongé sur le dos, mollets posés sur une chaise ou le canapé, hanches et genoux à 90°.',
-          'Respire lentement par le ventre : 4 s à l\'inspiration, 6 s à l\'expiration.' ] },
         { name: 'Chat-vache', reps: 8, cues: [
           'À quatre pattes, lent, amplitude moyenne. Ça dérouille toute la colonne.' ] }
       ]},
@@ -622,8 +619,6 @@ const SESSIONS = {
           'Debout, mains sur les hanches. Le bassin reste horizontal : la hanche de la jambe en l\'air ne tombe pas.' ] }
       ]},
       { label: 'Étirer', when: 'end', items: [
-        { name: 'Fléchisseurs de hanche', sides: true, time: 30, cues: [
-          'En fente basse, genou arrière au sol. Fesse serrée, bassin poussé vers l\'avant, sans cambrer.' ] },
         { name: 'Posture de l\'enfant', time: 45, cues: [
           'Fesses vers les talons, bras devant, front au sol. Respire dans le dos.' ] }
       ]}
