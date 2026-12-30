@@ -12,7 +12,7 @@
 - Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h18 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
 - 23/12 : aucune douleur, ni au dos ni ailleurs.
 - 28-29/12 : reprise avec un trail (10,4 km / 512 m D+) et une rando (10 km / 953 m D+). Le 30/12, le dos se fait sentir un peu, rien d'alarmant : pas de renfo depuis le 08/12. Montre non portée la nuit jusqu'en janvier.
-- **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~26 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 23 km la première semaine, tout en facile, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
+- **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~26 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 23 km la première semaine, avec un jeudi à moitié, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
 
 ## Objectifs
 - **Restonica Trail by UTMB** : 69 km, 3 950 m D+, samedi 10/07/2027, départ 2h (Corte). Inscrit. **Objectif SUB 13H.**
@@ -51,10 +51,11 @@
 - Pas de renfo dans les 2 jours avant une course. Renfo Récup léger possible en reprise (sans gainage latéral).
 
 ## Organisation
-- Depuis le 30/12/2026 : **plus de CAB le mercredi**. Mardi soir footing GUMP facile. **Jeudi GUMP : facile aussi** (choix de Tom : le groupe n'est pas tourné performance et personne ne le challenge, il accompagne les moins rapides), sauté si les jambes sont lourdes. **La vraie séance se fait en solo, le vendredi** (jour choisi par Tom) : côtes ou fractionné, cadrée et progressive, **la seule séance dure de la semaine**. Si le jeudi a été appuyé, le vendredi devient un footing facile.
-- **Semaine type** (à partir du 11/01) : lundi renfo P1 (léger si montagne la veille) · mardi GUMP facile · mercredi renfo P3 léger, pas de course · jeudi GUMP facile · vendredi séance solo · samedi ou dimanche montagne douce selon la météo, dimanche de préférence, l'autre jour repos.
+- Depuis le 30/12/2026 : **plus de CAB**. **Une seule séance dure par semaine.** Semaine type décidée par Tom, en deux étapes :
+  1. **Sous 40 km (janvier à mi-février)** : lundi renfo P1 · mardi GUMP facile · mercredi renfo P3 léger · jeudi GUMP fractionné ou côtes, la séance dure · vendredi repos ou mobilité · montagne samedi ou dimanche selon la météo. 15 à 20 km du lundi au jeudi, c'est la sortie du week-end qui fait monter le total. Semaine du Trail Blanc et celle d'après : jeudi facile.
+  2. **À partir de 40 km (semaine du 15/02)** : la séance solo du vendredi, cadrée et progressive, devient la séance dure (**première le 19/02**) et le jeudi repasse en facile avec les moins rapides (GUMP n'est pas tourné performance, personne ne challenge Tom). Si le jeudi a été appuyé, le vendredi devient un footing facile.
 - Montagne longue (à partir de ~3h30) : le dimanche. Si la météo impose le samedi, ou si le week-end est doublé, le vendredi devient facile et la séance dure passe au jeudi ou saute.
-- Progression solo en côte (plan.js, 4e valeur de `sem`) : 6 × 2 min le 15/01, 5-6 × 3 min mi-février, 4 × 5 min début mars, 4 × 8 min à 160-165 le 26/03, entretien en mai, dernière grosse le jeudi 17/06. Rien la semaine d'une course ni celle d'après. Un signal pour réduire : on refait la même séance au lieu de monter.
+- Progression solo en côte (plan.js, 4e valeur de `sem`) : 6 × 2 min le 19/02, 5 × 3 min, 5 × 4 min début mars, 4 × 6 min, 4 × 8 min à 160-165 le 26/03, entretien en mai, dernière grosse le jeudi 17/06. Rien la semaine d'une course ni celle d'après. Un signal pour réduire : on refait la même séance au lieu de monter.
 - Le volume en plus = de la montagne douce le week-end. Sort souvent avec son père, Ariane et Gabriel.
 - **Pas d'empilement de charges** : pas de grosse soirée + grosse sortie + course dans la même semaine. **Ne pas courir malade.** Des courbatures dans des muscles qui n'ont pas travaillé = signal d'arrêt.
 - Pas de soirée dans les 3 jours avant une course.

@@ -520,32 +520,31 @@
     },
     {
      "jour": "Mer",
+     "titre": "Renfo P3 mollets léger",
+     "seance": "2 tours légers, peu de descentes de talon lentes : séance demain. Pas de course."
+    },
+    {
+     "jour": "Jeu",
+     "titre": "GUMP côtes ou frac, à moitié",
+     "seance": "Avant de partir, serre les genoux contre tes poings 5 s : si l'aine tire, prends les côtes tranquilles, pas de sprint. Environ la moitié des répétitions, sans finir à fond : c'est la semaine de reprise.",
+     "km": 7
+    },
+    {
+     "jour": "Ven",
      "titre": "Repos ou mobilité",
      "seance": "Séance Mobilité, 10 min."
     },
     {
-     "jour": "Jeu",
-     "titre": "GUMP facile avec le groupe",
-     "seance": "Tranquille avec les moins rapides, sous 141. Pas de fractionné cette semaine. À sauter si les jambes sont lourdes.",
-     "km": 7,
-     "fc_max": 141
-    },
-    {
-     "jour": "Ven",
-     "titre": "Renfo P3 mollets léger",
-     "seance": "2 tours, peu de descentes de talon lentes : montagne demain."
-    },
-    {
      "jour": "Sam",
      "titre": "Montagne douce 1h30",
-     "seance": "En aisance, marche dans le raide.",
+     "seance": "En aisance, marche dans le raide. À faire dimanche si la météo est meilleure.",
      "km": 9,
      "fc_max": 141
     },
     {
      "jour": "Dim",
      "titre": "Repos",
-     "seance": "Point sur la semaine avant de remonter le volume."
+     "seance": "Repos, ou la montagne si elle n'a pas été faite samedi. Point sur la semaine avant de remonter le volume."
     }
    ]
   },
@@ -561,38 +560,36 @@
      "jour": "Mar",
      "titre": "Footing GUMP facile",
      "seance": "Sous 141, même si le groupe accélère.",
-     "km": 7,
+     "km": 8,
      "fc_max": 141
     },
     {
      "jour": "Mer",
      "titre": "Renfo P3 mollets léger",
-     "seance": "2 tours, peu de descentes de talon lentes : côtes vendredi. Pas de course."
+     "seance": "2 tours, peu de descentes de talon lentes : séance demain. Pas de course."
     },
     {
      "jour": "Jeu",
-     "titre": "GUMP facile, court",
-     "seance": "4 km avec les moins rapides, sous 141. Si tu fais la séance du groupe à fond, demain devient un footing facile.",
-     "km": 4,
-     "fc_max": 141
+     "titre": "GUMP côtes ou fractionné",
+     "seance": "La séance dure de la semaine, avec le groupe. Efforts réguliers, sans finir à fond. Si l'aine tire au serrage des genoux, pas de sprint.",
+     "km": 8
     },
     {
      "jour": "Ven",
-     "titre": "Solo : 6 × 2 min en côte",
-     "seance": "Avant de partir, serre les genoux contre tes poings 5 s : si l'aine tire, fais un footing facile à la place. 20 min d'échauffement, puis 6 × 2 min en côte régulière, effort soutenu mais pas à fond, récup en trottinant dans la descente, 10 min de retour au calme. La sixième au même rythme que la première.",
-     "km": 7
+     "titre": "Repos ou mobilité",
+     "seance": "Séance Mobilité, 10 min."
     },
     {
      "jour": "Sam",
-     "titre": "Repos",
-     "seance": "Repos, ou la montagne douce si la météo est meilleure aujourd'hui."
+     "titre": "Montagne douce 2h",
+     "seance": "En aisance, marche dans le raide. À faire dimanche si la météo est meilleure.",
+     "km": 12,
+     "fc_max": 141
     },
     {
      "jour": "Dim",
-     "titre": "Montagne douce 2h",
-     "seance": "En aisance, marche dans le raide. À faire samedi si la météo est meilleure. Point sur la semaine : dos, poids, renfos, sommeil.",
-     "km": 10,
-     "fc_max": 141
+     "titre": "Repos",
+     "seance": "Repos, ou la montagne si elle n'a pas été faite samedi. Point sur la semaine : dos, poids, renfos, sommeil."
     }
    ]
   }
