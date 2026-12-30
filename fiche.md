@@ -11,7 +11,7 @@
 - Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h32 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
 - 23/12 : aucune douleur, ni au dos ni ailleurs.
 - 28-29/12 : reprise avec un trail (10,4 km / 512 m D+) et une rando (10 km / 953 m D+). Le 30/12, le dos se fait sentir un peu, rien d'alarmant : pas de renfo depuis le 08/12. Montre non portée la nuit jusqu'en janvier.
-- **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~25 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 25-30 km la première semaine, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
+- **Fin d'année légère, choix de Tom** : 6,7 km la semaine de Noël, ~26 km prévus la semaine du 28/12 (vacances). **Vraie reprise lundi 04/01/2027**, vers 23 km la première semaine avec un jeudi allégé, pas directement à 35-50. Aucun renfo enregistré entre le 08/12 et le 30/12 : à relancer en premier.
 
 ## Objectifs
 - **Restonica Trail by UTMB** : 69 km, 3 950 m D+, samedi 10/07/2027, départ 2h (Corte). Inscrit. **Objectif SUB 13H.**
@@ -46,7 +46,7 @@
 - Pas de renfo dans les 2 jours avant une course. Renfo Récup léger possible en reprise (sans gainage latéral).
 
 ## Organisation
-- Mardi footing GUMP ; mercredi fractionné CAB ; jeudi GUMP. Un seul des deux (mercredi ou jeudi) est dur. Base hiver : CAB (VMA) dur, GUMP léger.
+- Depuis le 30/12/2026 : **plus de CAB le mercredi**. Mardi soir footing GUMP facile ; jeudi GUMP côtes ou fractionné, **la seule séance dure de la semaine** ; le reste est libre.
 - Le volume en plus = de la montagne douce le week-end. Sort souvent avec son père, Ariane et Gabriel.
 - **Pas d'empilement de charges** : pas de grosse soirée + grosse sortie + course dans la même semaine. **Ne pas courir malade.** Des courbatures dans des muscles qui n'ont pas travaillé = signal d'arrêt.
 - Pas de soirée dans les 3 jours avant une course.

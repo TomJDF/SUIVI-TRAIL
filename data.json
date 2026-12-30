@@ -458,7 +458,7 @@
    ]
   },
   "2026-12-28": {
-   "prevu": "vacances : ~25 km",
+   "prevu": "vacances : ~26 km",
    "jours": [
     {
      "jour": "Lun",
@@ -478,24 +478,69 @@
     {
      "jour": "Jeu",
      "titre": "Repos (réveillon)",
-     "seance": "Repos. Marche si envie."
+     "seance": "Repos."
     },
     {
      "jour": "Ven",
      "titre": "Renfo Récup 15 min",
-     "seance": "On relance le renfo en douceur, sans charge. Marche si envie."
+     "seance": "On relance le renfo en douceur, sans charge. À décaler au samedi si la soirée du 31 a été arrosée."
     },
     {
      "jour": "Sam",
-     "titre": "Footing facile 40 min",
-     "seance": "À plat ou vallonné, sous 141. Marche à la place si le dos se fait encore sentir : le D+ de la semaine est déjà fait.",
-     "km": 5.5,
+     "titre": "Repos ou mobilité",
+     "seance": "Pas de course : footing GUMP demain. Renfo Récup ici s'il n'a pas été fait vendredi."
+    },
+    {
+     "jour": "Dim",
+     "titre": "Footing GUMP 5-7 km",
+     "seance": "Très facile, sous 141. Le groupe fait 5 à 10 km : reste sur 5-7, la semaine compte déjà 20 km et 1 465 m D+.",
+     "km": 6,
+     "fc_max": 141
+    }
+   ]
+  },
+  "2027-01-04": {
+   "prevu": "reprise : ~23 km",
+   "jours": [
+    {
+     "jour": "Lun",
+     "titre": "Renfo P1 hanches, 2 tours",
+     "seance": "Charges légères : première vraie séance depuis le 08/12."
+    },
+    {
+     "jour": "Mar",
+     "titre": "Footing GUMP facile",
+     "seance": "Sous 141, même si le groupe accélère.",
+     "km": 7,
+     "fc_max": 141
+    },
+    {
+     "jour": "Mer",
+     "titre": "Repos ou mobilité",
+     "seance": "Séance Mobilité, 10 min."
+    },
+    {
+     "jour": "Jeu",
+     "titre": "GUMP côtes ou frac, léger",
+     "seance": "Environ la moitié des répétitions, sans finir à fond : c'est la semaine de reprise.",
+     "km": 7
+    },
+    {
+     "jour": "Ven",
+     "titre": "Renfo P3 mollets léger",
+     "seance": "2 tours, peu de descentes de talon lentes : montagne demain."
+    },
+    {
+     "jour": "Sam",
+     "titre": "Montagne douce 1h30",
+     "seance": "En aisance, marche dans le raide.",
+     "km": 9,
      "fc_max": 141
     },
     {
      "jour": "Dim",
      "titre": "Repos",
-     "seance": "La vraie reprise démarre lundi 4 janvier, avec le renfo P1."
+     "seance": "Point sur la semaine avant de remonter le volume."
     }
    ]
   }
