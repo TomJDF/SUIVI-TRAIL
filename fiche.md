@@ -8,7 +8,7 @@
 - 17/12 : plus de diarrhée depuis le 16, flanc droit calme, ventre « travaille encore un peu mais tranquille », dos sans douleur.
 - **À surveiller** : coproculture + parasitologie si la diarrhée revient ; échographie si la douleur au flanc revient (surtout après les repas) ; recontrôler HDL, B12 et vitamine D une fois guéri ; test de la maladie cœliaque seulement si les épisodes digestifs se répètent (ne pas arrêter le gluten avant). Tom tient un carnet des épisodes digestifs (data.json → douleurs).
 - **Reprise** : seulement après 48 h sans fièvre ni diarrhée, FC de nuit revenue vers 52 et VFC au-dessus de 70-75. Nuits : 14/12 VFC 64 · 15/12 VFC 65 · 16/12 VFC 54, FC min 56. Pas encore récupéré.
-- Poids au 30/12 : 56,6 kg (repère habituel 57-58, taille ≈ 1m80). Pesée le matin à jeun, on suit la moyenne sur 7 jours ; objectif : remonter vers 57-58, jamais perdre.
+- Poids : 56,6 kg le 30/12, 55,7 le 31/12 (repère habituel 57-58, taille ≈ 1m80). Pesée le matin à jeun, on suit la moyenne sur 7 jours ; objectif : remonter vers 57-58, jamais perdre.
 - Nuit du 18 au 19/12 : VFC 68, FC min 52, 10h18 de sommeil, la meilleure depuis la maladie. Pas de nuit reçue ensuite (au 23/12).
 - 23/12 : aucune douleur, ni au dos ni ailleurs.
 - 28-29/12 : reprise avec un trail (10,4 km / 512 m D+) et une rando (10 km / 953 m D+). Le 30/12, le dos se fait sentir un peu, rien d'alarmant : pas de renfo depuis le 08/12. Montre non portée la nuit jusqu'en janvier.

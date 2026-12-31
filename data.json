@@ -1,5 +1,5 @@
 {
- "maj": "30/12/2026",
+ "maj": "31/12/2026",
  "semaines": {
   "2026-09-28": {
    "km": 29.7,
@@ -482,7 +482,7 @@
     {
      "jour": "Jeu",
      "titre": "Repos (réveillon)",
-     "seance": "Repos."
+     "seance": "Repos complet."
     },
     {
      "jour": "Ven",
@@ -1986,6 +1986,10 @@
   "2026-12-30": {
    "kg": 56.6,
    "note": "même poids sur les deux derniers matins de pesée"
+  },
+  "2026-12-31": {
+   "kg": 55.7,
+   "note": "0,9 kg de moins que la veille : une bonne partie peut être de l'eau, à confirmer sur la semaine"
   }
  }
 }
