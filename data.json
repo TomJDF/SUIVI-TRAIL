@@ -1309,6 +1309,11 @@
   "2026-12-30": {
    "etat": "gene",
    "note": "senti le matin en portant des seaux lourds au jardin, après deux jours de trail et de rando ; rien pendant la mobilité de l'après-midi (note sur 10 à venir)"
+  },
+  "2026-12-31": {
+   "etat": "ok",
+   "score": 0,
+   "note": "rien du tout en fin de matinée"
   }
  },
  "seances": {

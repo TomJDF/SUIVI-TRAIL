@@ -43,7 +43,7 @@
 
 ## Santé (hors maladie de décembre)
 - **Dos** : IRM 01/12/2025, possible sacro-iliite bilatérale, minime discopathie L5-S1. Profil inflammatoire (mieux en bougeant, pire au repos). CRP 7,8 le 30/10, pas de HLA-B27. Ne prend pas le kétoprofène, ne veut pas retourner chez le kiné. Avis rhumato si réveils nocturnes plusieurs fois par semaine ou raideur matinale > 30 min sur 3-4 semaines. Décision à Tom.
-- Dos calme depuis début décembre (23/12 : rien ; 30/12 : se fait sentir un peu, sans renfo depuis 3 semaines).
+- Dos calme depuis début décembre (23/12 : rien ; 30/12 : senti un peu en portant des seaux lourds, sans renfo depuis 3 semaines ; 31/12 : rien).
 - Ne jamais sauter les renfos trop longtemps : c'est ce qui tient le dos.
 
 ## Renfo (programmes de la kiné)
