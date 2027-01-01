@@ -1,5 +1,5 @@
 {
- "maj": "31/12/2026",
+ "maj": "01/01/2027",
  "semaines": {
   "2026-09-28": {
    "km": 29.7,
@@ -486,13 +486,13 @@
     },
     {
      "jour": "Ven",
-     "titre": "Renfo P1 hanches, 2 tours",
-     "seance": "Si la soirée du 31 a été calme et si le dos est à 2/10 ou moins : Programme 1, 2 tours, sans charge ajoutée, même si ça passe bien. Sinon, fais la séance Récup (13 min), et décale-la à samedi si la soirée a été arrosée."
+     "titre": "Repos total",
+     "seance": "Lendemain de réveillon arrosé : repos, eau et vrais repas."
     },
     {
      "jour": "Sam",
-     "titre": "Repos ou mobilité",
-     "seance": "Pas de course : footing GUMP demain. Séance Récup ici si le renfo de vendredi n'a pas été fait."
+     "titre": "Renfo Récup 13 min",
+     "seance": "Séance Récup si tu te sens bien, sinon mobilité. Passe la planche latérale si le dos lance. Pas de course : footing GUMP demain."
     },
     {
      "jour": "Dim",
@@ -1995,6 +1995,10 @@
   "2026-12-31": {
    "kg": 55.7,
    "note": "0,9 kg de moins que la veille : une bonne partie peut être de l'eau, à confirmer sur la semaine"
+  },
+  "2027-01-01": {
+   "kg": 55.4,
+   "note": "lendemain de réveillon arrosé : déshydraté, pesée peu parlante"
   }
  }
 }
