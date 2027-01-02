@@ -492,7 +492,7 @@
     {
      "jour": "Sam",
      "titre": "Rando 8,1 km / 428 D+ (faite)",
-     "seance": "Avec David, 133 de FC moyenne, un peu couru au retour. Cet après-midi, séance Récup 13 min si tu te sens bien ; passe la planche latérale si le dos lance."
+     "seance": "Avec David, 133 de FC moyenne, un peu couru au retour. Cet après-midi à la salle : séance Récup 13 min, comme à la maison, rien de plus. Passe la planche latérale si le dos lance."
     },
     {
      "jour": "Dim",
@@ -2013,6 +2013,10 @@
   "2027-01-01": {
    "kg": 55.4,
    "note": "lendemain de réveillon arrosé : déshydraté, pesée peu parlante"
+  },
+  "2027-01-02": {
+   "kg": 55.75,
+   "note": "moyenne des 4 pesées : 55,9 kg, sous le repère de 56,5"
   }
  }
 }
