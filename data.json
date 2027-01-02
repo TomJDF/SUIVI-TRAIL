@@ -492,7 +492,7 @@
     {
      "jour": "Sam",
      "titre": "Rando 8,1 km / 428 D+ (faite)",
-     "seance": "Avec David, 133 de FC moyenne, un peu couru au retour. Cet après-midi à la salle : séance Récup 13 min, comme à la maison, rien de plus. Passe la planche latérale si le dos lance."
+     "seance": "Avec David, 133 de FC moyenne, un peu couru au retour. Cet après-midi à la salle, environ 50 min : vélo très facile 10 min ; séance Récup 13 min ; haut du corps léger, 2 tours : tirage vertical 12, rowing assis 12 dos calé, pompes 8-10, 1 min de repos ; puis mobilité 10 min."
     },
     {
      "jour": "Dim",
@@ -1317,6 +1317,11 @@
    "etat": "ok",
    "score": 0,
    "note": "aucune douleur"
+  },
+  "2027-01-02": {
+   "etat": "ok",
+   "score": 0,
+   "note": "aucune douleur à la mi-journée, après la rando du matin"
   }
  },
  "seances": {
