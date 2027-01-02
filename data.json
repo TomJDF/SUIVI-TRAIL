@@ -1,5 +1,5 @@
 {
- "maj": "01/01/2027",
+ "maj": "02/01/2027",
  "semaines": {
   "2026-09-28": {
    "km": 29.7,
@@ -62,8 +62,8 @@
    "dplus": 16
   },
   "2026-12-28": {
-   "km": 20.4,
-   "dplus": 1465
+   "km": 28.5,
+   "dplus": 1893
   }
  },
  "resultats": {
@@ -491,15 +491,13 @@
     },
     {
      "jour": "Sam",
-     "titre": "Renfo Récup 13 min",
-     "seance": "Séance Récup si tu te sens bien, sinon mobilité. Passe la planche latérale si le dos lance. Pas de course : footing GUMP demain."
+     "titre": "Rando 8,1 km / 428 D+ (faite)",
+     "seance": "Avec David, 133 de FC moyenne, un peu couru au retour. Cet après-midi, séance Récup 13 min si tu te sens bien ; passe la planche latérale si le dos lance."
     },
     {
      "jour": "Dim",
-     "titre": "Footing GUMP 5-7 km",
-     "seance": "Très facile, sous 141. Le groupe fait 5 à 10 km : reste sur 5-7, la semaine compte déjà 20 km et 1 465 m D+.",
-     "km": 6,
-     "fc_max": 141
+     "titre": "Repos",
+     "seance": "La semaine est à 28,5 km et 1 893 m de D+, au-dessus du maximum de 26 km et 1 500 m. Repos avant la reprise de lundi. Mobilité si envie."
     }
    ]
   },
@@ -1750,6 +1748,17 @@
     "nom": "Mobilité",
     "type": "Renfo",
     "note": "séance refaite, rien au dos pendant"
+   }
+  ],
+  "2027-01-02": [
+   {
+    "nom": "Rando-course avec David (Olmeta-di-Tuda)",
+    "type": "Hike",
+    "km": 8.1,
+    "dp": 428,
+    "duree": "1h30",
+    "fc": 133,
+    "note": "marche, un peu couru au retour ; max 163, sous la pluie"
    }
   ]
  },
